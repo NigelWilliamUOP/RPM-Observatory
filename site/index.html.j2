@@ -1,4 +1,4 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="en-GB">
 <head>
   <meta charset="utf-8">
@@ -16,6 +16,7 @@
   <h1>Responsible Project Management Observatory</h1>
   <p>A public evidence register for RPM reach, adoption, practice change and impact.</p>
   <p><strong>Generated:</strong> {{ generated }}</p>
+  <p><a href="records/">Browse all verified records</a></p>
 
   <section class="cards">
     <div class="card"><strong>{{ records|length }}</strong><br>verified records</div>
@@ -24,7 +25,7 @@
     <div class="card"><strong>{{ records|selectattr('entity_type','equalto','publication')|list|length }}</strong><br>publications</div>
   </section>
 
-  <h2>Latest verified records</h2>
+  <h2>Verified records preview</h2>
   <table>
     <thead><tr><th>Title</th><th>Type</th><th>Pathways</th><th>Evidence strength</th></tr></thead>
     <tbody>
