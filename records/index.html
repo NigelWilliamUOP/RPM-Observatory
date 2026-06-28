@@ -1,0 +1,1398 @@
+﻿<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Verified Records | Responsible Project Management Observatory</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #17202a;
+      --muted: #5d6978;
+      --line: #d9dee7;
+      --panel: #f6f8fb;
+      --accent: #0f6b5f;
+    }
+    * { box-sizing: border-box; }
+    body { font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; max-width: 1220px; margin: 0 auto; padding: 28px 18px 44px; line-height: 1.5; color: var(--ink); background: #fff; }
+    header { display: flex; justify-content: space-between; gap: 16px; align-items: flex-start; border-bottom: 1px solid var(--line); padding-bottom: 18px; margin-bottom: 22px; }
+    h1 { font-size: 2rem; margin: 0 0 8px; letter-spacing: 0; }
+    p { margin: 0; color: var(--muted); }
+    a { color: var(--accent); }
+    .toolbar { display: grid; grid-template-columns: minmax(220px, 1fr) 190px 190px; gap: 10px; margin: 22px 0; align-items: end; }
+    label { display: grid; gap: 5px; font-weight: 650; font-size: .9rem; color: #303b48; }
+    input, select { width: 100%; min-height: 40px; border: 1px solid #b8c1ce; border-radius: 6px; padding: 8px 10px; font: inherit; background: #fff; color: var(--ink); }
+    .summary { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; margin-bottom: 14px; }
+    table { border-collapse: collapse; width: 100%; table-layout: fixed; }
+    th, td { border-bottom: 1px solid var(--line); padding: 10px 8px; text-align: left; vertical-align: top; }
+    th { font-size: .82rem; text-transform: uppercase; letter-spacing: .04em; color: #425064; background: #f8fafc; position: sticky; top: 0; }
+    td { overflow-wrap: anywhere; }
+    .title { width: 28%; font-weight: 650; }
+    .type { width: 12%; }
+    .pathways { width: 17%; }
+    .strength { width: 9%; }
+    .summary-col { width: 34%; }
+    .empty { display: none; padding: 24px; text-align: center; color: var(--muted); border: 1px dashed var(--line); border-radius: 8px; }
+    @media (max-width: 760px) {
+      header { display: block; }
+      .toolbar { grid-template-columns: 1fr; }
+      table, thead, tbody, tr, th, td { display: block; }
+      thead { display: none; }
+      tr { border: 1px solid var(--line); border-radius: 8px; margin-bottom: 10px; padding: 8px; }
+      td { border-bottom: 0; padding: 6px 4px; }
+      td::before { content: attr(data-label); display: block; color: var(--muted); font-size: .78rem; text-transform: uppercase; letter-spacing: .04em; margin-bottom: 2px; }
+      .title, .type, .pathways, .strength, .summary-col { width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Verified Records</h1>
+      <p>Public catalogue of verified Responsible Project Management evidence records.</p>
+    </div>
+    <nav><a href="../">Overview</a></nav>
+  </header>
+
+  <section class="toolbar" aria-label="Record filters">
+    <label>Search
+      <input id="search" type="search" placeholder="Search title, pathway, summary or source">
+    </label>
+    <label>Type
+      <select id="typeFilter">
+        <option value="">All types</option>
+        <option value="event">event</option><option value="movement">movement</option><option value="organisation">organisation</option><option value="person">person</option><option value="principle">principle</option><option value="publication">publication</option>
+      </select>
+    </label>
+    <label>Pathway
+      <select id="pathwayFilter">
+        <option value="">All pathways</option>
+        <option value="adoption">adoption</option><option value="community">community</option><option value="education">education</option><option value="policy_or_standards">policy_or_standards</option><option value="practice_change">practice_change</option><option value="reach">reach</option><option value="research">research</option><option value="unknown">unknown</option>
+      </select>
+    </label>
+  </section>
+
+  <div class="summary">
+    <span><strong id="visibleCount">159</strong> of <strong>159</strong> verified records shown</span>
+    <span>Generated 2026-06-28T10:54:57.308518+00:00</span>
+  </div>
+
+  <table id="recordsTable">
+    <thead>
+      <tr>
+        <th class="title">Title</th>
+        <th class="type">Type</th>
+        <th class="pathways">Pathways</th>
+        <th class="strength">Evidence</th>
+        <th class="summary-col">Summary</th>
+      </tr>
+    </thead>
+    <tbody>
+      
+      <tr data-type="event" data-pathways="practice_change reach" data-search="acoste rpm conference activity event practice_change reach official 2024 timeline records online and in-person events including pmi denmark keynote, scotland apprenticeship session for 50 people, acoste conference, apm workshop, vavuniya keynote/workshop, and northumbria video assignment support. https://www.responsiblepm.com/2024">
+        <td class="title" data-label="Title">ACOSTE RPM conference activity</td>
+        <td class="type" data-label="Type">event</td>
+        <td class="pathways" data-label="Pathways">practice_change, reach</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Official 2024 timeline records online and in-person events including PMI Denmark keynote, Scotland apprenticeship session for 50 people, ACOSTE conference, APM workshop, Vavuniya keynote/workshop, and Northumbria video assignment support.</td>
+      </tr>
+      
+      <tr data-type="event" data-pathways="adoption reach" data-search="acoste signing event adoption reach public linkedin-accessible acoste post says acoste signed up to the rpm manifesto early in 2024 with a conference signing ceremony. https://www.linkedin.com/posts/acoste-limited_responsibleprojectmanagement-acoste-collaboration-activity-7201839805293281281-5vz6">
+        <td class="title" data-label="Title">ACOSTE signing</td>
+        <td class="type" data-label="Type">event</td>
+        <td class="pathways" data-label="Pathways">adoption, reach</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Public LinkedIn-accessible ACOSTE post says ACOSTE signed up to the RPM Manifesto early in 2024 with a conference signing ceremony.</td>
+      </tr>
+      
+      <tr data-type="event" data-pathways="practice_change reach" data-search="apm midlands + pmi uk: rpm in action event practice_change reach apm report says the event gathered around 60 project professionals and explored rpm and principles of sustainability, ethics and social responsibility. https://www.apm.org.uk/news/how-to-lead-a-project-responsibly-rpm-in-action/">
+        <td class="title" data-label="Title">APM Midlands + PMI UK: RPM in Action</td>
+        <td class="type" data-label="Type">event</td>
+        <td class="pathways" data-label="Pathways">practice_change, reach</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">APM report says the event gathered around 60 project professionals and explored RPM and principles of sustainability, ethics and social responsibility.</td>
+      </tr>
+      
+      <tr data-type="event" data-pathways="practice_change reach" data-search="apm rpm workshop 2024 event practice_change reach official 2024 timeline records online and in-person events including pmi denmark keynote, scotland apprenticeship session for 50 people, acoste conference, apm workshop, vavuniya keynote/workshop, and northumbria video assignment support. https://www.responsiblepm.com/2024">
+        <td class="title" data-label="Title">APM RPM workshop 2024</td>
+        <td class="type" data-label="Type">event</td>
+        <td class="pathways" data-label="Pathways">practice_change, reach</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Official 2024 timeline records online and in-person events including PMI Denmark keynote, Scotland apprenticeship session for 50 people, ACOSTE conference, APM workshop, Vavuniya keynote/workshop, and Northumbria video assignment support.</td>
+      </tr>
+      
+      <tr data-type="event" data-pathways="policy_or_standards reach" data-search="apm evidence to uk parliament event policy_or_standards reach official 2020 timeline says apm suggested uk government should focus on responsible project management in written evidence to the house of commons pacac inquiry. https://www.responsiblepm.com/2020">
+        <td class="title" data-label="Title">APM evidence to UK Parliament</td>
+        <td class="type" data-label="Type">event</td>
+        <td class="pathways" data-label="Pathways">policy_or_standards, reach</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Official 2020 timeline says APM suggested UK Government should focus on Responsible Project Management in written evidence to the House of Commons PACAC inquiry.</td>
+      </tr>
+      
+      <tr data-type="event" data-pathways="reach research" data-search="apm webinar event reach research apm webinar page says karen thompson and nigel williams presented rpm as an emerging collaboration between researchers and practitioners. https://www.apm.org.uk/news/responsible-project-management-webinar/">
+        <td class="title" data-label="Title">APM webinar</td>
+        <td class="type" data-label="Type">event</td>
+        <td class="pathways" data-label="Pathways">reach, research</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">APM webinar page says Karen Thompson and Nigel Williams presented RPM as an emerging collaboration between researchers and practitioners.</td>
+      </tr>
+      
+      <tr data-type="event" data-pathways="reach" data-search="apm webinar on responsible pm event reach apm page states responsible pm seeks multiple forms of value for stakeholders in addition to financial value. https://www.apm.org.uk/news/responsible-project-management-webinar-1/">
+        <td class="title" data-label="Title">APM webinar on responsible PM</td>
+        <td class="type" data-label="Type">event</td>
+        <td class="pathways" data-label="Pathways">reach</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">APM page states responsible PM seeks multiple forms of value for stakeholders in addition to financial value.</td>
+      </tr>
+      
+      <tr data-type="event" data-pathways="education reach" data-search="bcs spring school event education reach bcs event page says the 2023 school was on responsible project management; official timeline says bcs selected rpm as its spring school theme. https://www.bcs.org/events-calendar/2023/march/webinar-rpm-and-project-case-studies/">
+        <td class="title" data-label="Title">BCS Spring School</td>
+        <td class="type" data-label="Type">event</td>
+        <td class="pathways" data-label="Pathways">education, reach</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">BCS event page says the 2023 school was on Responsible Project Management; official timeline says BCS selected RPM as its Spring School theme.</td>
+      </tr>
+      
+      <tr data-type="event" data-pathways="adoption education reach research" data-search="beach university event adoption education reach research official 2019 timeline states university of basque country researchers validated 8 principles and added engagement and transparency; manifesto had 21 initial signatories including apm, pmi uk/spain links, aeipro, association of sustainability practitioners, arup and universities. https://www.responsiblepm.com/2019">
+        <td class="title" data-label="Title">Beach University</td>
+        <td class="type" data-label="Type">event</td>
+        <td class="pathways" data-label="Pathways">adoption, education, reach, research</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Official 2019 timeline states University of Basque Country researchers validated 8 principles and added Engagement and Transparency; Manifesto had 21 initial signatories including APM, PMI UK/Spain links, AEIPRO, Association of Sustainability Practitioners, Arup and universities.</td>
+      </tr>
+      
+      <tr data-type="event" data-pathways="adoption education reach research" data-search="bilbao research and education in project management conference event adoption education reach research official 2019 timeline states university of basque country researchers validated 8 principles and added engagement and transparency; manifesto had 21 initial signatories including apm, pmi uk/spain links, aeipro, association of sustainability practitioners, arup and universities. https://www.responsiblepm.com/2019">
+        <td class="title" data-label="Title">Bilbao Research and Education in Project Management Conference</td>
+        <td class="type" data-label="Type">event</td>
+        <td class="pathways" data-label="Pathways">adoption, education, reach, research</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Official 2019 timeline states University of Basque Country researchers validated 8 principles and added Engagement and Transparency; Manifesto had 21 initial signatories including APM, PMI UK/Spain links, AEIPRO, Association of Sustainability Practitioners, Arup and universities.</td>
+      </tr>
+      
+      <tr data-type="event" data-pathways="adoption education practice_change reach" data-search="ceva logistics corporate signing event adoption education practice_change reach official 2022 timeline records guest lectures and workshops in several universities, ceva logistics corporate signing by uk &amp; ireland managing director, and a university of portsmouth sustainable systems colloquium. https://www.responsiblepm.com/2022">
+        <td class="title" data-label="Title">CEVA Logistics corporate signing</td>
+        <td class="type" data-label="Type">event</td>
+        <td class="pathways" data-label="Pathways">adoption, education, practice_change, reach</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Official 2022 timeline records guest lectures and workshops in several universities, CEVA Logistics corporate signing by UK & Ireland Managing Director, and a University of Portsmouth sustainable systems colloquium.</td>
+      </tr>
+      
+      <tr data-type="event" data-pathways="adoption education practice_change reach" data-search="de montfort university rpm workshop event adoption education practice_change reach official 2022 timeline records guest lectures and workshops in several universities, ceva logistics corporate signing by uk &amp; ireland managing director, and a university of portsmouth sustainable systems colloquium. https://www.responsiblepm.com/2022">
+        <td class="title" data-label="Title">De Montfort University RPM workshop</td>
+        <td class="type" data-label="Type">event</td>
+        <td class="pathways" data-label="Pathways">adoption, education, practice_change, reach</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Official 2022 timeline records guest lectures and workshops in several universities, CEVA Logistics corporate signing by UK & Ireland Managing Director, and a University of Portsmouth sustainable systems colloquium.</td>
+      </tr>
+      
+      <tr data-type="event" data-pathways="adoption education practice_change reach" data-search="eva conference/event event adoption education practice_change reach official 2022 timeline records guest lectures and workshops in several universities, ceva logistics corporate signing by uk &amp; ireland managing director, and a university of portsmouth sustainable systems colloquium. https://www.responsiblepm.com/2022">
+        <td class="title" data-label="Title">EVA conference/event</td>
+        <td class="type" data-label="Type">event</td>
+        <td class="pathways" data-label="Pathways">adoption, education, practice_change, reach</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Official 2022 timeline records guest lectures and workshops in several universities, CEVA Logistics corporate signing by UK & Ireland Managing Director, and a University of Portsmouth sustainable systems colloquium.</td>
+      </tr>
+      
+      <tr data-type="event" data-pathways="adoption reach" data-search="gleeds corporate signing event adoption reach official timeline says gleeds signed on behalf of circa 2,000 project professionals worldwide after an rpm presentation. https://www.responsiblepm.com/2020">
+        <td class="title" data-label="Title">Gleeds corporate signing</td>
+        <td class="type" data-label="Type">event</td>
+        <td class="pathways" data-label="Pathways">adoption, reach</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Official timeline says Gleeds signed on behalf of circa 2,000 project professionals worldwide after an RPM presentation.</td>
+      </tr>
+      
+      <tr data-type="event" data-pathways="education practice_change reach" data-search="heriot-watt scottish public-sector apprenticeship session event education practice_change reach official 2024 timeline records online and in-person events including pmi denmark keynote, scotland apprenticeship session for 50 people, acoste conference, apm workshop, vavuniya keynote/workshop, and northumbria video assignment support. https://www.responsiblepm.com/2024">
+        <td class="title" data-label="Title">Heriot-Watt Scottish public-sector apprenticeship session</td>
+        <td class="type" data-label="Type">event</td>
+        <td class="pathways" data-label="Pathways">education, practice_change, reach</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Official 2024 timeline records online and in-person events including PMI Denmark keynote, Scotland apprenticeship session for 50 people, ACOSTE conference, APM workshop, Vavuniya keynote/workshop, and Northumbria video assignment support.</td>
+      </tr>
+      
+      <tr data-type="event" data-pathways="community practice_change reach" data-search="international year of responsible project management event community practice_change reach official campaign planned at least 21 events and a community of practice/sig accessible to learners and professionals from at least 21 countries. https://www.responsiblepm.com/2021">
+        <td class="title" data-label="Title">International Year of Responsible Project Management</td>
+        <td class="type" data-label="Type">event</td>
+        <td class="pathways" data-label="Pathways">community, practice_change, reach</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Official campaign planned at least 21 events and a community of practice/SIG accessible to learners and professionals from at least 21 countries.</td>
+      </tr>
+      
+      <tr data-type="event" data-pathways="adoption education practice_change reach" data-search="karlstad university rpm workshop event adoption education practice_change reach official 2022 timeline records guest lectures and workshops in several universities, ceva logistics corporate signing by uk &amp; ireland managing director, and a university of portsmouth sustainable systems colloquium. https://www.responsiblepm.com/2022">
+        <td class="title" data-label="Title">Karlstad University RPM workshop</td>
+        <td class="type" data-label="Type">event</td>
+        <td class="pathways" data-label="Pathways">adoption, education, practice_change, reach</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Official 2022 timeline records guest lectures and workshops in several universities, CEVA Logistics corporate signing by UK & Ireland Managing Director, and a University of Portsmouth sustainable systems colloquium.</td>
+      </tr>
+      
+      <tr data-type="event" data-pathways="adoption education reach research" data-search="malaga international congress on project management and engineering event adoption education reach research official 2019 timeline states university of basque country researchers validated 8 principles and added engagement and transparency; manifesto had 21 initial signatories including apm, pmi uk/spain links, aeipro, association of sustainability practitioners, arup and universities. https://www.responsiblepm.com/2019">
+        <td class="title" data-label="Title">Malaga International Congress on Project Management and Engineering</td>
+        <td class="type" data-label="Type">event</td>
+        <td class="pathways" data-label="Pathways">adoption, education, reach, research</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Official 2019 timeline states University of Basque Country researchers validated 8 principles and added Engagement and Transparency; Manifesto had 21 initial signatories including APM, PMI UK/Spain links, AEIPRO, Association of Sustainability Practitioners, Arup and universities.</td>
+      </tr>
+      
+      <tr data-type="event" data-pathways="community reach" data-search="meetup responsible project management group event community reach meetup page lists a public rpm group with 1,573 members and describes regular discussions, games and talks. https://www.meetup.com/responsible-project-management/">
+        <td class="title" data-label="Title">Meetup Responsible Project Management group</td>
+        <td class="type" data-label="Type">event</td>
+        <td class="pathways" data-label="Pathways">community, reach</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Meetup page lists a public RPM group with 1,573 members and describes regular discussions, games and talks.</td>
+      </tr>
+      
+      <tr data-type="event" data-pathways="education practice_change reach" data-search="northumbria rpm video assignment event education practice_change reach official 2024 timeline records online and in-person events including pmi denmark keynote, scotland apprenticeship session for 50 people, acoste conference, apm workshop, vavuniya keynote/workshop, and northumbria video assignment support. https://www.responsiblepm.com/2024">
+        <td class="title" data-label="Title">Northumbria RPM video assignment</td>
+        <td class="type" data-label="Type">event</td>
+        <td class="pathways" data-label="Pathways">education, practice_change, reach</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Official 2024 timeline records online and in-person events including PMI Denmark keynote, Scotland apprenticeship session for 50 people, ACOSTE conference, APM workshop, Vavuniya keynote/workshop, and Northumbria video assignment support.</td>
+      </tr>
+      
+      <tr data-type="event" data-pathways="adoption education reach research" data-search="pm@bu event adoption education reach research official 2019 timeline states university of basque country researchers validated 8 principles and added engagement and transparency; manifesto had 21 initial signatories including apm, pmi uk/spain links, aeipro, association of sustainability practitioners, arup and universities. https://www.responsiblepm.com/2019">
+        <td class="title" data-label="Title">PM@BU</td>
+        <td class="type" data-label="Type">event</td>
+        <td class="pathways" data-label="Pathways">adoption, education, reach, research</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Official 2019 timeline states University of Basque Country researchers validated 8 principles and added Engagement and Transparency; Manifesto had 21 initial signatories including APM, PMI UK/Spain links, AEIPRO, Association of Sustainability Practitioners, Arup and universities.</td>
+      </tr>
+      
+      <tr data-type="event" data-pathways="reach" data-search="pmi africa conference rpm session event reach official 2023 timeline reports a 140-person breakout and two roundtables in nairobi, a 120-person pmi global summit session in atlanta, and close to 400 delegates at a puerto rico keynote. https://www.responsiblepm.com/2023">
+        <td class="title" data-label="Title">PMI Africa Conference RPM session</td>
+        <td class="type" data-label="Type">event</td>
+        <td class="pathways" data-label="Pathways">reach</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Official 2023 timeline reports a 140-person breakout and two roundtables in Nairobi, a 120-person PMI Global Summit session in Atlanta, and close to 400 delegates at a Puerto Rico keynote.</td>
+      </tr>
+      
+      <tr data-type="event" data-pathways="practice_change reach" data-search="pmi denmark rpm keynote event practice_change reach official 2024 timeline records online and in-person events including pmi denmark keynote, scotland apprenticeship session for 50 people, acoste conference, apm workshop, vavuniya keynote/workshop, and northumbria video assignment support. https://www.responsiblepm.com/2024">
+        <td class="title" data-label="Title">PMI Denmark RPM keynote</td>
+        <td class="type" data-label="Type">event</td>
+        <td class="pathways" data-label="Pathways">practice_change, reach</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Official 2024 timeline records online and in-person events including PMI Denmark keynote, Scotland apprenticeship session for 50 people, ACOSTE conference, APM workshop, Vavuniya keynote/workshop, and Northumbria video assignment support.</td>
+      </tr>
+      
+      <tr data-type="event" data-pathways="reach" data-search="pmi global summit rpm session event reach official 2023 timeline reports a 140-person breakout and two roundtables in nairobi, a 120-person pmi global summit session in atlanta, and close to 400 delegates at a puerto rico keynote. https://www.responsiblepm.com/2023">
+        <td class="title" data-label="Title">PMI Global Summit RPM session</td>
+        <td class="type" data-label="Type">event</td>
+        <td class="pathways" data-label="Pathways">reach</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Official 2023 timeline reports a 140-person breakout and two roundtables in Nairobi, a 120-person PMI Global Summit session in Atlanta, and close to 400 delegates at a Puerto Rico keynote.</td>
+      </tr>
+      
+      <tr data-type="event" data-pathways="adoption education reach research" data-search="pmi london rpm event event adoption education reach research official 2019 timeline states university of basque country researchers validated 8 principles and added engagement and transparency; manifesto had 21 initial signatories including apm, pmi uk/spain links, aeipro, association of sustainability practitioners, arup and universities. https://www.responsiblepm.com/2019">
+        <td class="title" data-label="Title">PMI London RPM event</td>
+        <td class="type" data-label="Type">event</td>
+        <td class="pathways" data-label="Pathways">adoption, education, reach, research</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Official 2019 timeline states University of Basque Country researchers validated 8 principles and added Engagement and Transparency; Manifesto had 21 initial signatories including APM, PMI UK/Spain links, AEIPRO, Association of Sustainability Practitioners, Arup and universities.</td>
+      </tr>
+      
+      <tr data-type="event" data-pathways="reach" data-search="pmi puerto rico symposium keynote event reach official 2023 timeline reports a 140-person breakout and two roundtables in nairobi, a 120-person pmi global summit session in atlanta, and close to 400 delegates at a puerto rico keynote. https://www.responsiblepm.com/2023">
+        <td class="title" data-label="Title">PMI Puerto Rico Symposium keynote</td>
+        <td class="type" data-label="Type">event</td>
+        <td class="pathways" data-label="Pathways">reach</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Official 2023 timeline reports a 140-person breakout and two roundtables in Nairobi, a 120-person PMI Global Summit session in Atlanta, and close to 400 delegates at a Puerto Rico keynote.</td>
+      </tr>
+      
+      <tr data-type="event" data-pathways="adoption education practice_change reach" data-search="pmi singapore rpm event event adoption education practice_change reach official 2022 timeline records guest lectures and workshops in several universities, ceva logistics corporate signing by uk &amp; ireland managing director, and a university of portsmouth sustainable systems colloquium. https://www.responsiblepm.com/2022">
+        <td class="title" data-label="Title">PMI Singapore RPM event</td>
+        <td class="type" data-label="Type">event</td>
+        <td class="pathways" data-label="Pathways">adoption, education, practice_change, reach</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Official 2022 timeline records guest lectures and workshops in several universities, CEVA Logistics corporate signing by UK & Ireland Managing Director, and a University of Portsmouth sustainable systems colloquium.</td>
+      </tr>
+      
+      <tr data-type="event" data-pathways="practice_change reach" data-search="peak / emagine rpm event event practice_change reach official 2024 timeline records online and in-person events including pmi denmark keynote, scotland apprenticeship session for 50 people, acoste conference, apm workshop, vavuniya keynote/workshop, and northumbria video assignment support. https://www.responsiblepm.com/2024">
+        <td class="title" data-label="Title">Peak / emagine RPM event</td>
+        <td class="type" data-label="Type">event</td>
+        <td class="pathways" data-label="Pathways">practice_change, reach</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Official 2024 timeline records online and in-person events including PMI Denmark keynote, Scotland apprenticeship session for 50 people, ACOSTE conference, APM workshop, Vavuniya keynote/workshop, and Northumbria video assignment support.</td>
+      </tr>
+      
+      <tr data-type="event" data-pathways="education reach" data-search="qmp management training event education reach course page offers responsible project management training to understand principles, align projects with csr strategy and manage responsible project risks; no explicit responsiblepm.com connection found. https://www.qmp-management.net/en/training-p007-responsible-project-management.html">
+        <td class="title" data-label="Title">QMP Management training</td>
+        <td class="type" data-label="Type">event</td>
+        <td class="pathways" data-label="Pathways">education, reach</td>
+        <td class="strength" data-label="Evidence">1</td>
+        <td class="summary-col" data-label="Summary">Course page offers Responsible Project Management training to understand principles, align projects with CSR strategy and manage responsible project risks; no explicit responsiblepm.com connection found.</td>
+      </tr>
+      
+      <tr data-type="event" data-pathways="education reach" data-search="respro responsible leadership project event education reach turku university page says respro aims to improve people skills in project management education and include principles of responsible leadership in pm education. https://www.tuas.fi/en/research-and-development/projects/respro-responsible-leadership-developing-people-sk/">
+        <td class="title" data-label="Title">RESPRO responsible leadership project</td>
+        <td class="type" data-label="Type">event</td>
+        <td class="pathways" data-label="Pathways">education, reach</td>
+        <td class="strength" data-label="Evidence">2</td>
+        <td class="summary-col" data-label="Summary">Turku University page says RESPRO aims to improve people skills in project management education and include principles of responsible leadership in PM education.</td>
+      </tr>
+      
+      <tr data-type="event" data-pathways="adoption community education practice_change reach" data-search="rpm conversation club event adoption community education practice_change reach official 2022 timeline records guest lectures and workshops in several universities, ceva logistics corporate signing by uk &amp; ireland managing director, and a university of portsmouth sustainable systems colloquium. https://www.responsiblepm.com/2022">
+        <td class="title" data-label="Title">RPM Conversation Club</td>
+        <td class="type" data-label="Type">event</td>
+        <td class="pathways" data-label="Pathways">adoption, community, education, practice_change, reach</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Official 2022 timeline records guest lectures and workshops in several universities, CEVA Logistics corporate signing by UK & Ireland Managing Director, and a University of Portsmouth sustainable systems colloquium.</td>
+      </tr>
+      
+      <tr data-type="event" data-pathways="education reach" data-search="rpm studio public courses event education reach official 2023 timeline says courses on re-wiring project management education for sustainability, sustainability mind shift for projects, and rpm for sustainable development were completed. https://www.responsiblepm.com/2023">
+        <td class="title" data-label="Title">RPM Studio public courses</td>
+        <td class="type" data-label="Type">event</td>
+        <td class="pathways" data-label="Pathways">education, reach</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Official 2023 timeline says courses on Re-wiring Project Management Education for Sustainability, Sustainability Mind Shift for Projects, and RPM for Sustainable Development were completed.</td>
+      </tr>
+      
+      <tr data-type="event" data-pathways="reach" data-search="rpm studio with schumacher institute event reach official page describes rpm studio as a learning space with the schumacher institute for better outcomes for people, planet and prosperity. https://www.responsiblepm.com/the-rpm-studio">
+        <td class="title" data-label="Title">RPM Studio with Schumacher Institute</td>
+        <td class="type" data-label="Type">event</td>
+        <td class="pathways" data-label="Pathways">reach</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Official page describes RPM Studio as a learning space with the Schumacher Institute for better outcomes for people, planet and prosperity.</td>
+      </tr>
+      
+      <tr data-type="event" data-pathways="education practice_change reach" data-search="rpm support and mentoring event education practice_change reach official support page says the 2026 programme is no-cost, uses the rpm toolkit, and supports young adults, students, apprentices and others to apply techniques to their own project. https://www.responsiblepm.com/rpm-support-and-mentoring">
+        <td class="title" data-label="Title">RPM Support and Mentoring</td>
+        <td class="type" data-label="Type">event</td>
+        <td class="pathways" data-label="Pathways">education, practice_change, reach</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Official support page says the 2026 programme is no-cost, uses the RPM Toolkit, and supports young adults, students, apprentices and others to apply techniques to their own project.</td>
+      </tr>
+      
+      <tr data-type="event" data-pathways="adoption education practice_change reach" data-search="rpm techniques programme event adoption education practice_change reach official programme page presents ten interactive systems-thinking workshops, each tied to one manifesto principle, at £5 per session. https://www.responsiblepm.com/the-rpm-programme">
+        <td class="title" data-label="Title">RPM Techniques Programme</td>
+        <td class="type" data-label="Type">event</td>
+        <td class="pathways" data-label="Pathways">adoption, education, practice_change, reach</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Official programme page presents ten interactive systems-thinking workshops, each tied to one Manifesto principle, at £5 per session.</td>
+      </tr>
+      
+      <tr data-type="event" data-pathways="community reach" data-search="rpm uk road show and lunch &amp; learn event community reach official timeline says first lunch &amp; learn attracted 43 participants and second more than 70, with fortnightly virtual events after covid-19 restrictions. https://www.responsiblepm.com/2020">
+        <td class="title" data-label="Title">RPM UK Road Show and Lunch & Learn</td>
+        <td class="type" data-label="Type">event</td>
+        <td class="pathways" data-label="Pathways">community, reach</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Official timeline says first Lunch & Learn attracted 43 participants and second more than 70, with fortnightly virtual events after COVID-19 restrictions.</td>
+      </tr>
+      
+      <tr data-type="event" data-pathways="education practice_change reach research" data-search="rpm origin story and 2018 bournemouth workshop event education practice_change reach research explains term responsible chosen to build on responsible management and prme; july 2018 workshop at bournemouth university brought practitioners, educators, researchers and students together. https://www.responsiblepm.com/our-story">
+        <td class="title" data-label="Title">RPM origin story and 2018 Bournemouth workshop</td>
+        <td class="type" data-label="Type">event</td>
+        <td class="pathways" data-label="Pathways">education, practice_change, reach, research</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Explains term responsible chosen to build on Responsible Management and PRME; July 2018 workshop at Bournemouth University brought practitioners, educators, researchers and students together.</td>
+      </tr>
+      
+      <tr data-type="event" data-pathways="education reach" data-search="rpm@bu 2021 event education reach official event page says rpm@bu 2021 was the first event of international year of rpm and showcased student work judged by pmi uk chapter. https://www.responsiblepm.com/rpmbu-2021">
+        <td class="title" data-label="Title">RPM@BU 2021</td>
+        <td class="type" data-label="Type">event</td>
+        <td class="pathways" data-label="Pathways">education, reach</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Official event page says RPM@BU 2021 was the first event of International Year of RPM and showcased student work judged by PMI UK Chapter.</td>
+      </tr>
+      
+      <tr data-type="event" data-pathways="reach" data-search="schumacher institute supported project event reach official homepage says rpm joined the schumacher institute as a supported project in 2023 to extend resources for sustainability and systems thinking. https://www.responsiblepm.com">
+        <td class="title" data-label="Title">Schumacher Institute supported project</td>
+        <td class="type" data-label="Type">event</td>
+        <td class="pathways" data-label="Pathways">reach</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Official homepage says RPM joined the Schumacher Institute as a supported project in 2023 to extend resources for sustainability and systems thinking.</td>
+      </tr>
+      
+      <tr data-type="event" data-pathways="adoption education practice_change reach" data-search="uk systems society colloquium event adoption education practice_change reach official 2022 timeline records guest lectures and workshops in several universities, ceva logistics corporate signing by uk &amp; ireland managing director, and a university of portsmouth sustainable systems colloquium. https://www.responsiblepm.com/2022">
+        <td class="title" data-label="Title">UK Systems Society colloquium</td>
+        <td class="type" data-label="Type">event</td>
+        <td class="pathways" data-label="Pathways">adoption, education, practice_change, reach</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Official 2022 timeline records guest lectures and workshops in several universities, CEVA Logistics corporate signing by UK & Ireland Managing Director, and a University of Portsmouth sustainable systems colloquium.</td>
+      </tr>
+      
+      <tr data-type="event" data-pathways="adoption education practice_change reach" data-search="university of southampton rpm workshop event adoption education practice_change reach official 2022 timeline records guest lectures and workshops in several universities, ceva logistics corporate signing by uk &amp; ireland managing director, and a university of portsmouth sustainable systems colloquium. https://www.responsiblepm.com/2022">
+        <td class="title" data-label="Title">University of Southampton RPM workshop</td>
+        <td class="type" data-label="Type">event</td>
+        <td class="pathways" data-label="Pathways">adoption, education, practice_change, reach</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Official 2022 timeline records guest lectures and workshops in several universities, CEVA Logistics corporate signing by UK & Ireland Managing Director, and a University of Portsmouth sustainable systems colloquium.</td>
+      </tr>
+      
+      <tr data-type="event" data-pathways="adoption education practice_change reach" data-search="university of vavuniya rpm event event adoption education practice_change reach official 2022 timeline records guest lectures and workshops in several universities, ceva logistics corporate signing by uk &amp; ireland managing director, and a university of portsmouth sustainable systems colloquium. https://www.responsiblepm.com/2022">
+        <td class="title" data-label="Title">University of Vavuniya RPM event</td>
+        <td class="type" data-label="Type">event</td>
+        <td class="pathways" data-label="Pathways">adoption, education, practice_change, reach</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Official 2022 timeline records guest lectures and workshops in several universities, CEVA Logistics corporate signing by UK & Ireland Managing Director, and a University of Portsmouth sustainable systems colloquium.</td>
+      </tr>
+      
+      <tr data-type="event" data-pathways="education practice_change reach" data-search="university of vavuniya rpm keynote/workshop event education practice_change reach official 2024 timeline records online and in-person events including pmi denmark keynote, scotland apprenticeship session for 50 people, acoste conference, apm workshop, vavuniya keynote/workshop, and northumbria video assignment support. https://www.responsiblepm.com/2024">
+        <td class="title" data-label="Title">University of Vavuniya RPM keynote/workshop</td>
+        <td class="type" data-label="Type">event</td>
+        <td class="pathways" data-label="Pathways">education, practice_change, reach</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Official 2024 timeline records online and in-person events including PMI Denmark keynote, Scotland apprenticeship session for 50 people, ACOSTE conference, APM workshop, Vavuniya keynote/workshop, and Northumbria video assignment support.</td>
+      </tr>
+      
+      <tr data-type="event" data-pathways="adoption education reach research" data-search="university of westminster manifesto launch event adoption education reach research official 2019 timeline states university of basque country researchers validated 8 principles and added engagement and transparency; manifesto had 21 initial signatories including apm, pmi uk/spain links, aeipro, association of sustainability practitioners, arup and universities. https://www.responsiblepm.com/2019">
+        <td class="title" data-label="Title">University of Westminster Manifesto launch</td>
+        <td class="type" data-label="Type">event</td>
+        <td class="pathways" data-label="Pathways">adoption, education, reach, research</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Official 2019 timeline states University of Basque Country researchers validated 8 principles and added Engagement and Transparency; Manifesto had 21 initial signatories including APM, PMI UK/Spain links, AEIPRO, Association of Sustainability Practitioners, Arup and universities.</td>
+      </tr>
+      
+      <tr data-type="event" data-pathways="practice_change reach" data-search="virtual internships in project management event practice_change reach official page says rpm collaborated with apm, uk major projects authority and uk universities to develop a virtual internship pilot responding to covid-19; sochitel opportunity offered project planning and benefits-evaluation experience. https://www.responsiblepm.com/virtual-internships">
+        <td class="title" data-label="Title">Virtual Internships in Project Management</td>
+        <td class="type" data-label="Type">event</td>
+        <td class="pathways" data-label="Pathways">practice_change, reach</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Official page says RPM collaborated with APM, UK Major Projects Authority and UK universities to develop a virtual internship pilot responding to COVID-19; Sochitel opportunity offered project planning and benefits-evaluation experience.</td>
+      </tr>
+      
+      <tr data-type="movement" data-pathways="unknown" data-search="responsible project management movement movement unknown central movement hub used to connect all evidence-table records. none">
+        <td class="title" data-label="Title">Responsible Project Management movement</td>
+        <td class="type" data-label="Type">movement</td>
+        <td class="pathways" data-label="Pathways">unknown</td>
+        <td class="strength" data-label="Evidence">0</td>
+        <td class="summary-col" data-label="Summary">Central movement hub used to connect all evidence-table records.</td>
+      </tr>
+      
+      <tr data-type="organisation" data-pathways="adoption reach" data-search="acoste organisation adoption reach public linkedin-accessible acoste post says acoste signed up to the rpm manifesto early in 2024 with a conference signing ceremony. https://www.linkedin.com/posts/acoste-limited_responsibleprojectmanagement-acoste-collaboration-activity-7201839805293281281-5vz6">
+        <td class="title" data-label="Title">ACOSTE</td>
+        <td class="type" data-label="Type">organisation</td>
+        <td class="pathways" data-label="Pathways">adoption, reach</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Public LinkedIn-accessible ACOSTE post says ACOSTE signed up to the RPM Manifesto early in 2024 with a conference signing ceremony.</td>
+      </tr>
+      
+      <tr data-type="organisation" data-pathways="community policy_or_standards practice_change reach research" data-search="association for project management (apm) organisation community policy_or_standards practice_change reach research official 2020 timeline says apm suggested uk government should focus on responsible project management in written evidence to the house of commons pacac inquiry. | official campaign planned at least 21 events and a community of practice/sig accessible to learners and professionals from at least 21 countries. | apm report says the event gathered around 60 project professionals and explored rpm and principles of sustainability, ethics and social responsibility. | apm blog explains the rationale for 2021 as international year of rpm and identifies karen thompson as co-creator. | apm webinar page says karen thompson and nigel williams presented rpm as an emerging collaboration between researchers and practitioners. | apm page states responsible pm seeks multiple forms of value for stakeholders in addition to financial value. | apm blog by samuel perera proposes applying responsible project management using the doughnut model. | youtube page identifies an apm webinar by karen thompson and nigel williams on 12 may 2020. https://www.apm.org.uk/blog/a-model-for-applying-responsible-project-management-the-doughnut/; https://www.apm.org.uk/blog/why-2021-will-be-the-international-year-of-responsible-project-management/; https://www.apm.org.uk/news/how-to-lead-a-project-responsibly-rpm-in-action/; https://www.apm.org.uk/news/responsible-project-management-webinar-1/; https://www.apm.org.uk/news/responsible-project-management-webinar/; https://www.responsiblepm.com/2020; https://www.responsiblepm.com/2021; https://www.youtube.com/watch?v=xhvmj5k_ddi">
+        <td class="title" data-label="Title">Association for Project Management (APM)</td>
+        <td class="type" data-label="Type">organisation</td>
+        <td class="pathways" data-label="Pathways">community, policy_or_standards, practice_change, reach, research</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Official 2020 timeline says APM suggested UK Government should focus on Responsible Project Management in written evidence to the House of Commons PACAC inquiry. | Official campaign planned at least 21 events and a community of practice/SIG accessible to learners and professionals from at least 21 countries. | APM report says the event gathered around 60 project professionals and explored RPM and principles of sustainability, ethics and social responsibility. | APM blog explains the rationale for 2021 as International Year of RPM and identifies Karen Thompson as co-creator. | APM webinar page says Karen Thompson and Nigel Williams presented RPM as an emerging collaboration between researchers and practitioners. | APM page states responsible PM seeks multiple forms of value for stakeholders in addition to financial value. | APM blog by Samuel Perera proposes applying responsible project management using the doughnut model. | YouTube page identifies an APM webinar by Karen Thompson and Nigel Williams on 12 May 2020.</td>
+      </tr>
+      
+      <tr data-type="organisation" data-pathways="education reach" data-search="bcs, the chartered institute for it organisation education reach bcs event page says the 2023 school was on responsible project management; official timeline says bcs selected rpm as its spring school theme. https://www.bcs.org/events-calendar/2023/march/webinar-rpm-and-project-case-studies/">
+        <td class="title" data-label="Title">BCS, The Chartered Institute for IT</td>
+        <td class="type" data-label="Type">organisation</td>
+        <td class="pathways" data-label="Pathways">education, reach</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">BCS event page says the 2023 school was on Responsible Project Management; official timeline says BCS selected RPM as its Spring School theme.</td>
+      </tr>
+      
+      <tr data-type="organisation" data-pathways="community education practice_change reach research" data-search="bournemouth university organisation community education practice_change reach research explains term responsible chosen to build on responsible management and prme; july 2018 workshop at bournemouth university brought practitioners, educators, researchers and students together. | official event page says rpm@bu 2021 was the first event of international year of rpm and showcased student work judged by pmi uk chapter. | official page lists student case studies on london 2012 olympics, rwanda project, northumberland project and heathrow terminal 3. | meetup page lists a public rpm group with 1,573 members and describes regular discussions, games and talks. | projectmanagement.com post cites bournemouth university’s responsible project management landing-page question and links rpm to triple-bottom-line thinking. https://www.meetup.com/responsible-project-management/; https://www.projectmanagement.com/blog-post/57598/rpm; https://www.responsiblepm.com/2021-rpm-case-studies; https://www.responsiblepm.com/our-story; https://www.responsiblepm.com/rpmbu-2021">
+        <td class="title" data-label="Title">Bournemouth University</td>
+        <td class="type" data-label="Type">organisation</td>
+        <td class="pathways" data-label="Pathways">community, education, practice_change, reach, research</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Explains term responsible chosen to build on Responsible Management and PRME; July 2018 workshop at Bournemouth University brought practitioners, educators, researchers and students together. | Official event page says RPM@BU 2021 was the first event of International Year of RPM and showcased student work judged by PMI UK Chapter. | Official page lists student case studies on London 2012 Olympics, Rwanda Project, Northumberland Project and Heathrow Terminal 3. | Meetup page lists a public RPM group with 1,573 members and describes regular discussions, games and talks. | ProjectManagement.com post cites Bournemouth University’s Responsible Project Management landing-page question and links RPM to triple-bottom-line thinking.</td>
+      </tr>
+      
+      <tr data-type="organisation" data-pathways="practice_change" data-search="club of rome organisation practice_change official toolkit page says how to get things done was created with the 50 percent, supported by the club of rome, as a companion to young person’s guide to systems change. https://www.responsiblepm.com/rpm-toolkit">
+        <td class="title" data-label="Title">Club of Rome</td>
+        <td class="type" data-label="Type">organisation</td>
+        <td class="pathways" data-label="Pathways">practice_change</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Official toolkit page says How To Get Things Done was created with The 50 Percent, supported by The Club of Rome, as a companion to Young Person’s Guide to Systems Change.</td>
+      </tr>
+      
+      <tr data-type="organisation" data-pathways="unknown" data-search="de gruyter organisation unknown google books lists the de gruyter handbook edited by beverly l. pasian and nigel l. williams, published jan 30 2023, 492 pages. | portsmouth portal abstracts the handbook as challenging tool/technique success narratives and reframing social/environmental responsibility. https://books.google.com/books/about/de_gruyter_handbook_of_responsible_proje.html?id=kmcoeaaaqbaj; https://researchportal.port.ac.uk/en/publications/de-gruyter-handbook-of-responsible-project-management">
+        <td class="title" data-label="Title">De Gruyter</td>
+        <td class="type" data-label="Type">organisation</td>
+        <td class="pathways" data-label="Pathways">unknown</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Google Books lists the De Gruyter Handbook edited by Beverly L. Pasian and Nigel L. Williams, published Jan 30 2023, 492 pages. | Portsmouth portal abstracts the handbook as challenging tool/technique success narratives and reframing social/environmental responsibility.</td>
+      </tr>
+      
+      <tr data-type="organisation" data-pathways="unknown" data-search="devex organisation unknown devex video uses “responsible project management” for beneficiary involvement in international development; no link to responsiblepm.com found. https://www.youtube.com/watch?v=th46jcfbskg">
+        <td class="title" data-label="Title">Devex</td>
+        <td class="type" data-label="Type">organisation</td>
+        <td class="pathways" data-label="Pathways">unknown</td>
+        <td class="strength" data-label="Evidence">1</td>
+        <td class="summary-col" data-label="Summary">Devex video uses “responsible project management” for beneficiary involvement in international development; no link to responsiblepm.com found.</td>
+      </tr>
+      
+      <tr data-type="organisation" data-pathways="unknown" data-search="gdf suez organisation unknown devex video uses “responsible project management” for beneficiary involvement in international development; no link to responsiblepm.com found. https://www.youtube.com/watch?v=th46jcfbskg">
+        <td class="title" data-label="Title">GDF Suez</td>
+        <td class="type" data-label="Type">organisation</td>
+        <td class="pathways" data-label="Pathways">unknown</td>
+        <td class="strength" data-label="Evidence">1</td>
+        <td class="summary-col" data-label="Summary">Devex video uses “responsible project management” for beneficiary involvement in international development; no link to responsiblepm.com found.</td>
+      </tr>
+      
+      <tr data-type="organisation" data-pathways="unknown" data-search="gleeds organisation unknown official timeline says gleeds signed on behalf of circa 2,000 project professionals worldwide after an rpm presentation. https://www.responsiblepm.com/2020">
+        <td class="title" data-label="Title">Gleeds</td>
+        <td class="type" data-label="Type">organisation</td>
+        <td class="pathways" data-label="Pathways">unknown</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Official timeline says Gleeds signed on behalf of circa 2,000 project professionals worldwide after an RPM presentation.</td>
+      </tr>
+      
+      <tr data-type="organisation" data-pathways="practice_change research" data-search="ipma serbia organisation practice_change research ipma serbia article presents a responsible project value chain and framework for introducing contemporary sustainable practices through rpm principles. https://publications.ipma.rs/article/advancing-sustainable-practices-through-responsible-project-management-principles/">
+        <td class="title" data-label="Title">IPMA Serbia</td>
+        <td class="type" data-label="Type">organisation</td>
+        <td class="pathways" data-label="Pathways">practice_change, research</td>
+        <td class="strength" data-label="Evidence">3</td>
+        <td class="summary-col" data-label="Summary">IPMA Serbia article presents a responsible project value chain and framework for introducing contemporary sustainable practices through RPM principles.</td>
+      </tr>
+      
+      <tr data-type="organisation" data-pathways="education research" data-search="international journal of project management organisation education research international journal of project management article argues for responsible project management education centered on theoretical plurality and reflective pedagogy. https://linkinghub.elsevier.com/retrieve/pii/s0263786317300984">
+        <td class="title" data-label="Title">International Journal of Project Management</td>
+        <td class="type" data-label="Type">organisation</td>
+        <td class="pathways" data-label="Pathways">education, research</td>
+        <td class="strength" data-label="Evidence">2</td>
+        <td class="summary-col" data-label="Summary">International Journal of Project Management article argues for responsible project management education centered on theoretical plurality and reflective pedagogy.</td>
+      </tr>
+      
+      <tr data-type="organisation" data-pathways="education practice_change research" data-search="international project management association (ipma) organisation education practice_change research ipma states 2021 is international year of rpm and describes rpm as a call to action for all project professionals. | ipma publication describes development and pilot reliability of a responsible project management education scale in croatian higher institutions. | ipma world congress article presents evidence on introducing sustainability, circular economy and esg principles into project management. | ipma serbia article presents a responsible project value chain and framework for introducing contemporary sustainable practices through rpm principles. | turku university page says respro aims to improve people skills in project management education and include principles of responsible leadership in pm education. https://ipma.world/2021-is-international-year-of-responsible-project-management/; https://publications.ipma.rs/article/advancing-sustainable-practices-through-responsible-project-management-principles/; https://publications.ipma.world/conference/10th-ipma-research-conference-value-co-creation-in-the-project-society/articles/10rc202224/; https://publications.ipma.world/conference/33rd-ipma-world-congress/articles/33wc202412/; https://www.tuas.fi/en/research-and-development/projects/respro-responsible-leadership-developing-people-sk/">
+        <td class="title" data-label="Title">International Project Management Association (IPMA)</td>
+        <td class="type" data-label="Type">organisation</td>
+        <td class="pathways" data-label="Pathways">education, practice_change, research</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">IPMA states 2021 is International Year of RPM and describes RPM as a call to action for all project professionals. | IPMA publication describes development and pilot reliability of a responsible project management education scale in Croatian higher institutions. | IPMA World Congress article presents evidence on introducing sustainability, circular economy and ESG principles into project management. | IPMA Serbia article presents a responsible project value chain and framework for introducing contemporary sustainable practices through RPM principles. | Turku University page says RESPRO aims to improve people skills in project management education and include principles of responsible leadership in PM education.</td>
+      </tr>
+      
+      <tr data-type="organisation" data-pathways="research" data-search="journal of modern project management organisation research journal of modern project management article proposes responsible project management beyond triple constraints, drawing on responsible innovation and social demands. https://journalmodernpm.com/manuscript/index.php/jmpm/article/view/224">
+        <td class="title" data-label="Title">Journal of Modern Project Management</td>
+        <td class="type" data-label="Type">organisation</td>
+        <td class="pathways" data-label="Pathways">research</td>
+        <td class="strength" data-label="Evidence">1</td>
+        <td class="summary-col" data-label="Summary">Journal of Modern Project Management article proposes Responsible Project Management beyond triple constraints, drawing on responsible innovation and social demands.</td>
+      </tr>
+      
+      <tr data-type="organisation" data-pathways="adoption education practice_change research" data-search="liverpool john moores university (ljmu) organisation adoption education practice_change research paper states rpm is managing projects with conscious attention to intended and unintended impacts, and frames the ten manifesto principles as practice guidance. https://researchonline.ljmu.ac.uk/id/eprint/25791/7/mind%20the%20gap%20exploring%20expectations%20for%20project%20practice%20in%20responsible%20project%20management.pdf">
+        <td class="title" data-label="Title">Liverpool John Moores University (LJMU)</td>
+        <td class="type" data-label="Type">organisation</td>
+        <td class="pathways" data-label="Pathways">adoption, education, practice_change, research</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Paper states RPM is managing projects with conscious attention to intended and unintended impacts, and frames the ten Manifesto principles as practice guidance.</td>
+      </tr>
+      
+      <tr data-type="organisation" data-pathways="education research" data-search="mdpi education sciences organisation education research mdpi article explores responsible project management education and concludes nine characteristics. https://www.mdpi.com/2227-7102/9/1/2">
+        <td class="title" data-label="Title">MDPI Education Sciences</td>
+        <td class="type" data-label="Type">organisation</td>
+        <td class="pathways" data-label="Pathways">education, research</td>
+        <td class="strength" data-label="Evidence">2</td>
+        <td class="summary-col" data-label="Summary">MDPI article explores responsible project management education and concludes nine characteristics.</td>
+      </tr>
+      
+      <tr data-type="organisation" data-pathways="education reach" data-search="pmi uk chapter organisation education reach official event page says rpm@bu 2021 was the first event of international year of rpm and showcased student work judged by pmi uk chapter. | apm report says the event gathered around 60 project professionals and explored rpm and principles of sustainability, ethics and social responsibility. https://www.apm.org.uk/news/how-to-lead-a-project-responsibly-rpm-in-action/; https://www.responsiblepm.com/rpmbu-2021">
+        <td class="title" data-label="Title">PMI UK Chapter</td>
+        <td class="type" data-label="Type">organisation</td>
+        <td class="pathways" data-label="Pathways">education, reach</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Official event page says RPM@BU 2021 was the first event of International Year of RPM and showcased student work judged by PMI UK Chapter. | APM report says the event gathered around 60 project professionals and explored RPM and principles of sustainability, ethics and social responsibility.</td>
+      </tr>
+      
+      <tr data-type="organisation" data-pathways="adoption" data-search="perconpro organisation adoption german page states support for the manifesto for responsible project management and links to responsiblepm.com. https://perconpro.eu/projektwirtschaft/responsible-project-management/">
+        <td class="title" data-label="Title">PerConPro</td>
+        <td class="type" data-label="Type">organisation</td>
+        <td class="pathways" data-label="Pathways">adoption</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">German page states support for the Manifesto for Responsible Project Management and links to responsiblepm.com.</td>
+      </tr>
+      
+      <tr data-type="organisation" data-pathways="unknown" data-search="project chatter organisation unknown youtube page describes a project chatter episode on what rpm is and how to support responsible, environmentally aware project managers. https://www.youtube.com/watch?v=x-jbx-5cxh0">
+        <td class="title" data-label="Title">Project Chatter</td>
+        <td class="type" data-label="Type">organisation</td>
+        <td class="pathways" data-label="Pathways">unknown</td>
+        <td class="strength" data-label="Evidence">2</td>
+        <td class="summary-col" data-label="Summary">YouTube page describes a Project Chatter episode on what RPM is and how to support responsible, environmentally aware project managers.</td>
+      </tr>
+      
+      <tr data-type="organisation" data-pathways="education reach" data-search="project management institute (pmi) organisation education reach official event page says rpm@bu 2021 was the first event of international year of rpm and showcased student work judged by pmi uk chapter. | apm report says the event gathered around 60 project professionals and explored rpm and principles of sustainability, ethics and social responsibility. | projectmanagement.com post cites bournemouth university’s responsible project management landing-page question and links rpm to triple-bottom-line thinking. https://www.apm.org.uk/news/how-to-lead-a-project-responsibly-rpm-in-action/; https://www.projectmanagement.com/blog-post/57598/rpm; https://www.responsiblepm.com/rpmbu-2021">
+        <td class="title" data-label="Title">Project Management Institute (PMI)</td>
+        <td class="type" data-label="Type">organisation</td>
+        <td class="pathways" data-label="Pathways">education, reach</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Official event page says RPM@BU 2021 was the first event of International Year of RPM and showcased student work judged by PMI UK Chapter. | APM report says the event gathered around 60 project professionals and explored RPM and principles of sustainability, ethics and social responsibility. | ProjectManagement.com post cites Bournemouth University’s Responsible Project Management landing-page question and links RPM to triple-bottom-line thinking.</td>
+      </tr>
+      
+      <tr data-type="organisation" data-pathways="education" data-search="projectmanagement.com organisation education projectmanagement.com post cites bournemouth university’s responsible project management landing-page question and links rpm to triple-bottom-line thinking. https://www.projectmanagement.com/blog-post/57598/rpm">
+        <td class="title" data-label="Title">ProjectManagement.com</td>
+        <td class="type" data-label="Type">organisation</td>
+        <td class="pathways" data-label="Pathways">education</td>
+        <td class="strength" data-label="Evidence">2</td>
+        <td class="summary-col" data-label="Summary">ProjectManagement.com post cites Bournemouth University’s Responsible Project Management landing-page question and links RPM to triple-bottom-line thinking.</td>
+      </tr>
+      
+      <tr data-type="organisation" data-pathways="education" data-search="qmp management organisation education course page offers responsible project management training to understand principles, align projects with csr strategy and manage responsible project risks; no explicit responsiblepm.com connection found. https://www.qmp-management.net/en/training-p007-responsible-project-management.html">
+        <td class="title" data-label="Title">QMP Management</td>
+        <td class="type" data-label="Type">organisation</td>
+        <td class="pathways" data-label="Pathways">education</td>
+        <td class="strength" data-label="Evidence">1</td>
+        <td class="summary-col" data-label="Summary">Course page offers Responsible Project Management training to understand principles, align projects with CSR strategy and manage responsible project risks; no explicit responsiblepm.com connection found.</td>
+      </tr>
+      
+      <tr data-type="organisation" data-pathways="education" data-search="respro organisation education turku university page says respro aims to improve people skills in project management education and include principles of responsible leadership in pm education. https://www.tuas.fi/en/research-and-development/projects/respro-responsible-leadership-developing-people-sk/">
+        <td class="title" data-label="Title">RESPRO</td>
+        <td class="type" data-label="Type">organisation</td>
+        <td class="pathways" data-label="Pathways">education</td>
+        <td class="strength" data-label="Evidence">2</td>
+        <td class="summary-col" data-label="Summary">Turku University page says RESPRO aims to improve people skills in project management education and include principles of responsible leadership in PM education.</td>
+      </tr>
+      
+      <tr data-type="organisation" data-pathways="research" data-search="sage organisation research sage case page lists “unmiss hospital upgrade project in south sudan: a case of responsible project management” by karen m. thompson, publication year 2026, doi 10.4135/9798348846169. https://sk.sagepub.com/cases/unmiss-hospital-project-south-sudan-responsible-project-management">
+        <td class="title" data-label="Title">SAGE</td>
+        <td class="type" data-label="Type">organisation</td>
+        <td class="pathways" data-label="Pathways">research</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">SAGE case page lists “UNMISS Hospital Upgrade Project in South Sudan: A Case of Responsible Project Management” by Karen M. Thompson, publication year 2026, DOI 10.4135/9798348846169.</td>
+      </tr>
+      
+      <tr data-type="organisation" data-pathways="unknown" data-search="schumacher institute organisation unknown official page describes rpm studio as a learning space with the schumacher institute for better outcomes for people, planet and prosperity. | official homepage says rpm joined the schumacher institute as a supported project in 2023 to extend resources for sustainability and systems thinking. https://www.responsiblepm.com; https://www.responsiblepm.com/the-rpm-studio">
+        <td class="title" data-label="Title">Schumacher Institute</td>
+        <td class="type" data-label="Type">organisation</td>
+        <td class="pathways" data-label="Pathways">unknown</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Official page describes RPM Studio as a learning space with the Schumacher Institute for better outcomes for people, planet and prosperity. | Official homepage says RPM joined the Schumacher Institute as a supported project in 2023 to extend resources for sustainability and systems thinking.</td>
+      </tr>
+      
+      <tr data-type="organisation" data-pathways="unknown" data-search="sochitel organisation unknown official page says rpm collaborated with apm, uk major projects authority and uk universities to develop a virtual internship pilot responding to covid-19; sochitel opportunity offered project planning and benefits-evaluation experience. https://www.responsiblepm.com/virtual-internships">
+        <td class="title" data-label="Title">Sochitel</td>
+        <td class="type" data-label="Type">organisation</td>
+        <td class="pathways" data-label="Pathways">unknown</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Official page says RPM collaborated with APM, UK Major Projects Authority and UK universities to develop a virtual internship pilot responding to COVID-19; Sochitel opportunity offered project planning and benefits-evaluation experience.</td>
+      </tr>
+      
+      <tr data-type="organisation" data-pathways="research" data-search="trc companies organisation research trc article says rpm goes beyond time/budget and references the rpm initiative’s 10 principles. https://www.trccompanies.com/insights/fostering-sustainability-through-responsible-project-management/">
+        <td class="title" data-label="Title">TRC Companies</td>
+        <td class="type" data-label="Type">organisation</td>
+        <td class="pathways" data-label="Pathways">research</td>
+        <td class="strength" data-label="Evidence">2</td>
+        <td class="summary-col" data-label="Summary">TRC article says RPM goes beyond time/budget and references the RPM Initiative’s 10 principles.</td>
+      </tr>
+      
+      <tr data-type="organisation" data-pathways="practice_change" data-search="the 50 percent organisation practice_change official toolkit page says how to get things done was created with the 50 percent, supported by the club of rome, as a companion to young person’s guide to systems change. https://www.responsiblepm.com/rpm-toolkit">
+        <td class="title" data-label="Title">The 50 Percent</td>
+        <td class="type" data-label="Type">organisation</td>
+        <td class="pathways" data-label="Pathways">practice_change</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Official toolkit page says How To Get Things Done was created with The 50 Percent, supported by The Club of Rome, as a companion to Young Person’s Guide to Systems Change.</td>
+      </tr>
+      
+      <tr data-type="organisation" data-pathways="education" data-search="turku university of applied sciences organisation education turku university page says respro aims to improve people skills in project management education and include principles of responsible leadership in pm education. https://www.tuas.fi/en/research-and-development/projects/respro-responsible-leadership-developing-people-sk/">
+        <td class="title" data-label="Title">Turku University of Applied Sciences</td>
+        <td class="type" data-label="Type">organisation</td>
+        <td class="pathways" data-label="Pathways">education</td>
+        <td class="strength" data-label="Evidence">2</td>
+        <td class="summary-col" data-label="Summary">Turku University page says RESPRO aims to improve people skills in project management education and include principles of responsible leadership in PM education.</td>
+      </tr>
+      
+      <tr data-type="organisation" data-pathways="policy_or_standards" data-search="uk major projects authority organisation policy_or_standards official page says rpm collaborated with apm, uk major projects authority and uk universities to develop a virtual internship pilot responding to covid-19; sochitel opportunity offered project planning and benefits-evaluation experience. https://www.responsiblepm.com/virtual-internships">
+        <td class="title" data-label="Title">UK Major Projects Authority</td>
+        <td class="type" data-label="Type">organisation</td>
+        <td class="pathways" data-label="Pathways">policy_or_standards</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Official page says RPM collaborated with APM, UK Major Projects Authority and UK universities to develop a virtual internship pilot responding to COVID-19; Sochitel opportunity offered project planning and benefits-evaluation experience.</td>
+      </tr>
+      
+      <tr data-type="organisation" data-pathways="policy_or_standards" data-search="uk parliament / house of commons pacac organisation policy_or_standards official 2020 timeline says apm suggested uk government should focus on responsible project management in written evidence to the house of commons pacac inquiry. https://www.responsiblepm.com/2020">
+        <td class="title" data-label="Title">UK Parliament / House of Commons PACAC</td>
+        <td class="type" data-label="Type">organisation</td>
+        <td class="pathways" data-label="Pathways">policy_or_standards</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Official 2020 timeline says APM suggested UK Government should focus on Responsible Project Management in written evidence to the House of Commons PACAC inquiry.</td>
+      </tr>
+      
+      <tr data-type="organisation" data-pathways="education practice_change research" data-search="un prme organisation education practice_change research explains term responsible chosen to build on responsible management and prme; july 2018 workshop at bournemouth university brought practitioners, educators, researchers and students together. | apm blog explains the rationale for 2021 as international year of rpm and identifies karen thompson as co-creator. | mdpi article explores responsible project management education and concludes nine characteristics. https://www.apm.org.uk/blog/why-2021-will-be-the-international-year-of-responsible-project-management/; https://www.mdpi.com/2227-7102/9/1/2; https://www.responsiblepm.com/our-story">
+        <td class="title" data-label="Title">UN PRME</td>
+        <td class="type" data-label="Type">organisation</td>
+        <td class="pathways" data-label="Pathways">education, practice_change, research</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Explains term responsible chosen to build on Responsible Management and PRME; July 2018 workshop at Bournemouth University brought practitioners, educators, researchers and students together. | APM blog explains the rationale for 2021 as International Year of RPM and identifies Karen Thompson as co-creator. | MDPI article explores responsible project management education and concludes nine characteristics.</td>
+      </tr>
+      
+      <tr data-type="organisation" data-pathways="education" data-search="university of portsmouth organisation education guide defines rpm and provides principles and practical guidance; portsmouth portal records 2018 edition as 56 pages and 2019 edition as 61 pages. | portsmouth portal abstracts the handbook as challenging tool/technique success narratives and reframing social/environmental responsibility. https://researchportal.port.ac.uk/en/publications/a-guide-to-responsible-project-management; https://researchportal.port.ac.uk/en/publications/de-gruyter-handbook-of-responsible-project-management">
+        <td class="title" data-label="Title">University of Portsmouth</td>
+        <td class="type" data-label="Type">organisation</td>
+        <td class="pathways" data-label="Pathways">education</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Guide defines RPM and provides principles and practical guidance; Portsmouth portal records 2018 edition as 56 pages and 2019 edition as 61 pages. | Portsmouth portal abstracts the handbook as challenging tool/technique success narratives and reframing social/environmental responsibility.</td>
+      </tr>
+      
+      <tr data-type="organisation" data-pathways="unknown" data-search="velociteach organisation unknown velociteach episode describes karen thompson and nigel williams as co-creators of rpm and frames the initiative as accelerating sdgs. https://www.velociteach.com/manage-this-podcast/taking-responsibility-in-project-management/">
+        <td class="title" data-label="Title">Velociteach</td>
+        <td class="type" data-label="Type">organisation</td>
+        <td class="pathways" data-label="Pathways">unknown</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Velociteach episode describes Karen Thompson and Nigel Williams as co-creators of RPM and frames the initiative as accelerating SDGs.</td>
+      </tr>
+      
+      <tr data-type="organisation" data-pathways="reach" data-search="youtube organisation reach youtube page identifies an apm webinar by karen thompson and nigel williams on 12 may 2020. | video page says mike clayton interviewed dr karen thompson, co-founder of rpm, about what rpm means for the profession. | youtube page describes a project chatter episode on what rpm is and how to support responsible, environmentally aware project managers. | devex video uses “responsible project management” for beneficiary involvement in international development; no link to responsiblepm.com found. https://www.youtube.com/watch?v=xhvmj5k_ddi; https://www.youtube.com/watch?v=b6fmbsm7yxo; https://www.youtube.com/watch?v=th46jcfbskg; https://www.youtube.com/watch?v=x-jbx-5cxh0">
+        <td class="title" data-label="Title">YouTube</td>
+        <td class="type" data-label="Type">organisation</td>
+        <td class="pathways" data-label="Pathways">reach</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">YouTube page identifies an APM webinar by Karen Thompson and Nigel Williams on 12 May 2020. | Video page says Mike Clayton interviewed Dr Karen Thompson, co-founder of RPM, about what RPM means for the profession. | YouTube page describes a Project Chatter episode on what RPM is and how to support responsible, environmentally aware project managers. | Devex video uses “responsible project management” for beneficiary involvement in international development; no link to responsiblepm.com found.</td>
+      </tr>
+      
+      <tr data-type="person" data-pathways="unknown" data-search="beverly l. pasian person unknown google books lists the de gruyter handbook edited by beverly l. pasian and nigel l. williams, published jan 30 2023, 492 pages. https://books.google.com/books/about/de_gruyter_handbook_of_responsible_proje.html?id=kmcoeaaaqbaj">
+        <td class="title" data-label="Title">Beverly L. Pasian</td>
+        <td class="type" data-label="Type">person</td>
+        <td class="pathways" data-label="Pathways">unknown</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Google Books lists the De Gruyter Handbook edited by Beverly L. Pasian and Nigel L. Williams, published Jan 30 2023, 492 pages.</td>
+      </tr>
+      
+      <tr data-type="person" data-pathways="research" data-search="bukłaha person research jmfs article examines socially responsible project management and directions for sustainable project-related activities. https://econjournals.sgh.waw.pl/jmfs/article/view/2490">
+        <td class="title" data-label="Title">Bukłaha</td>
+        <td class="type" data-label="Type">person</td>
+        <td class="pathways" data-label="Pathways">research</td>
+        <td class="strength" data-label="Evidence">2</td>
+        <td class="summary-col" data-label="Summary">JMFS article examines socially responsible project management and directions for sustainable project-related activities.</td>
+      </tr>
+      
+      <tr data-type="person" data-pathways="education research" data-search="cicmil person education research international journal of project management article argues for responsible project management education centered on theoretical plurality and reflective pedagogy. https://linkinghub.elsevier.com/retrieve/pii/s0263786317300984">
+        <td class="title" data-label="Title">Cicmil</td>
+        <td class="type" data-label="Type">person</td>
+        <td class="pathways" data-label="Pathways">education, research</td>
+        <td class="strength" data-label="Evidence">2</td>
+        <td class="summary-col" data-label="Summary">International Journal of Project Management article argues for responsible project management education centered on theoretical plurality and reflective pedagogy.</td>
+      </tr>
+      
+      <tr data-type="person" data-pathways="community practice_change" data-search="etukakpan person community practice_change study uses csr and stakeholder theories to examine community interest and responsible project management practices in nigerian construction projects. https://eprints.bournemouth.ac.uk/40563/">
+        <td class="title" data-label="Title">Etukakpan</td>
+        <td class="type" data-label="Type">person</td>
+        <td class="pathways" data-label="Pathways">community, practice_change</td>
+        <td class="strength" data-label="Evidence">3</td>
+        <td class="summary-col" data-label="Summary">Study uses CSR and stakeholder theories to examine community interest and responsible project management practices in Nigerian construction projects.</td>
+      </tr>
+      
+      <tr data-type="person" data-pathways="education research" data-search="gaggiotti person education research international journal of project management article argues for responsible project management education centered on theoretical plurality and reflective pedagogy. https://linkinghub.elsevier.com/retrieve/pii/s0263786317300984">
+        <td class="title" data-label="Title">Gaggiotti</td>
+        <td class="type" data-label="Type">person</td>
+        <td class="pathways" data-label="Pathways">education, research</td>
+        <td class="strength" data-label="Evidence">2</td>
+        <td class="summary-col" data-label="Summary">International Journal of Project Management article argues for responsible project management education centered on theoretical plurality and reflective pedagogy.</td>
+      </tr>
+      
+      <tr data-type="person" data-pathways="research" data-search="hasan person research journal of modern project management article proposes responsible project management beyond triple constraints, drawing on responsible innovation and social demands. https://journalmodernpm.com/manuscript/index.php/jmpm/article/view/224">
+        <td class="title" data-label="Title">Hasan</td>
+        <td class="type" data-label="Type">person</td>
+        <td class="pathways" data-label="Pathways">research</td>
+        <td class="strength" data-label="Evidence">1</td>
+        <td class="summary-col" data-label="Summary">Journal of Modern Project Management article proposes Responsible Project Management beyond triple constraints, drawing on responsible innovation and social demands.</td>
+      </tr>
+      
+      <tr data-type="person" data-pathways="research" data-search="juchniewicz person research jmfs article examines socially responsible project management and directions for sustainable project-related activities. https://econjournals.sgh.waw.pl/jmfs/article/view/2490">
+        <td class="title" data-label="Title">Juchniewicz</td>
+        <td class="type" data-label="Type">person</td>
+        <td class="pathways" data-label="Pathways">research</td>
+        <td class="strength" data-label="Evidence">2</td>
+        <td class="summary-col" data-label="Summary">JMFS article examines socially responsible project management and directions for sustainable project-related activities.</td>
+      </tr>
+      
+      <tr data-type="person" data-pathways="reach research" data-search="karen thompson person reach research apm blog explains the rationale for 2021 as international year of rpm and identifies karen thompson as co-creator. | apm webinar page says karen thompson and nigel williams presented rpm as an emerging collaboration between researchers and practitioners. | youtube page identifies an apm webinar by karen thompson and nigel williams on 12 may 2020. | video page says mike clayton interviewed dr karen thompson, co-founder of rpm, about what rpm means for the profession. | velociteach episode describes karen thompson and nigel williams as co-creators of rpm and frames the initiative as accelerating sdgs. | doi page lists karen thompson and nigel williams article “2021 is international year of responsible project management” in epmj 11(2), pp. 50–52. | sage case page lists “unmiss hospital upgrade project in south sudan: a case of responsible project management” by karen m. thompson, publication year 2026, doi 10.4135/9798348846169. http://doi.fil.bg.ac.rs/volume.php?pt=journals&amp;issue=epmj-2021-11-2&amp;i=6; https://sk.sagepub.com/cases/unmiss-hospital-project-south-sudan-responsible-project-management; https://www.apm.org.uk/blog/why-2021-will-be-the-international-year-of-responsible-project-management/; https://www.apm.org.uk/news/responsible-project-management-webinar/; https://www.velociteach.com/manage-this-podcast/taking-responsibility-in-project-management/; https://www.youtube.com/watch?v=xhvmj5k_ddi; https://www.youtube.com/watch?v=b6fmbsm7yxo">
+        <td class="title" data-label="Title">Karen Thompson</td>
+        <td class="type" data-label="Type">person</td>
+        <td class="pathways" data-label="Pathways">reach, research</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">APM blog explains the rationale for 2021 as International Year of RPM and identifies Karen Thompson as co-creator. | APM webinar page says Karen Thompson and Nigel Williams presented RPM as an emerging collaboration between researchers and practitioners. | YouTube page identifies an APM webinar by Karen Thompson and Nigel Williams on 12 May 2020. | Video page says Mike Clayton interviewed Dr Karen Thompson, co-founder of RPM, about what RPM means for the profession. | Velociteach episode describes Karen Thompson and Nigel Williams as co-creators of RPM and frames the initiative as accelerating SDGs. | DOI page lists Karen Thompson and Nigel Williams article “2021 Is International Year of Responsible Project Management” in EPMJ 11(2), pp. 50–52. | SAGE case page lists “UNMISS Hospital Upgrade Project in South Sudan: A Case of Responsible Project Management” by Karen M. Thompson, publication year 2026, DOI 10.4135/9798348846169.</td>
+      </tr>
+      
+      <tr data-type="person" data-pathways="unknown" data-search="mike clayton person unknown video page says mike clayton interviewed dr karen thompson, co-founder of rpm, about what rpm means for the profession. https://www.youtube.com/watch?v=b6fmbsm7yxo">
+        <td class="title" data-label="Title">Mike Clayton</td>
+        <td class="type" data-label="Type">person</td>
+        <td class="pathways" data-label="Pathways">unknown</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Video page says Mike Clayton interviewed Dr Karen Thompson, co-founder of RPM, about what RPM means for the profession.</td>
+      </tr>
+      
+      <tr data-type="person" data-pathways="reach research" data-search="nigel williams person reach research apm webinar page says karen thompson and nigel williams presented rpm as an emerging collaboration between researchers and practitioners. | youtube page identifies an apm webinar by karen thompson and nigel williams on 12 may 2020. | velociteach episode describes karen thompson and nigel williams as co-creators of rpm and frames the initiative as accelerating sdgs. | doi page lists karen thompson and nigel williams article “2021 is international year of responsible project management” in epmj 11(2), pp. 50–52. | google books lists the de gruyter handbook edited by beverly l. pasian and nigel l. williams, published jan 30 2023, 492 pages. http://doi.fil.bg.ac.rs/volume.php?pt=journals&amp;issue=epmj-2021-11-2&amp;i=6; https://books.google.com/books/about/de_gruyter_handbook_of_responsible_proje.html?id=kmcoeaaaqbaj; https://www.apm.org.uk/news/responsible-project-management-webinar/; https://www.velociteach.com/manage-this-podcast/taking-responsibility-in-project-management/; https://www.youtube.com/watch?v=xhvmj5k_ddi">
+        <td class="title" data-label="Title">Nigel Williams</td>
+        <td class="type" data-label="Type">person</td>
+        <td class="pathways" data-label="Pathways">reach, research</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">APM webinar page says Karen Thompson and Nigel Williams presented RPM as an emerging collaboration between researchers and practitioners. | YouTube page identifies an APM webinar by Karen Thompson and Nigel Williams on 12 May 2020. | Velociteach episode describes Karen Thompson and Nigel Williams as co-creators of RPM and frames the initiative as accelerating SDGs. | DOI page lists Karen Thompson and Nigel Williams article “2021 Is International Year of Responsible Project Management” in EPMJ 11(2), pp. 50–52. | Google Books lists the De Gruyter Handbook edited by Beverly L. Pasian and Nigel L. Williams, published Jan 30 2023, 492 pages.</td>
+      </tr>
+      
+      <tr data-type="person" data-pathways="unknown" data-search="samuel perera person unknown apm blog by samuel perera proposes applying responsible project management using the doughnut model. https://www.apm.org.uk/blog/a-model-for-applying-responsible-project-management-the-doughnut/">
+        <td class="title" data-label="Title">Samuel Perera</td>
+        <td class="type" data-label="Type">person</td>
+        <td class="pathways" data-label="Pathways">unknown</td>
+        <td class="strength" data-label="Evidence">2</td>
+        <td class="summary-col" data-label="Summary">APM blog by Samuel Perera proposes applying responsible project management using the doughnut model.</td>
+      </tr>
+      
+      <tr data-type="person" data-pathways="research" data-search="sato person research journal of modern project management article proposes responsible project management beyond triple constraints, drawing on responsible innovation and social demands. https://journalmodernpm.com/manuscript/index.php/jmpm/article/view/224">
+        <td class="title" data-label="Title">Sato</td>
+        <td class="type" data-label="Type">person</td>
+        <td class="pathways" data-label="Pathways">research</td>
+        <td class="strength" data-label="Evidence">1</td>
+        <td class="summary-col" data-label="Summary">Journal of Modern Project Management article proposes Responsible Project Management beyond triple constraints, drawing on responsible innovation and social demands.</td>
+      </tr>
+      
+      <tr data-type="person" data-pathways="education research" data-search="schipper person education research mdpi article explores responsible project management education and concludes nine characteristics. https://www.mdpi.com/2227-7102/9/1/2">
+        <td class="title" data-label="Title">Schipper</td>
+        <td class="type" data-label="Type">person</td>
+        <td class="pathways" data-label="Pathways">education, research</td>
+        <td class="strength" data-label="Evidence">2</td>
+        <td class="summary-col" data-label="Summary">MDPI article explores responsible project management education and concludes nine characteristics.</td>
+      </tr>
+      
+      <tr data-type="person" data-pathways="unknown" data-search="shirley thompson person unknown  none">
+        <td class="title" data-label="Title">Shirley Thompson</td>
+        <td class="type" data-label="Type">person</td>
+        <td class="pathways" data-label="Pathways">unknown</td>
+        <td class="strength" data-label="Evidence">0</td>
+        <td class="summary-col" data-label="Summary"></td>
+      </tr>
+      
+      <tr data-type="person" data-pathways="education research" data-search="silvius person education research mdpi article explores responsible project management education and concludes nine characteristics. https://www.mdpi.com/2227-7102/9/1/2">
+        <td class="title" data-label="Title">Silvius</td>
+        <td class="type" data-label="Type">person</td>
+        <td class="pathways" data-label="Pathways">education, research</td>
+        <td class="strength" data-label="Evidence">2</td>
+        <td class="summary-col" data-label="Summary">MDPI article explores responsible project management education and concludes nine characteristics.</td>
+      </tr>
+      
+      <tr data-type="person" data-pathways="research" data-search="tinoco person research journal of modern project management article proposes responsible project management beyond triple constraints, drawing on responsible innovation and social demands. https://journalmodernpm.com/manuscript/index.php/jmpm/article/view/224">
+        <td class="title" data-label="Title">Tinoco</td>
+        <td class="type" data-label="Type">person</td>
+        <td class="pathways" data-label="Pathways">research</td>
+        <td class="strength" data-label="Evidence">1</td>
+        <td class="summary-col" data-label="Summary">Journal of Modern Project Management article proposes Responsible Project Management beyond triple constraints, drawing on responsible innovation and social demands.</td>
+      </tr>
+      
+      <tr data-type="person" data-pathways="research" data-search="trocki person research jmfs article examines socially responsible project management and directions for sustainable project-related activities. https://econjournals.sgh.waw.pl/jmfs/article/view/2490">
+        <td class="title" data-label="Title">Trocki</td>
+        <td class="type" data-label="Type">person</td>
+        <td class="pathways" data-label="Pathways">research</td>
+        <td class="strength" data-label="Evidence">2</td>
+        <td class="summary-col" data-label="Summary">JMFS article examines socially responsible project management and directions for sustainable project-related activities.</td>
+      </tr>
+      
+      <tr data-type="principle" data-pathways="adoption" data-search="anticipation principle adoption 10 principles: purpose, awareness, engagement, curiosity, uncertainty, anticipation, creativity, transparency, stewardship, balance | 10 principles; sustainable lifecycle; sdgs | all 10 principles | 10 principles | 10 manifesto principles; competencies | purpose, awareness, curiosity, uncertainty, anticipation, creativity, stewardship, balance https://eprints.bournemouth.ac.uk/40563/; https://researchonline.ljmu.ac.uk/id/eprint/25791/7/mind%20the%20gap%20exploring%20expectations%20for%20project%20practice%20in%20responsible%20project%20management.pdf; https://researchportal.port.ac.uk/en/publications/a-guide-to-responsible-project-management; https://static1.squarespace.com/static/5e1328c98c2a430ae97f1422/t/5e8dcf46341a0b2fd52ebc8b/1586351966323/rpm_web_booklet_final.pdf; https://www.responsiblepm.com/the-rpm-programme; https://www.trccompanies.com/insights/fostering-sustainability-through-responsible-project-management/">
+        <td class="title" data-label="Title">Anticipation</td>
+        <td class="type" data-label="Type">principle</td>
+        <td class="pathways" data-label="Pathways">adoption</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">10 principles: Purpose, Awareness, Engagement, Curiosity, Uncertainty, Anticipation, Creativity, Transparency, Stewardship, Balance | 10 principles; sustainable lifecycle; SDGs | All 10 principles | 10 principles | 10 Manifesto principles; competencies | Purpose, awareness, curiosity, uncertainty, anticipation, creativity, stewardship, balance</td>
+      </tr>
+      
+      <tr data-type="principle" data-pathways="adoption" data-search="awareness principle adoption 10 principles: purpose, awareness, engagement, curiosity, uncertainty, anticipation, creativity, transparency, stewardship, balance | 10 principles; sustainable lifecycle; sdgs | all 10 principles | 10 principles | 10 manifesto principles; competencies | purpose, awareness, curiosity, uncertainty, anticipation, creativity, stewardship, balance https://eprints.bournemouth.ac.uk/40563/; https://researchonline.ljmu.ac.uk/id/eprint/25791/7/mind%20the%20gap%20exploring%20expectations%20for%20project%20practice%20in%20responsible%20project%20management.pdf; https://researchportal.port.ac.uk/en/publications/a-guide-to-responsible-project-management; https://static1.squarespace.com/static/5e1328c98c2a430ae97f1422/t/5e8dcf46341a0b2fd52ebc8b/1586351966323/rpm_web_booklet_final.pdf; https://www.responsiblepm.com/the-rpm-programme; https://www.trccompanies.com/insights/fostering-sustainability-through-responsible-project-management/">
+        <td class="title" data-label="Title">Awareness</td>
+        <td class="type" data-label="Type">principle</td>
+        <td class="pathways" data-label="Pathways">adoption</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">10 principles: Purpose, Awareness, Engagement, Curiosity, Uncertainty, Anticipation, Creativity, Transparency, Stewardship, Balance | 10 principles; sustainable lifecycle; SDGs | All 10 principles | 10 principles | 10 Manifesto principles; competencies | Purpose, awareness, curiosity, uncertainty, anticipation, creativity, stewardship, balance</td>
+      </tr>
+      
+      <tr data-type="principle" data-pathways="adoption" data-search="balance principle adoption 10 principles: purpose, awareness, engagement, curiosity, uncertainty, anticipation, creativity, transparency, stewardship, balance | 10 principles; sustainable lifecycle; sdgs | all 10 principles | 10 principles | 10 manifesto principles; competencies | purpose, awareness, curiosity, uncertainty, anticipation, creativity, stewardship, balance https://eprints.bournemouth.ac.uk/40563/; https://researchonline.ljmu.ac.uk/id/eprint/25791/7/mind%20the%20gap%20exploring%20expectations%20for%20project%20practice%20in%20responsible%20project%20management.pdf; https://researchportal.port.ac.uk/en/publications/a-guide-to-responsible-project-management; https://static1.squarespace.com/static/5e1328c98c2a430ae97f1422/t/5e8dcf46341a0b2fd52ebc8b/1586351966323/rpm_web_booklet_final.pdf; https://www.responsiblepm.com/the-rpm-programme; https://www.trccompanies.com/insights/fostering-sustainability-through-responsible-project-management/">
+        <td class="title" data-label="Title">Balance</td>
+        <td class="type" data-label="Type">principle</td>
+        <td class="pathways" data-label="Pathways">adoption</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">10 principles: Purpose, Awareness, Engagement, Curiosity, Uncertainty, Anticipation, Creativity, Transparency, Stewardship, Balance | 10 principles; sustainable lifecycle; SDGs | All 10 principles | 10 principles | 10 Manifesto principles; competencies | Purpose, awareness, curiosity, uncertainty, anticipation, creativity, stewardship, balance</td>
+      </tr>
+      
+      <tr data-type="principle" data-pathways="unknown" data-search="beneficiary involvement principle unknown beneficiary involvement; sustainability https://www.youtube.com/watch?v=th46jcfbskg">
+        <td class="title" data-label="Title">Beneficiary involvement</td>
+        <td class="type" data-label="Type">principle</td>
+        <td class="pathways" data-label="Pathways">unknown</td>
+        <td class="strength" data-label="Evidence">1</td>
+        <td class="summary-col" data-label="Summary">Beneficiary involvement; sustainability</td>
+      </tr>
+      
+      <tr data-type="principle" data-pathways="unknown" data-search="csr principle unknown csr alignment; responsible risks | csr; sustainable development; project social responsibility | purpose, awareness, curiosity, uncertainty, anticipation, creativity, stewardship, balance https://econjournals.sgh.waw.pl/jmfs/article/view/2490; https://eprints.bournemouth.ac.uk/40563/; https://www.qmp-management.net/en/training-p007-responsible-project-management.html">
+        <td class="title" data-label="Title">CSR</td>
+        <td class="type" data-label="Type">principle</td>
+        <td class="pathways" data-label="Pathways">unknown</td>
+        <td class="strength" data-label="Evidence">3</td>
+        <td class="summary-col" data-label="Summary">CSR alignment; responsible risks | CSR; sustainable development; project social responsibility | Purpose, awareness, curiosity, uncertainty, anticipation, creativity, stewardship, balance</td>
+      </tr>
+      
+      <tr data-type="principle" data-pathways="unknown" data-search="circular economy principle unknown sustainability, circular economy, esg https://publications.ipma.world/conference/33rd-ipma-world-congress/articles/33wc202412/">
+        <td class="title" data-label="Title">Circular economy</td>
+        <td class="type" data-label="Type">principle</td>
+        <td class="pathways" data-label="Pathways">unknown</td>
+        <td class="strength" data-label="Evidence">3</td>
+        <td class="summary-col" data-label="Summary">Sustainability, circular economy, ESG</td>
+      </tr>
+      
+      <tr data-type="principle" data-pathways="adoption" data-search="competencies principle adoption competency framework; systems thinking; people-planet-prosperity | systems thinking; sustainability mindset; rpm competency framework | 10 manifesto principles; competencies https://researchonline.ljmu.ac.uk/id/eprint/25791/7/mind%20the%20gap%20exploring%20expectations%20for%20project%20practice%20in%20responsible%20project%20management.pdf; https://www.responsiblepm.com/2022; https://www.responsiblepm.com/the-rpm-studio">
+        <td class="title" data-label="Title">Competencies</td>
+        <td class="type" data-label="Type">principle</td>
+        <td class="pathways" data-label="Pathways">adoption</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Competency framework; systems thinking; people-planet-prosperity | Systems thinking; sustainability mindset; RPM competency framework | 10 Manifesto principles; competencies</td>
+      </tr>
+      
+      <tr data-type="principle" data-pathways="adoption" data-search="creativity principle adoption 10 principles: purpose, awareness, engagement, curiosity, uncertainty, anticipation, creativity, transparency, stewardship, balance | 10 principles; sustainable lifecycle; sdgs | all 10 principles | 10 principles | 10 manifesto principles; competencies | purpose, awareness, curiosity, uncertainty, anticipation, creativity, stewardship, balance https://eprints.bournemouth.ac.uk/40563/; https://researchonline.ljmu.ac.uk/id/eprint/25791/7/mind%20the%20gap%20exploring%20expectations%20for%20project%20practice%20in%20responsible%20project%20management.pdf; https://researchportal.port.ac.uk/en/publications/a-guide-to-responsible-project-management; https://static1.squarespace.com/static/5e1328c98c2a430ae97f1422/t/5e8dcf46341a0b2fd52ebc8b/1586351966323/rpm_web_booklet_final.pdf; https://www.responsiblepm.com/the-rpm-programme; https://www.trccompanies.com/insights/fostering-sustainability-through-responsible-project-management/">
+        <td class="title" data-label="Title">Creativity</td>
+        <td class="type" data-label="Type">principle</td>
+        <td class="pathways" data-label="Pathways">adoption</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">10 principles: Purpose, Awareness, Engagement, Curiosity, Uncertainty, Anticipation, Creativity, Transparency, Stewardship, Balance | 10 principles; sustainable lifecycle; SDGs | All 10 principles | 10 principles | 10 Manifesto principles; competencies | Purpose, awareness, curiosity, uncertainty, anticipation, creativity, stewardship, balance</td>
+      </tr>
+      
+      <tr data-type="principle" data-pathways="adoption" data-search="curiosity principle adoption 10 principles: purpose, awareness, engagement, curiosity, uncertainty, anticipation, creativity, transparency, stewardship, balance | 10 principles; sustainable lifecycle; sdgs | all 10 principles | 10 principles | 10 manifesto principles; competencies | purpose, awareness, curiosity, uncertainty, anticipation, creativity, stewardship, balance https://eprints.bournemouth.ac.uk/40563/; https://researchonline.ljmu.ac.uk/id/eprint/25791/7/mind%20the%20gap%20exploring%20expectations%20for%20project%20practice%20in%20responsible%20project%20management.pdf; https://researchportal.port.ac.uk/en/publications/a-guide-to-responsible-project-management; https://static1.squarespace.com/static/5e1328c98c2a430ae97f1422/t/5e8dcf46341a0b2fd52ebc8b/1586351966323/rpm_web_booklet_final.pdf; https://www.responsiblepm.com/the-rpm-programme; https://www.trccompanies.com/insights/fostering-sustainability-through-responsible-project-management/">
+        <td class="title" data-label="Title">Curiosity</td>
+        <td class="type" data-label="Type">principle</td>
+        <td class="pathways" data-label="Pathways">adoption</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">10 principles: Purpose, Awareness, Engagement, Curiosity, Uncertainty, Anticipation, Creativity, Transparency, Stewardship, Balance | 10 principles; sustainable lifecycle; SDGs | All 10 principles | 10 principles | 10 Manifesto principles; competencies | Purpose, awareness, curiosity, uncertainty, anticipation, creativity, stewardship, balance</td>
+      </tr>
+      
+      <tr data-type="principle" data-pathways="unknown" data-search="esg principle unknown sustainability, circular economy, esg https://publications.ipma.world/conference/33rd-ipma-world-congress/articles/33wc202412/">
+        <td class="title" data-label="Title">ESG</td>
+        <td class="type" data-label="Type">principle</td>
+        <td class="pathways" data-label="Pathways">unknown</td>
+        <td class="strength" data-label="Evidence">3</td>
+        <td class="summary-col" data-label="Summary">Sustainability, circular economy, ESG</td>
+      </tr>
+      
+      <tr data-type="principle" data-pathways="adoption community" data-search="engagement principle adoption community 10 principles: purpose, awareness, engagement, curiosity, uncertainty, anticipation, creativity, transparency, stewardship, balance | 10 principles; sustainable lifecycle; sdgs | 8 principles validated then engagement and transparency added | responsible conversations; stakeholder impacts | all 10 principles | 10 principles | 10 manifesto principles; competencies https://researchonline.ljmu.ac.uk/id/eprint/25791/7/mind%20the%20gap%20exploring%20expectations%20for%20project%20practice%20in%20responsible%20project%20management.pdf; https://researchportal.port.ac.uk/en/publications/a-guide-to-responsible-project-management; https://static1.squarespace.com/static/5e1328c98c2a430ae97f1422/t/5e8dcf46341a0b2fd52ebc8b/1586351966323/rpm_web_booklet_final.pdf; https://www.responsiblepm.com/2019; https://www.responsiblepm.com/2020; https://www.responsiblepm.com/the-rpm-programme; https://www.trccompanies.com/insights/fostering-sustainability-through-responsible-project-management/">
+        <td class="title" data-label="Title">Engagement</td>
+        <td class="type" data-label="Type">principle</td>
+        <td class="pathways" data-label="Pathways">adoption, community</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">10 principles: Purpose, Awareness, Engagement, Curiosity, Uncertainty, Anticipation, Creativity, Transparency, Stewardship, Balance | 10 principles; sustainable lifecycle; SDGs | 8 principles validated then Engagement and Transparency added | Responsible conversations; stakeholder impacts | All 10 principles | 10 principles | 10 Manifesto principles; competencies</td>
+      </tr>
+      
+      <tr data-type="principle" data-pathways="unknown" data-search="ethics principle unknown sustainability, ethics, social responsibility https://www.apm.org.uk/news/how-to-lead-a-project-responsibly-rpm-in-action/">
+        <td class="title" data-label="Title">Ethics</td>
+        <td class="type" data-label="Type">principle</td>
+        <td class="pathways" data-label="Pathways">unknown</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Sustainability, ethics, social responsibility</td>
+      </tr>
+      
+      <tr data-type="principle" data-pathways="unknown" data-search="people and planet principle unknown people and planet; systems thinking; impact and benefits https://www.responsiblepm.com/rpm-toolkit">
+        <td class="title" data-label="Title">People and planet</td>
+        <td class="type" data-label="Type">principle</td>
+        <td class="pathways" data-label="Pathways">unknown</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">People and planet; systems thinking; impact and benefits</td>
+      </tr>
+      
+      <tr data-type="principle" data-pathways="unknown" data-search="people, planet and prosperity principle unknown competency framework; systems thinking; people-planet-prosperity | systems thinking; sustainability mindset; rpm competency framework https://www.responsiblepm.com/2022; https://www.responsiblepm.com/the-rpm-studio">
+        <td class="title" data-label="Title">People, planet and prosperity</td>
+        <td class="type" data-label="Type">principle</td>
+        <td class="pathways" data-label="Pathways">unknown</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Competency framework; systems thinking; people-planet-prosperity | Systems thinking; sustainability mindset; RPM competency framework</td>
+      </tr>
+      
+      <tr data-type="principle" data-pathways="adoption" data-search="purpose principle adoption sdgs; professionalisation; social learning | 10 principles: purpose, awareness, engagement, curiosity, uncertainty, anticipation, creativity, transparency, stewardship, balance | 10 principles; sustainable lifecycle; sdgs | all 10 principles | 10 principles | 10 manifesto principles; competencies | purpose, awareness, curiosity, uncertainty, anticipation, creativity, stewardship, balance https://eprints.bournemouth.ac.uk/40563/; https://researchonline.ljmu.ac.uk/id/eprint/25791/7/mind%20the%20gap%20exploring%20expectations%20for%20project%20practice%20in%20responsible%20project%20management.pdf; https://researchportal.port.ac.uk/en/publications/a-guide-to-responsible-project-management; https://static1.squarespace.com/static/5e1328c98c2a430ae97f1422/t/5e8dcf46341a0b2fd52ebc8b/1586351966323/rpm_web_booklet_final.pdf; https://www.responsiblepm.com/our-purpose; https://www.responsiblepm.com/the-rpm-programme; https://www.trccompanies.com/insights/fostering-sustainability-through-responsible-project-management/">
+        <td class="title" data-label="Title">Purpose</td>
+        <td class="type" data-label="Type">principle</td>
+        <td class="pathways" data-label="Pathways">adoption</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">SDGs; professionalisation; social learning | 10 principles: Purpose, Awareness, Engagement, Curiosity, Uncertainty, Anticipation, Creativity, Transparency, Stewardship, Balance | 10 principles; sustainable lifecycle; SDGs | All 10 principles | 10 principles | 10 Manifesto principles; competencies | Purpose, awareness, curiosity, uncertainty, anticipation, creativity, stewardship, balance</td>
+      </tr>
+      
+      <tr data-type="principle" data-pathways="education" data-search="responsible pm education scale principle education responsible pm education scale https://publications.ipma.world/conference/10th-ipma-research-conference-value-co-creation-in-the-project-society/articles/10rc202224/">
+        <td class="title" data-label="Title">Responsible PM education scale</td>
+        <td class="type" data-label="Type">principle</td>
+        <td class="pathways" data-label="Pathways">education</td>
+        <td class="strength" data-label="Evidence">3</td>
+        <td class="summary-col" data-label="Summary">Responsible PM education scale</td>
+      </tr>
+      
+      <tr data-type="principle" data-pathways="unknown" data-search="responsible leadership principle unknown responsible leadership; ipma people skills https://www.tuas.fi/en/research-and-development/projects/respro-responsible-leadership-developing-people-sk/">
+        <td class="title" data-label="Title">Responsible leadership</td>
+        <td class="type" data-label="Type">principle</td>
+        <td class="pathways" data-label="Pathways">unknown</td>
+        <td class="strength" data-label="Evidence">2</td>
+        <td class="summary-col" data-label="Summary">Responsible leadership; IPMA people skills</td>
+      </tr>
+      
+      <tr data-type="principle" data-pathways="unknown" data-search="responsible management principle unknown responsible management; sdgs; stakeholders https://www.responsiblepm.com/our-story">
+        <td class="title" data-label="Title">Responsible management</td>
+        <td class="type" data-label="Type">principle</td>
+        <td class="pathways" data-label="Pathways">unknown</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Responsible management; SDGs; stakeholders</td>
+      </tr>
+      
+      <tr data-type="principle" data-pathways="unknown" data-search="responsible project value chain principle unknown responsible project value chain https://publications.ipma.rs/article/advancing-sustainable-practices-through-responsible-project-management-principles/">
+        <td class="title" data-label="Title">Responsible project value chain</td>
+        <td class="type" data-label="Type">principle</td>
+        <td class="pathways" data-label="Pathways">unknown</td>
+        <td class="strength" data-label="Evidence">3</td>
+        <td class="summary-col" data-label="Summary">Responsible project value chain</td>
+      </tr>
+      
+      <tr data-type="principle" data-pathways="unknown" data-search="social learning principle unknown sdgs; professionalisation; social learning | responsible management; sdgs; stakeholders https://www.responsiblepm.com/our-purpose; https://www.responsiblepm.com/our-story">
+        <td class="title" data-label="Title">Social learning</td>
+        <td class="type" data-label="Type">principle</td>
+        <td class="pathways" data-label="Pathways">unknown</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">SDGs; professionalisation; social learning | Responsible management; SDGs; stakeholders</td>
+      </tr>
+      
+      <tr data-type="principle" data-pathways="unknown" data-search="social responsibility principle unknown sustainability, ethics, social responsibility | csr; sustainable development; project social responsibility https://econjournals.sgh.waw.pl/jmfs/article/view/2490; https://www.apm.org.uk/news/how-to-lead-a-project-responsibly-rpm-in-action/">
+        <td class="title" data-label="Title">Social responsibility</td>
+        <td class="type" data-label="Type">principle</td>
+        <td class="pathways" data-label="Pathways">unknown</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Sustainability, ethics, social responsibility | CSR; sustainable development; project social responsibility</td>
+      </tr>
+      
+      <tr data-type="principle" data-pathways="community" data-search="stakeholder engagement principle community responsible management; sdgs; stakeholders | responsible conversations; stakeholder impacts | human, social, environmental and financial value | purpose, awareness, curiosity, uncertainty, anticipation, creativity, stewardship, balance https://eprints.bournemouth.ac.uk/40563/; https://www.apm.org.uk/news/responsible-project-management-webinar-1/; https://www.responsiblepm.com/2020; https://www.responsiblepm.com/our-story">
+        <td class="title" data-label="Title">Stakeholder engagement</td>
+        <td class="type" data-label="Type">principle</td>
+        <td class="pathways" data-label="Pathways">community</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Responsible management; SDGs; stakeholders | Responsible conversations; stakeholder impacts | Human, social, environmental and financial value | Purpose, awareness, curiosity, uncertainty, anticipation, creativity, stewardship, balance</td>
+      </tr>
+      
+      <tr data-type="principle" data-pathways="adoption" data-search="stewardship principle adoption 10 principles: purpose, awareness, engagement, curiosity, uncertainty, anticipation, creativity, transparency, stewardship, balance | 10 principles; sustainable lifecycle; sdgs | all 10 principles | 10 principles | 10 manifesto principles; competencies | purpose, awareness, curiosity, uncertainty, anticipation, creativity, stewardship, balance https://eprints.bournemouth.ac.uk/40563/; https://researchonline.ljmu.ac.uk/id/eprint/25791/7/mind%20the%20gap%20exploring%20expectations%20for%20project%20practice%20in%20responsible%20project%20management.pdf; https://researchportal.port.ac.uk/en/publications/a-guide-to-responsible-project-management; https://static1.squarespace.com/static/5e1328c98c2a430ae97f1422/t/5e8dcf46341a0b2fd52ebc8b/1586351966323/rpm_web_booklet_final.pdf; https://www.responsiblepm.com/the-rpm-programme; https://www.trccompanies.com/insights/fostering-sustainability-through-responsible-project-management/">
+        <td class="title" data-label="Title">Stewardship</td>
+        <td class="type" data-label="Type">principle</td>
+        <td class="pathways" data-label="Pathways">adoption</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">10 principles: Purpose, Awareness, Engagement, Curiosity, Uncertainty, Anticipation, Creativity, Transparency, Stewardship, Balance | 10 principles; sustainable lifecycle; SDGs | All 10 principles | 10 principles | 10 Manifesto principles; competencies | Purpose, awareness, curiosity, uncertainty, anticipation, creativity, stewardship, balance</td>
+      </tr>
+      
+      <tr data-type="principle" data-pathways="education" data-search="sustainability principle education 8 principles validated then engagement and transparency added | social sustainability; responsible professional development | systems thinking; sustainability mindset; rpm competency framework | re-wiring pm education; sustainability mind shift; sustainable development | systems thinking; new outcomes; sustainability vs rpm | systems thinking; sustainability | sustainability mindset; un sdgs; rpm concepts | sustainability, ethics, social responsibility https://publications.ipma.rs/article/advancing-sustainable-practices-through-responsible-project-management-principles/; https://publications.ipma.world/conference/33rd-ipma-world-congress/articles/33wc202412/; https://sk.sagepub.com/cases/unmiss-hospital-project-south-sudan-responsible-project-management; https://www.apm.org.uk/news/how-to-lead-a-project-responsibly-rpm-in-action/; https://www.responsiblepm.com; https://www.responsiblepm.com/2019; https://www.responsiblepm.com/2023; https://www.responsiblepm.com/2024; https://www.responsiblepm.com/the-rpm-studio; https://www.responsiblepm.com/virtual-internships; https://www.velociteach.com/manage-this-podcast/taking-responsibility-in-project-management/; https://www.youtube.com/watch?v=th46jcfbskg">
+        <td class="title" data-label="Title">Sustainability</td>
+        <td class="type" data-label="Type">principle</td>
+        <td class="pathways" data-label="Pathways">education</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">8 principles validated then Engagement and Transparency added | Social sustainability; responsible professional development | Systems thinking; sustainability mindset; RPM competency framework | Re-wiring PM education; Sustainability Mind Shift; Sustainable Development | Systems thinking; new outcomes; sustainability vs RPM | Systems thinking; sustainability | Sustainability mindset; UN SDGs; RPM concepts | Sustainability, ethics, social responsibility</td>
+      </tr>
+      
+      <tr data-type="principle" data-pathways="unknown" data-search="sustainability strategy principle unknown responsible project management; sustainability strategy https://sk.sagepub.com/cases/unmiss-hospital-project-south-sudan-responsible-project-management">
+        <td class="title" data-label="Title">Sustainability strategy</td>
+        <td class="type" data-label="Type">principle</td>
+        <td class="pathways" data-label="Pathways">unknown</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Responsible project management; sustainability strategy</td>
+      </tr>
+      
+      <tr data-type="principle" data-pathways="education" data-search="sustainable development principle education re-wiring pm education; sustainability mind shift; sustainable development | csr; sustainable development; project social responsibility https://econjournals.sgh.waw.pl/jmfs/article/view/2490; https://www.responsiblepm.com/2023">
+        <td class="title" data-label="Title">Sustainable development</td>
+        <td class="type" data-label="Type">principle</td>
+        <td class="pathways" data-label="Pathways">education</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Re-wiring PM education; Sustainability Mind Shift; Sustainable Development | CSR; sustainable development; project social responsibility</td>
+      </tr>
+      
+      <tr data-type="principle" data-pathways="unknown" data-search="sustainable project lifecycle principle unknown 10 principles; sustainable lifecycle; sdgs https://static1.squarespace.com/static/5e1328c98c2a430ae97f1422/t/5e8dcf46341a0b2fd52ebc8b/1586351966323/rpm_web_booklet_final.pdf">
+        <td class="title" data-label="Title">Sustainable project lifecycle</td>
+        <td class="type" data-label="Type">principle</td>
+        <td class="pathways" data-label="Pathways">unknown</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">10 principles; sustainable lifecycle; SDGs</td>
+      </tr>
+      
+      <tr data-type="principle" data-pathways="practice_change" data-search="systems thinking principle practice_change competency framework; systems thinking; people-planet-prosperity | systems thinking; sustainability mindset; rpm competency framework | systems thinking; new outcomes; sustainability vs rpm | systems thinking; sustainability | people and planet; systems thinking; impact and benefits | toolkit; impact and benefits; systems thinking https://www.responsiblepm.com; https://www.responsiblepm.com/2022; https://www.responsiblepm.com/2023; https://www.responsiblepm.com/rpm-support-and-mentoring; https://www.responsiblepm.com/rpm-toolkit; https://www.responsiblepm.com/the-rpm-studio">
+        <td class="title" data-label="Title">Systems thinking</td>
+        <td class="type" data-label="Type">principle</td>
+        <td class="pathways" data-label="Pathways">practice_change</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Competency framework; systems thinking; people-planet-prosperity | Systems thinking; sustainability mindset; RPM competency framework | Systems thinking; new outcomes; sustainability vs RPM | Systems thinking; sustainability | People and planet; systems thinking; impact and benefits | Toolkit; impact and benefits; systems thinking</td>
+      </tr>
+      
+      <tr data-type="principle" data-pathways="adoption" data-search="transparency principle adoption 10 principles: purpose, awareness, engagement, curiosity, uncertainty, anticipation, creativity, transparency, stewardship, balance | 10 principles; sustainable lifecycle; sdgs | 8 principles validated then engagement and transparency added | all 10 principles | 10 principles | 10 manifesto principles; competencies https://researchonline.ljmu.ac.uk/id/eprint/25791/7/mind%20the%20gap%20exploring%20expectations%20for%20project%20practice%20in%20responsible%20project%20management.pdf; https://researchportal.port.ac.uk/en/publications/a-guide-to-responsible-project-management; https://static1.squarespace.com/static/5e1328c98c2a430ae97f1422/t/5e8dcf46341a0b2fd52ebc8b/1586351966323/rpm_web_booklet_final.pdf; https://www.responsiblepm.com/2019; https://www.responsiblepm.com/the-rpm-programme; https://www.trccompanies.com/insights/fostering-sustainability-through-responsible-project-management/">
+        <td class="title" data-label="Title">Transparency</td>
+        <td class="type" data-label="Type">principle</td>
+        <td class="pathways" data-label="Pathways">adoption</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">10 principles: Purpose, Awareness, Engagement, Curiosity, Uncertainty, Anticipation, Creativity, Transparency, Stewardship, Balance | 10 principles; sustainable lifecycle; SDGs | 8 principles validated then Engagement and Transparency added | All 10 principles | 10 principles | 10 Manifesto principles; competencies</td>
+      </tr>
+      
+      <tr data-type="principle" data-pathways="unknown" data-search="un sustainable development goals principle unknown sdgs; professionalisation; social learning | responsible management; sdgs; stakeholders | 10 principles; sustainable lifecycle; sdgs | sdgs; professional responsibility | sustainability mindset; un sdgs; rpm concepts | sdgs; prme; rpm2021 campaign | sustainability; social value; sdgs https://static1.squarespace.com/static/5e1328c98c2a430ae97f1422/t/5e8dcf46341a0b2fd52ebc8b/1586351966323/rpm_web_booklet_final.pdf; https://www.apm.org.uk/blog/why-2021-will-be-the-international-year-of-responsible-project-management/; https://www.responsiblepm.com/2021; https://www.responsiblepm.com/2024; https://www.responsiblepm.com/our-purpose; https://www.responsiblepm.com/our-story; https://www.velociteach.com/manage-this-podcast/taking-responsibility-in-project-management/">
+        <td class="title" data-label="Title">UN Sustainable Development Goals</td>
+        <td class="type" data-label="Type">principle</td>
+        <td class="pathways" data-label="Pathways">unknown</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">SDGs; professionalisation; social learning | Responsible management; SDGs; stakeholders | 10 principles; sustainable lifecycle; SDGs | SDGs; professional responsibility | Sustainability mindset; UN SDGs; RPM concepts | SDGs; PRME; RPM2021 campaign | Sustainability; social value; SDGs</td>
+      </tr>
+      
+      <tr data-type="principle" data-pathways="adoption" data-search="uncertainty principle adoption 10 principles: purpose, awareness, engagement, curiosity, uncertainty, anticipation, creativity, transparency, stewardship, balance | 10 principles; sustainable lifecycle; sdgs | all 10 principles | 10 principles | 10 manifesto principles; competencies | purpose, awareness, curiosity, uncertainty, anticipation, creativity, stewardship, balance https://eprints.bournemouth.ac.uk/40563/; https://researchonline.ljmu.ac.uk/id/eprint/25791/7/mind%20the%20gap%20exploring%20expectations%20for%20project%20practice%20in%20responsible%20project%20management.pdf; https://researchportal.port.ac.uk/en/publications/a-guide-to-responsible-project-management; https://static1.squarespace.com/static/5e1328c98c2a430ae97f1422/t/5e8dcf46341a0b2fd52ebc8b/1586351966323/rpm_web_booklet_final.pdf; https://www.responsiblepm.com/the-rpm-programme; https://www.trccompanies.com/insights/fostering-sustainability-through-responsible-project-management/">
+        <td class="title" data-label="Title">Uncertainty</td>
+        <td class="type" data-label="Type">principle</td>
+        <td class="pathways" data-label="Pathways">adoption</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">10 principles: Purpose, Awareness, Engagement, Curiosity, Uncertainty, Anticipation, Creativity, Transparency, Stewardship, Balance | 10 principles; sustainable lifecycle; SDGs | All 10 principles | 10 principles | 10 Manifesto principles; competencies | Purpose, awareness, curiosity, uncertainty, anticipation, creativity, stewardship, balance</td>
+      </tr>
+      
+      <tr data-type="publication" data-pathways="research" data-search="2021 is international year of responsible project management publication research doi page lists karen thompson and nigel williams article “2021 is international year of responsible project management” in epmj 11(2), pp. 50–52. http://doi.fil.bg.ac.rs/volume.php?pt=journals&amp;issue=epmj-2021-11-2&amp;i=6">
+        <td class="title" data-label="Title">2021 Is International Year of Responsible Project Management</td>
+        <td class="type" data-label="Type">publication</td>
+        <td class="pathways" data-label="Pathways">research</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">DOI page lists Karen Thompson and Nigel Williams article “2021 Is International Year of Responsible Project Management” in EPMJ 11(2), pp. 50–52.</td>
+      </tr>
+      
+      <tr data-type="publication" data-pathways="research" data-search="a guide to responsible project management publication research guide defines rpm and provides principles and practical guidance; portsmouth portal records 2018 edition as 56 pages and 2019 edition as 61 pages. https://researchportal.port.ac.uk/en/publications/a-guide-to-responsible-project-management">
+        <td class="title" data-label="Title">A Guide to Responsible Project Management</td>
+        <td class="type" data-label="Type">publication</td>
+        <td class="pathways" data-label="Pathways">research</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Guide defines RPM and provides principles and practical guidance; Portsmouth portal records 2018 edition as 56 pages and 2019 edition as 61 pages.</td>
+      </tr>
+      
+      <tr data-type="publication" data-pathways="research" data-search="a guide to responsible project management pdf publication research pdf booklet provides the principle text and guidance; hosted from rpm/squarespace. https://static1.squarespace.com/static/5e1328c98c2a430ae97f1422/t/5e8dcf46341a0b2fd52ebc8b/1586351966323/rpm_web_booklet_final.pdf">
+        <td class="title" data-label="Title">A Guide to Responsible Project Management PDF</td>
+        <td class="type" data-label="Type">publication</td>
+        <td class="pathways" data-label="Pathways">research</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">PDF booklet provides the principle text and guidance; hosted from RPM/Squarespace.</td>
+      </tr>
+      
+      <tr data-type="publication" data-pathways="research" data-search="apm blog by karen thompson publication research apm blog explains the rationale for 2021 as international year of rpm and identifies karen thompson as co-creator. https://www.apm.org.uk/blog/why-2021-will-be-the-international-year-of-responsible-project-management/">
+        <td class="title" data-label="Title">APM blog by Karen Thompson</td>
+        <td class="type" data-label="Type">publication</td>
+        <td class="pathways" data-label="Pathways">research</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">APM blog explains the rationale for 2021 as International Year of RPM and identifies Karen Thompson as co-creator.</td>
+      </tr>
+      
+      <tr data-type="publication" data-pathways="practice_change research" data-search="apm doughnut model blog publication practice_change research apm blog by samuel perera proposes applying responsible project management using the doughnut model. https://www.apm.org.uk/blog/a-model-for-applying-responsible-project-management-the-doughnut/">
+        <td class="title" data-label="Title">APM doughnut model blog</td>
+        <td class="type" data-label="Type">publication</td>
+        <td class="pathways" data-label="Pathways">practice_change, research</td>
+        <td class="strength" data-label="Evidence">2</td>
+        <td class="summary-col" data-label="Summary">APM blog by Samuel Perera proposes applying responsible project management using the doughnut model.</td>
+      </tr>
+      
+      <tr data-type="publication" data-pathways="practice_change reach research" data-search="advancing sustainable practices through rpm principles publication practice_change reach research ipma serbia article presents a responsible project value chain and framework for introducing contemporary sustainable practices through rpm principles. https://publications.ipma.rs/article/advancing-sustainable-practices-through-responsible-project-management-principles/">
+        <td class="title" data-label="Title">Advancing sustainable practices through RPM principles</td>
+        <td class="type" data-label="Type">publication</td>
+        <td class="pathways" data-label="Pathways">practice_change, reach, research</td>
+        <td class="strength" data-label="Evidence">3</td>
+        <td class="summary-col" data-label="Summary">IPMA Serbia article presents a responsible project value chain and framework for introducing contemporary sustainable practices through RPM principles.</td>
+      </tr>
+      
+      <tr data-type="publication" data-pathways="education research" data-search="bu student rpm case studies publication education research official page lists student case studies on london 2012 olympics, rwanda project, northumberland project and heathrow terminal 3. https://www.responsiblepm.com/2021-rpm-case-studies">
+        <td class="title" data-label="Title">BU student RPM case studies</td>
+        <td class="type" data-label="Type">publication</td>
+        <td class="pathways" data-label="Pathways">education, research</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Official page lists student case studies on London 2012 Olympics, Rwanda Project, Northumberland Project and Heathrow Terminal 3.</td>
+      </tr>
+      
+      <tr data-type="publication" data-pathways="research" data-search="de gruyter handbook of responsible project management publication research google books lists the de gruyter handbook edited by beverly l. pasian and nigel l. williams, published jan 30 2023, 492 pages. https://books.google.com/books/about/de_gruyter_handbook_of_responsible_proje.html?id=kmcoeaaaqbaj">
+        <td class="title" data-label="Title">De Gruyter Handbook of Responsible Project Management</td>
+        <td class="type" data-label="Type">publication</td>
+        <td class="pathways" data-label="Pathways">research</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Google Books lists the De Gruyter Handbook edited by Beverly L. Pasian and Nigel L. Williams, published Jan 30 2023, 492 pages.</td>
+      </tr>
+      
+      <tr data-type="publication" data-pathways="research" data-search="devex / gdf suez cameroon video publication research devex video uses “responsible project management” for beneficiary involvement in international development; no link to responsiblepm.com found. https://www.youtube.com/watch?v=th46jcfbskg">
+        <td class="title" data-label="Title">Devex / GDF Suez Cameroon video</td>
+        <td class="type" data-label="Type">publication</td>
+        <td class="pathways" data-label="Pathways">research</td>
+        <td class="strength" data-label="Evidence">1</td>
+        <td class="summary-col" data-label="Summary">Devex video uses “responsible project management” for beneficiary involvement in international development; no link to responsiblepm.com found.</td>
+      </tr>
+      
+      <tr data-type="publication" data-pathways="research" data-search="ipma blog: 2021 international year of rpm publication research ipma states 2021 is international year of rpm and describes rpm as a call to action for all project professionals. https://ipma.world/2021-is-international-year-of-responsible-project-management/">
+        <td class="title" data-label="Title">IPMA blog: 2021 International Year of RPM</td>
+        <td class="type" data-label="Type">publication</td>
+        <td class="pathways" data-label="Pathways">research</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">IPMA states 2021 is International Year of RPM and describes RPM as a call to action for all project professionals.</td>
+      </tr>
+      
+      <tr data-type="publication" data-pathways="adoption research" data-search="manifesto for responsible project management publication adoption research manifesto page lists downloads in english, chinese, danish, dutch, french, german, hebrew, italian, latvian, norwegian, portuguese, spanish, swedish, and turkish; lists professional, corporate and individual signatories. https://www.responsiblepm.com/the-manifesto">
+        <td class="title" data-label="Title">Manifesto for Responsible Project Management</td>
+        <td class="type" data-label="Type">publication</td>
+        <td class="pathways" data-label="Pathways">adoption, research</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Manifesto page lists downloads in English, Chinese, Danish, Dutch, French, German, Hebrew, Italian, Latvian, Norwegian, Portuguese, Spanish, Swedish, and Turkish; lists professional, corporate and individual signatories.</td>
+      </tr>
+      
+      <tr data-type="publication" data-pathways="adoption practice_change reach research" data-search="mind the gap: expectations for project practice in rpm publication adoption practice_change reach research paper states rpm is managing projects with conscious attention to intended and unintended impacts, and frames the ten manifesto principles as practice guidance. https://researchonline.ljmu.ac.uk/id/eprint/25791/7/mind%20the%20gap%20exploring%20expectations%20for%20project%20practice%20in%20responsible%20project%20management.pdf">
+        <td class="title" data-label="Title">Mind the Gap: expectations for project practice in RPM</td>
+        <td class="type" data-label="Type">publication</td>
+        <td class="pathways" data-label="Pathways">adoption, practice_change, reach, research</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Paper states RPM is managing projects with conscious attention to intended and unintended impacts, and frames the ten Manifesto principles as practice guidance.</td>
+      </tr>
+      
+      <tr data-type="publication" data-pathways="reach research" data-search="paving the way: sustainability, circular economy and esg in pm publication reach research ipma world congress article presents evidence on introducing sustainability, circular economy and esg principles into project management. https://publications.ipma.world/conference/33rd-ipma-world-congress/articles/33wc202412/">
+        <td class="title" data-label="Title">Paving the Way: sustainability, circular economy and ESG in PM</td>
+        <td class="type" data-label="Type">publication</td>
+        <td class="pathways" data-label="Pathways">reach, research</td>
+        <td class="strength" data-label="Evidence">3</td>
+        <td class="summary-col" data-label="Summary">IPMA World Congress article presents evidence on introducing sustainability, circular economy and ESG principles into project management.</td>
+      </tr>
+      
+      <tr data-type="publication" data-pathways="adoption research" data-search="perconpro manifesto endorsement publication adoption research german page states support for the manifesto for responsible project management and links to responsiblepm.com. https://perconpro.eu/projektwirtschaft/responsible-project-management/">
+        <td class="title" data-label="Title">PerConPro Manifesto endorsement</td>
+        <td class="type" data-label="Type">publication</td>
+        <td class="pathways" data-label="Pathways">adoption, research</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">German page states support for the Manifesto for Responsible Project Management and links to responsiblepm.com.</td>
+      </tr>
+      
+      <tr data-type="publication" data-pathways="research" data-search="portsmouth research portal: de gruyter handbook record publication research portsmouth portal abstracts the handbook as challenging tool/technique success narratives and reframing social/environmental responsibility. https://researchportal.port.ac.uk/en/publications/de-gruyter-handbook-of-responsible-project-management">
+        <td class="title" data-label="Title">Portsmouth Research Portal: De Gruyter Handbook record</td>
+        <td class="type" data-label="Type">publication</td>
+        <td class="pathways" data-label="Pathways">research</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Portsmouth portal abstracts the handbook as challenging tool/technique success narratives and reframing social/environmental responsibility.</td>
+      </tr>
+      
+      <tr data-type="publication" data-pathways="research" data-search="project chatter podcast publication research youtube page describes a project chatter episode on what rpm is and how to support responsible, environmentally aware project managers. https://www.youtube.com/watch?v=x-jbx-5cxh0">
+        <td class="title" data-label="Title">Project Chatter podcast</td>
+        <td class="type" data-label="Type">publication</td>
+        <td class="pathways" data-label="Pathways">research</td>
+        <td class="strength" data-label="Evidence">2</td>
+        <td class="summary-col" data-label="Summary">YouTube page describes a Project Chatter episode on what RPM is and how to support responsible, environmentally aware project managers.</td>
+      </tr>
+      
+      <tr data-type="publication" data-pathways="education research" data-search="projectmanagement.com people, planet, profits and projects blog publication education research projectmanagement.com post cites bournemouth university’s responsible project management landing-page question and links rpm to triple-bottom-line thinking. https://www.projectmanagement.com/blog-post/57598/rpm">
+        <td class="title" data-label="Title">ProjectManagement.com People, Planet, Profits and Projects blog</td>
+        <td class="type" data-label="Type">publication</td>
+        <td class="pathways" data-label="Pathways">education, research</td>
+        <td class="strength" data-label="Evidence">2</td>
+        <td class="summary-col" data-label="Summary">ProjectManagement.com post cites Bournemouth University’s Responsible Project Management landing-page question and links RPM to triple-bottom-line thinking.</td>
+      </tr>
+      
+      <tr data-type="publication" data-pathways="community practice_change research" data-search="responsible pm practices in nigerian construction projects publication community practice_change research study uses csr and stakeholder theories to examine community interest and responsible project management practices in nigerian construction projects. https://eprints.bournemouth.ac.uk/40563/">
+        <td class="title" data-label="Title">Responsible PM practices in Nigerian construction projects</td>
+        <td class="type" data-label="Type">publication</td>
+        <td class="pathways" data-label="Pathways">community, practice_change, research</td>
+        <td class="strength" data-label="Evidence">3</td>
+        <td class="summary-col" data-label="Summary">Study uses CSR and stakeholder theories to examine community interest and responsible project management practices in Nigerian construction projects.</td>
+      </tr>
+      
+      <tr data-type="publication" data-pathways="adoption reach research" data-search="responsible pm purpose page publication adoption reach research states aim to transform beliefs about project management and contribute ideas, events and resources to support the profession; claims guide in use in many universities and manifesto translated into 14 languages. https://www.responsiblepm.com/our-purpose">
+        <td class="title" data-label="Title">Responsible PM purpose page</td>
+        <td class="type" data-label="Type">publication</td>
+        <td class="pathways" data-label="Pathways">adoption, reach, research</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">States aim to transform beliefs about project management and contribute ideas, events and resources to support the profession; claims Guide in use in many universities and Manifesto translated into 14 languages.</td>
+      </tr>
+      
+      <tr data-type="publication" data-pathways="education research" data-search="responsible project management education publication education research mdpi article explores responsible project management education and concludes nine characteristics. https://www.mdpi.com/2227-7102/9/1/2">
+        <td class="title" data-label="Title">Responsible Project Management Education</td>
+        <td class="type" data-label="Type">publication</td>
+        <td class="pathways" data-label="Pathways">education, research</td>
+        <td class="strength" data-label="Evidence">2</td>
+        <td class="summary-col" data-label="Summary">MDPI article explores responsible project management education and concludes nine characteristics.</td>
+      </tr>
+      
+      <tr data-type="publication" data-pathways="education research" data-search="responsible project management education: theoretical plurality and reflective pedagogies publication education research international journal of project management article argues for responsible project management education centered on theoretical plurality and reflective pedagogy. https://linkinghub.elsevier.com/retrieve/pii/s0263786317300984">
+        <td class="title" data-label="Title">Responsible Project Management Education: theoretical plurality and reflective pedagogies</td>
+        <td class="type" data-label="Type">publication</td>
+        <td class="pathways" data-label="Pathways">education, research</td>
+        <td class="strength" data-label="Evidence">2</td>
+        <td class="summary-col" data-label="Summary">International Journal of Project Management article argues for responsible project management education centered on theoretical plurality and reflective pedagogy.</td>
+      </tr>
+      
+      <tr data-type="publication" data-pathways="adoption research" data-search="responsible project management official site publication adoption research reports 4 professional associations, 257 individual project professionals, 5 corporate organisations; signatories from 29 universities and 30+ companies across uk, spain, germany, italy, denmark, netherlands, sweden, iran, kazakhstan, india, australia, china and usa. https://www.responsiblepm.com">
+        <td class="title" data-label="Title">Responsible Project Management official site</td>
+        <td class="type" data-label="Type">publication</td>
+        <td class="pathways" data-label="Pathways">adoption, research</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Reports 4 professional associations, 257 individual project professionals, 5 corporate organisations; signatories from 29 universities and 30+ companies across UK, Spain, Germany, Italy, Denmark, Netherlands, Sweden, Iran, Kazakhstan, India, Australia, China and USA.</td>
+      </tr>
+      
+      <tr data-type="publication" data-pathways="research" data-search="responsible project management: beyond the triple constraints publication research journal of modern project management article proposes responsible project management beyond triple constraints, drawing on responsible innovation and social demands. https://journalmodernpm.com/manuscript/index.php/jmpm/article/view/224">
+        <td class="title" data-label="Title">Responsible Project Management: beyond the triple constraints</td>
+        <td class="type" data-label="Type">publication</td>
+        <td class="pathways" data-label="Pathways">research</td>
+        <td class="strength" data-label="Evidence">1</td>
+        <td class="summary-col" data-label="Summary">Journal of Modern Project Management article proposes Responsible Project Management beyond triple constraints, drawing on responsible innovation and social demands.</td>
+      </tr>
+      
+      <tr data-type="publication" data-pathways="education reach research" data-search="responsible project management education scale paper publication education reach research ipma publication describes development and pilot reliability of a responsible project management education scale in croatian higher institutions. https://publications.ipma.world/conference/10th-ipma-research-conference-value-co-creation-in-the-project-society/articles/10rc202224/">
+        <td class="title" data-label="Title">Responsible project management education scale paper</td>
+        <td class="type" data-label="Type">publication</td>
+        <td class="pathways" data-label="Pathways">education, reach, research</td>
+        <td class="strength" data-label="Evidence">3</td>
+        <td class="summary-col" data-label="Summary">IPMA publication describes development and pilot reliability of a responsible project management education scale in Croatian higher institutions.</td>
+      </tr>
+      
+      <tr data-type="publication" data-pathways="research" data-search="socially responsible project management publication research jmfs article examines socially responsible project management and directions for sustainable project-related activities. https://econjournals.sgh.waw.pl/jmfs/article/view/2490">
+        <td class="title" data-label="Title">Socially responsible project management</td>
+        <td class="type" data-label="Type">publication</td>
+        <td class="pathways" data-label="Pathways">research</td>
+        <td class="strength" data-label="Evidence">2</td>
+        <td class="summary-col" data-label="Summary">JMFS article examines socially responsible project management and directions for sustainable project-related activities.</td>
+      </tr>
+      
+      <tr data-type="publication" data-pathways="research" data-search="trc companies article publication research trc article says rpm goes beyond time/budget and references the rpm initiative’s 10 principles. https://www.trccompanies.com/insights/fostering-sustainability-through-responsible-project-management/">
+        <td class="title" data-label="Title">TRC Companies article</td>
+        <td class="type" data-label="Type">publication</td>
+        <td class="pathways" data-label="Pathways">research</td>
+        <td class="strength" data-label="Evidence">2</td>
+        <td class="summary-col" data-label="Summary">TRC article says RPM goes beyond time/budget and references the RPM Initiative’s 10 principles.</td>
+      </tr>
+      
+      <tr data-type="publication" data-pathways="education research" data-search="unmiss hospital upgrade project sage business case publication education research sage case page lists “unmiss hospital upgrade project in south sudan: a case of responsible project management” by karen m. thompson, publication year 2026, doi 10.4135/9798348846169. https://sk.sagepub.com/cases/unmiss-hospital-project-south-sudan-responsible-project-management">
+        <td class="title" data-label="Title">UNMISS Hospital Upgrade Project SAGE Business Case</td>
+        <td class="type" data-label="Type">publication</td>
+        <td class="pathways" data-label="Pathways">education, research</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">SAGE case page lists “UNMISS Hospital Upgrade Project in South Sudan: A Case of Responsible Project Management” by Karen M. Thompson, publication year 2026, DOI 10.4135/9798348846169.</td>
+      </tr>
+      
+      <tr data-type="publication" data-pathways="research" data-search="velociteach podcast publication research velociteach episode describes karen thompson and nigel williams as co-creators of rpm and frames the initiative as accelerating sdgs. https://www.velociteach.com/manage-this-podcast/taking-responsibility-in-project-management/">
+        <td class="title" data-label="Title">Velociteach podcast</td>
+        <td class="type" data-label="Type">publication</td>
+        <td class="pathways" data-label="Pathways">research</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Velociteach episode describes Karen Thompson and Nigel Williams as co-creators of RPM and frames the initiative as accelerating SDGs.</td>
+      </tr>
+      
+      <tr data-type="publication" data-pathways="reach research" data-search="youtube: apm responsible project management publication reach research youtube page identifies an apm webinar by karen thompson and nigel williams on 12 may 2020. https://www.youtube.com/watch?v=xhvmj5k_ddi">
+        <td class="title" data-label="Title">YouTube: APM Responsible project management</td>
+        <td class="type" data-label="Type">publication</td>
+        <td class="pathways" data-label="Pathways">reach, research</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">YouTube page identifies an APM webinar by Karen Thompson and Nigel Williams on 12 May 2020.</td>
+      </tr>
+      
+      <tr data-type="publication" data-pathways="research" data-search="youtube: mike clayton interview with karen thompson publication research video page says mike clayton interviewed dr karen thompson, co-founder of rpm, about what rpm means for the profession. https://www.youtube.com/watch?v=b6fmbsm7yxo">
+        <td class="title" data-label="Title">YouTube: Mike Clayton interview with Karen Thompson</td>
+        <td class="type" data-label="Type">publication</td>
+        <td class="pathways" data-label="Pathways">research</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Video page says Mike Clayton interviewed Dr Karen Thompson, co-founder of RPM, about what RPM means for the profession.</td>
+      </tr>
+      
+      <tr data-type="publication" data-pathways="practice_change research" data-search="young person’s toolkit for rpm publication practice_change research official toolkit page says how to get things done was created with the 50 percent, supported by the club of rome, as a companion to young person’s guide to systems change. https://www.responsiblepm.com/rpm-toolkit">
+        <td class="title" data-label="Title">Young Person’s Toolkit for RPM</td>
+        <td class="type" data-label="Type">publication</td>
+        <td class="pathways" data-label="Pathways">practice_change, research</td>
+        <td class="strength" data-label="Evidence">4</td>
+        <td class="summary-col" data-label="Summary">Official toolkit page says How To Get Things Done was created with The 50 Percent, supported by The Club of Rome, as a companion to Young Person’s Guide to Systems Change.</td>
+      </tr>
+      
+    </tbody>
+  </table>
+  <div class="empty" id="emptyState">No verified records match the current filters.</div>
+
+  <script>
+    const search = document.querySelector('#search');
+    const typeFilter = document.querySelector('#typeFilter');
+    const pathwayFilter = document.querySelector('#pathwayFilter');
+    const rows = [...document.querySelectorAll('#recordsTable tbody tr')];
+    const visibleCount = document.querySelector('#visibleCount');
+    const emptyState = document.querySelector('#emptyState');
+
+    function applyFilters() {
+      const query = search.value.trim().toLowerCase();
+      const type = typeFilter.value;
+      const pathway = pathwayFilter.value;
+      let shown = 0;
+
+      rows.forEach((row) => {
+        const matchesQuery = !query || row.dataset.search.includes(query);
+        const matchesType = !type || row.dataset.type === type;
+        const matchesPathway = !pathway || row.dataset.pathways.split(' ').includes(pathway);
+        const show = matchesQuery && matchesType && matchesPathway;
+        row.style.display = show ? '' : 'none';
+        if (show) shown += 1;
+      });
+
+      visibleCount.textContent = shown;
+      emptyState.style.display = shown ? 'none' : 'block';
+    }
+
+    [search, typeFilter, pathwayFilter].forEach((control) => control.addEventListener('input', applyFilters));
+  </script>
+</body>
+</html>

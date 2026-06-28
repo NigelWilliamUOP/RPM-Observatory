@@ -1,0 +1,2238 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d4" for="edge" attr.name="record_id" attr.type="string"/>
+<key id="d3" for="edge" attr.name="relationship" attr.type="string"/>
+<key id="d2" for="node" attr.name="evidence_strength" attr.type="long"/>
+<key id="d1" for="node" attr.name="node_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="label" attr.type="string"/>
+<graph edgedefault="directed"><node id="rec_event_acoste_rpm_conference_activity">
+  <data key="d0">ACOSTE RPM conference activity</data>
+  <data key="d1">event</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_principle_un_sustainable_development_goals">
+  <data key="d0">UN Sustainable Development Goals</data>
+  <data key="d1">principle</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_principle_sustainability">
+  <data key="d0">Sustainability</data>
+  <data key="d1">principle</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_event_acoste_signing">
+  <data key="d0">ACOSTE signing</data>
+  <data key="d1">event</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_event_apm_evidence_to_uk_parliament">
+  <data key="d0">APM evidence to UK Parliament</data>
+  <data key="d1">event</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_event_apm_midlands_plus_pmi_uk_rpm_in_action">
+  <data key="d0">APM Midlands + PMI UK: RPM in Action</data>
+  <data key="d1">event</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_principle_ethics">
+  <data key="d0">Ethics</data>
+  <data key="d1">principle</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_principle_social_responsibility">
+  <data key="d0">Social responsibility</data>
+  <data key="d1">principle</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_event_apm_rpm_workshop_2024">
+  <data key="d0">APM RPM workshop 2024</data>
+  <data key="d1">event</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_event_apm_webinar">
+  <data key="d0">APM webinar</data>
+  <data key="d1">event</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_event_apm_webinar_on_responsible_pm">
+  <data key="d0">APM webinar on responsible PM</data>
+  <data key="d1">event</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_principle_stakeholder_engagement">
+  <data key="d0">Stakeholder engagement</data>
+  <data key="d1">principle</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_event_bcs_spring_school">
+  <data key="d0">BCS Spring School</data>
+  <data key="d1">event</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_event_beach_university">
+  <data key="d0">Beach University</data>
+  <data key="d1">event</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_principle_engagement">
+  <data key="d0">Engagement</data>
+  <data key="d1">principle</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_principle_transparency">
+  <data key="d0">Transparency</data>
+  <data key="d1">principle</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_event_bilbao_research_and_education_in_project_management_conference">
+  <data key="d0">Bilbao Research and Education in Project Management Conference</data>
+  <data key="d1">event</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_event_ceva_logistics_corporate_signing">
+  <data key="d0">CEVA Logistics corporate signing</data>
+  <data key="d1">event</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_principle_people_planet_and_prosperity">
+  <data key="d0">People, planet and prosperity</data>
+  <data key="d1">principle</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_principle_systems_thinking">
+  <data key="d0">Systems thinking</data>
+  <data key="d1">principle</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_principle_competencies">
+  <data key="d0">Competencies</data>
+  <data key="d1">principle</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_event_de_montfort_university_rpm_workshop">
+  <data key="d0">De Montfort University RPM workshop</data>
+  <data key="d1">event</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_event_eva_conference_event">
+  <data key="d0">EVA conference/event</data>
+  <data key="d1">event</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_event_gleeds_corporate_signing">
+  <data key="d0">Gleeds corporate signing</data>
+  <data key="d1">event</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_event_heriot_watt_scottish_public_sector_apprenticeship_session">
+  <data key="d0">Heriot-Watt Scottish public-sector apprenticeship session</data>
+  <data key="d1">event</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_event_international_year_of_responsible_project_management">
+  <data key="d0">International Year of Responsible Project Management</data>
+  <data key="d1">event</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_event_karlstad_university_rpm_workshop">
+  <data key="d0">Karlstad University RPM workshop</data>
+  <data key="d1">event</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_event_malaga_international_congress_on_project_management_and_engineering">
+  <data key="d0">Malaga International Congress on Project Management and Engineering</data>
+  <data key="d1">event</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_event_meetup_responsible_project_management_group">
+  <data key="d0">Meetup Responsible Project Management group</data>
+  <data key="d1">event</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_event_northumbria_rpm_video_assignment">
+  <data key="d0">Northumbria RPM video assignment</data>
+  <data key="d1">event</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_event_peak_emagine_rpm_event">
+  <data key="d0">Peak / emagine RPM event</data>
+  <data key="d1">event</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_event_pm_bu">
+  <data key="d0">PM@BU</data>
+  <data key="d1">event</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_event_pmi_africa_conference_rpm_session">
+  <data key="d0">PMI Africa Conference RPM session</data>
+  <data key="d1">event</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_event_pmi_denmark_rpm_keynote">
+  <data key="d0">PMI Denmark RPM keynote</data>
+  <data key="d1">event</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_event_pmi_global_summit_rpm_session">
+  <data key="d0">PMI Global Summit RPM session</data>
+  <data key="d1">event</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_event_pmi_london_rpm_event">
+  <data key="d0">PMI London RPM event</data>
+  <data key="d1">event</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_event_pmi_puerto_rico_symposium_keynote">
+  <data key="d0">PMI Puerto Rico Symposium keynote</data>
+  <data key="d1">event</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_event_pmi_singapore_rpm_event">
+  <data key="d0">PMI Singapore RPM event</data>
+  <data key="d1">event</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_event_qmp_management_training">
+  <data key="d0">QMP Management training</data>
+  <data key="d1">event</data>
+  <data key="d2">1</data>
+</node>
+<node id="rec_principle_csr">
+  <data key="d0">CSR</data>
+  <data key="d1">principle</data>
+  <data key="d2">3</data>
+</node>
+<node id="rec_event_respro_responsible_leadership_project">
+  <data key="d0">RESPRO responsible leadership project</data>
+  <data key="d1">event</data>
+  <data key="d2">2</data>
+</node>
+<node id="rec_principle_responsible_leadership">
+  <data key="d0">Responsible leadership</data>
+  <data key="d1">principle</data>
+  <data key="d2">2</data>
+</node>
+<node id="rec_event_rpm_bu_2021">
+  <data key="d0">RPM@BU 2021</data>
+  <data key="d1">event</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_event_rpm_conversation_club">
+  <data key="d0">RPM Conversation Club</data>
+  <data key="d1">event</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_event_rpm_origin_story_and_2018_bournemouth_workshop">
+  <data key="d0">RPM origin story and 2018 Bournemouth workshop</data>
+  <data key="d1">event</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_principle_social_learning">
+  <data key="d0">Social learning</data>
+  <data key="d1">principle</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_principle_responsible_management">
+  <data key="d0">Responsible management</data>
+  <data key="d1">principle</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_event_rpm_studio_public_courses">
+  <data key="d0">RPM Studio public courses</data>
+  <data key="d1">event</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_principle_sustainable_development">
+  <data key="d0">Sustainable development</data>
+  <data key="d1">principle</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_event_rpm_studio_with_schumacher_institute">
+  <data key="d0">RPM Studio with Schumacher Institute</data>
+  <data key="d1">event</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_event_rpm_support_and_mentoring">
+  <data key="d0">RPM Support and Mentoring</data>
+  <data key="d1">event</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_event_rpm_techniques_programme">
+  <data key="d0">RPM Techniques Programme</data>
+  <data key="d1">event</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_principle_purpose">
+  <data key="d0">Purpose</data>
+  <data key="d1">principle</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_principle_awareness">
+  <data key="d0">Awareness</data>
+  <data key="d1">principle</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_principle_curiosity">
+  <data key="d0">Curiosity</data>
+  <data key="d1">principle</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_principle_uncertainty">
+  <data key="d0">Uncertainty</data>
+  <data key="d1">principle</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_principle_anticipation">
+  <data key="d0">Anticipation</data>
+  <data key="d1">principle</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_principle_creativity">
+  <data key="d0">Creativity</data>
+  <data key="d1">principle</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_principle_stewardship">
+  <data key="d0">Stewardship</data>
+  <data key="d1">principle</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_principle_balance">
+  <data key="d0">Balance</data>
+  <data key="d1">principle</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_event_rpm_uk_road_show_and_lunch_and_learn">
+  <data key="d0">RPM UK Road Show and Lunch &amp; Learn</data>
+  <data key="d1">event</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_event_schumacher_institute_supported_project">
+  <data key="d0">Schumacher Institute supported project</data>
+  <data key="d1">event</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_event_uk_systems_society_colloquium">
+  <data key="d0">UK Systems Society colloquium</data>
+  <data key="d1">event</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_event_university_of_southampton_rpm_workshop">
+  <data key="d0">University of Southampton RPM workshop</data>
+  <data key="d1">event</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_event_university_of_vavuniya_rpm_event">
+  <data key="d0">University of Vavuniya RPM event</data>
+  <data key="d1">event</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_event_university_of_vavuniya_rpm_keynote_workshop">
+  <data key="d0">University of Vavuniya RPM keynote/workshop</data>
+  <data key="d1">event</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_event_university_of_westminster_manifesto_launch">
+  <data key="d0">University of Westminster Manifesto launch</data>
+  <data key="d1">event</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_event_virtual_internships_in_project_management">
+  <data key="d0">Virtual Internships in Project Management</data>
+  <data key="d1">event</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_movement_responsible_project_management_movement">
+  <data key="d0">Responsible Project Management movement</data>
+  <data key="d1">movement</data>
+  <data key="d2">0</data>
+</node>
+<node id="rec_publication_responsible_project_management_official_site">
+  <data key="d0">Responsible Project Management official site</data>
+  <data key="d1">publication</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_publication_responsible_pm_purpose_page">
+  <data key="d0">Responsible PM purpose page</data>
+  <data key="d1">publication</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_publication_a_guide_to_responsible_project_management">
+  <data key="d0">A Guide to Responsible Project Management</data>
+  <data key="d1">publication</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_publication_a_guide_to_responsible_project_management_pdf">
+  <data key="d0">A Guide to Responsible Project Management PDF</data>
+  <data key="d1">publication</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_publication_manifesto_for_responsible_project_management">
+  <data key="d0">Manifesto for Responsible Project Management</data>
+  <data key="d1">publication</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_publication_bu_student_rpm_case_studies">
+  <data key="d0">BU student RPM case studies</data>
+  <data key="d1">publication</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_publication_young_persons_toolkit_for_rpm">
+  <data key="d0">Young Person’s Toolkit for RPM</data>
+  <data key="d1">publication</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_publication_ipma_blog_2021_international_year_of_rpm">
+  <data key="d0">IPMA blog: 2021 International Year of RPM</data>
+  <data key="d1">publication</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_publication_apm_blog_by_karen_thompson">
+  <data key="d0">APM blog by Karen Thompson</data>
+  <data key="d1">publication</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_publication_apm_doughnut_model_blog">
+  <data key="d0">APM doughnut model blog</data>
+  <data key="d1">publication</data>
+  <data key="d2">2</data>
+</node>
+<node id="rec_publication_youtube_apm_responsible_project_management">
+  <data key="d0">YouTube: APM Responsible project management</data>
+  <data key="d1">publication</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_publication_youtube_mike_clayton_interview_with_karen_thompson">
+  <data key="d0">YouTube: Mike Clayton interview with Karen Thompson</data>
+  <data key="d1">publication</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_publication_project_chatter_podcast">
+  <data key="d0">Project Chatter podcast</data>
+  <data key="d1">publication</data>
+  <data key="d2">2</data>
+</node>
+<node id="rec_publication_velociteach_podcast">
+  <data key="d0">Velociteach podcast</data>
+  <data key="d1">publication</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_publication_perconpro_manifesto_endorsement">
+  <data key="d0">PerConPro Manifesto endorsement</data>
+  <data key="d1">publication</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_publication_trc_companies_article">
+  <data key="d0">TRC Companies article</data>
+  <data key="d1">publication</data>
+  <data key="d2">2</data>
+</node>
+<node id="rec_publication_projectmanagement_com_people_planet_profits_and_projects_blog">
+  <data key="d0">ProjectManagement.com People, Planet, Profits and Projects blog</data>
+  <data key="d1">publication</data>
+  <data key="d2">2</data>
+</node>
+<node id="rec_publication_responsible_project_management_beyond_the_triple_constraints">
+  <data key="d0">Responsible Project Management: beyond the triple constraints</data>
+  <data key="d1">publication</data>
+  <data key="d2">1</data>
+</node>
+<node id="rec_publication_responsible_project_management_education">
+  <data key="d0">Responsible Project Management Education</data>
+  <data key="d1">publication</data>
+  <data key="d2">2</data>
+</node>
+<node id="rec_publication_responsible_project_management_education_theoretical_plurality_and_reflective_pedagogies">
+  <data key="d0">Responsible Project Management Education: theoretical plurality and reflective pedagogies</data>
+  <data key="d1">publication</data>
+  <data key="d2">2</data>
+</node>
+<node id="rec_publication_socially_responsible_project_management">
+  <data key="d0">Socially responsible project management</data>
+  <data key="d1">publication</data>
+  <data key="d2">2</data>
+</node>
+<node id="rec_publication_2021_is_international_year_of_responsible_project_management">
+  <data key="d0">2021 Is International Year of Responsible Project Management</data>
+  <data key="d1">publication</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_publication_de_gruyter_handbook_of_responsible_project_management">
+  <data key="d0">De Gruyter Handbook of Responsible Project Management</data>
+  <data key="d1">publication</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_publication_portsmouth_research_portal_de_gruyter_handbook_record">
+  <data key="d0">Portsmouth Research Portal: De Gruyter Handbook record</data>
+  <data key="d1">publication</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_publication_mind_the_gap_expectations_for_project_practice_in_rpm">
+  <data key="d0">Mind the Gap: expectations for project practice in RPM</data>
+  <data key="d1">publication</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_publication_responsible_pm_practices_in_nigerian_construction_projects">
+  <data key="d0">Responsible PM practices in Nigerian construction projects</data>
+  <data key="d1">publication</data>
+  <data key="d2">3</data>
+</node>
+<node id="rec_publication_responsible_project_management_education_scale_paper">
+  <data key="d0">Responsible project management education scale paper</data>
+  <data key="d1">publication</data>
+  <data key="d2">3</data>
+</node>
+<node id="rec_publication_paving_the_way_sustainability_circular_economy_and_esg_in_pm">
+  <data key="d0">Paving the Way: sustainability, circular economy and ESG in PM</data>
+  <data key="d1">publication</data>
+  <data key="d2">3</data>
+</node>
+<node id="rec_publication_advancing_sustainable_practices_through_rpm_principles">
+  <data key="d0">Advancing sustainable practices through RPM principles</data>
+  <data key="d1">publication</data>
+  <data key="d2">3</data>
+</node>
+<node id="rec_publication_unmiss_hospital_upgrade_project_sage_business_case">
+  <data key="d0">UNMISS Hospital Upgrade Project SAGE Business Case</data>
+  <data key="d1">publication</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_publication_devex_gdf_suez_cameroon_video">
+  <data key="d0">Devex / GDF Suez Cameroon video</data>
+  <data key="d1">publication</data>
+  <data key="d2">1</data>
+</node>
+<node id="rec_organisation_acoste">
+  <data key="d0">ACOSTE</data>
+  <data key="d1">organisation</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_organisation_association_for_project_management_apm">
+  <data key="d0">Association for Project Management (APM)</data>
+  <data key="d1">organisation</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_organisation_bcs_the_chartered_institute_for_it">
+  <data key="d0">BCS, The Chartered Institute for IT</data>
+  <data key="d1">organisation</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_organisation_bournemouth_university">
+  <data key="d0">Bournemouth University</data>
+  <data key="d1">organisation</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_organisation_club_of_rome">
+  <data key="d0">Club of Rome</data>
+  <data key="d1">organisation</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_organisation_de_gruyter">
+  <data key="d0">De Gruyter</data>
+  <data key="d1">organisation</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_organisation_devex">
+  <data key="d0">Devex</data>
+  <data key="d1">organisation</data>
+  <data key="d2">1</data>
+</node>
+<node id="rec_organisation_gdf_suez">
+  <data key="d0">GDF Suez</data>
+  <data key="d1">organisation</data>
+  <data key="d2">1</data>
+</node>
+<node id="rec_organisation_gleeds">
+  <data key="d0">Gleeds</data>
+  <data key="d1">organisation</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_organisation_international_journal_of_project_management">
+  <data key="d0">International Journal of Project Management</data>
+  <data key="d1">organisation</data>
+  <data key="d2">2</data>
+</node>
+<node id="rec_organisation_international_project_management_association_ipma">
+  <data key="d0">International Project Management Association (IPMA)</data>
+  <data key="d1">organisation</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_organisation_ipma_serbia">
+  <data key="d0">IPMA Serbia</data>
+  <data key="d1">organisation</data>
+  <data key="d2">3</data>
+</node>
+<node id="rec_organisation_journal_of_modern_project_management">
+  <data key="d0">Journal of Modern Project Management</data>
+  <data key="d1">organisation</data>
+  <data key="d2">1</data>
+</node>
+<node id="rec_organisation_liverpool_john_moores_university_ljmu">
+  <data key="d0">Liverpool John Moores University (LJMU)</data>
+  <data key="d1">organisation</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_organisation_mdpi_education_sciences">
+  <data key="d0">MDPI Education Sciences</data>
+  <data key="d1">organisation</data>
+  <data key="d2">2</data>
+</node>
+<node id="rec_organisation_perconpro">
+  <data key="d0">PerConPro</data>
+  <data key="d1">organisation</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_organisation_pmi_uk_chapter">
+  <data key="d0">PMI UK Chapter</data>
+  <data key="d1">organisation</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_organisation_project_chatter">
+  <data key="d0">Project Chatter</data>
+  <data key="d1">organisation</data>
+  <data key="d2">2</data>
+</node>
+<node id="rec_organisation_project_management_institute_pmi">
+  <data key="d0">Project Management Institute (PMI)</data>
+  <data key="d1">organisation</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_organisation_projectmanagement_com">
+  <data key="d0">ProjectManagement.com</data>
+  <data key="d1">organisation</data>
+  <data key="d2">2</data>
+</node>
+<node id="rec_organisation_qmp_management">
+  <data key="d0">QMP Management</data>
+  <data key="d1">organisation</data>
+  <data key="d2">1</data>
+</node>
+<node id="rec_organisation_respro">
+  <data key="d0">RESPRO</data>
+  <data key="d1">organisation</data>
+  <data key="d2">2</data>
+</node>
+<node id="rec_organisation_sage">
+  <data key="d0">SAGE</data>
+  <data key="d1">organisation</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_organisation_schumacher_institute">
+  <data key="d0">Schumacher Institute</data>
+  <data key="d1">organisation</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_organisation_sochitel">
+  <data key="d0">Sochitel</data>
+  <data key="d1">organisation</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_organisation_the_50_percent">
+  <data key="d0">The 50 Percent</data>
+  <data key="d1">organisation</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_organisation_trc_companies">
+  <data key="d0">TRC Companies</data>
+  <data key="d1">organisation</data>
+  <data key="d2">2</data>
+</node>
+<node id="rec_organisation_turku_university_of_applied_sciences">
+  <data key="d0">Turku University of Applied Sciences</data>
+  <data key="d1">organisation</data>
+  <data key="d2">2</data>
+</node>
+<node id="rec_organisation_uk_major_projects_authority">
+  <data key="d0">UK Major Projects Authority</data>
+  <data key="d1">organisation</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_organisation_uk_parliament_house_of_commons_pacac">
+  <data key="d0">UK Parliament / House of Commons PACAC</data>
+  <data key="d1">organisation</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_organisation_un_prme">
+  <data key="d0">UN PRME</data>
+  <data key="d1">organisation</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_organisation_university_of_portsmouth">
+  <data key="d0">University of Portsmouth</data>
+  <data key="d1">organisation</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_organisation_velociteach">
+  <data key="d0">Velociteach</data>
+  <data key="d1">organisation</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_organisation_youtube">
+  <data key="d0">YouTube</data>
+  <data key="d1">organisation</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_person_beverly_l_pasian">
+  <data key="d0">Beverly L. Pasian</data>
+  <data key="d1">person</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_person_buklaha">
+  <data key="d0">Bukłaha</data>
+  <data key="d1">person</data>
+  <data key="d2">2</data>
+</node>
+<node id="rec_person_cicmil">
+  <data key="d0">Cicmil</data>
+  <data key="d1">person</data>
+  <data key="d2">2</data>
+</node>
+<node id="rec_person_etukakpan">
+  <data key="d0">Etukakpan</data>
+  <data key="d1">person</data>
+  <data key="d2">3</data>
+</node>
+<node id="rec_person_gaggiotti">
+  <data key="d0">Gaggiotti</data>
+  <data key="d1">person</data>
+  <data key="d2">2</data>
+</node>
+<node id="rec_person_hasan">
+  <data key="d0">Hasan</data>
+  <data key="d1">person</data>
+  <data key="d2">1</data>
+</node>
+<node id="rec_person_juchniewicz">
+  <data key="d0">Juchniewicz</data>
+  <data key="d1">person</data>
+  <data key="d2">2</data>
+</node>
+<node id="rec_person_karen_thompson">
+  <data key="d0">Karen Thompson</data>
+  <data key="d1">person</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_person_mike_clayton">
+  <data key="d0">Mike Clayton</data>
+  <data key="d1">person</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_person_nigel_williams">
+  <data key="d0">Nigel Williams</data>
+  <data key="d1">person</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_person_samuel_perera">
+  <data key="d0">Samuel Perera</data>
+  <data key="d1">person</data>
+  <data key="d2">2</data>
+</node>
+<node id="rec_person_sato">
+  <data key="d0">Sato</data>
+  <data key="d1">person</data>
+  <data key="d2">1</data>
+</node>
+<node id="rec_person_schipper">
+  <data key="d0">Schipper</data>
+  <data key="d1">person</data>
+  <data key="d2">2</data>
+</node>
+<node id="rec_person_shirley_thompson">
+  <data key="d0">Shirley Thompson</data>
+  <data key="d1">person</data>
+  <data key="d2">0</data>
+</node>
+<node id="rec_person_silvius">
+  <data key="d0">Silvius</data>
+  <data key="d1">person</data>
+  <data key="d2">2</data>
+</node>
+<node id="rec_person_tinoco">
+  <data key="d0">Tinoco</data>
+  <data key="d1">person</data>
+  <data key="d2">1</data>
+</node>
+<node id="rec_person_trocki">
+  <data key="d0">Trocki</data>
+  <data key="d1">person</data>
+  <data key="d2">2</data>
+</node>
+<node id="rec_principle_beneficiary_involvement">
+  <data key="d0">Beneficiary involvement</data>
+  <data key="d1">principle</data>
+  <data key="d2">1</data>
+</node>
+<node id="rec_principle_circular_economy">
+  <data key="d0">Circular economy</data>
+  <data key="d1">principle</data>
+  <data key="d2">3</data>
+</node>
+<node id="rec_principle_esg">
+  <data key="d0">ESG</data>
+  <data key="d1">principle</data>
+  <data key="d2">3</data>
+</node>
+<node id="rec_principle_people_and_planet">
+  <data key="d0">People and planet</data>
+  <data key="d1">principle</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_principle_responsible_pm_education_scale">
+  <data key="d0">Responsible PM education scale</data>
+  <data key="d1">principle</data>
+  <data key="d2">3</data>
+</node>
+<node id="rec_principle_responsible_project_value_chain">
+  <data key="d0">Responsible project value chain</data>
+  <data key="d1">principle</data>
+  <data key="d2">3</data>
+</node>
+<node id="rec_principle_sustainability_strategy">
+  <data key="d0">Sustainability strategy</data>
+  <data key="d1">principle</data>
+  <data key="d2">4</data>
+</node>
+<node id="rec_principle_sustainable_project_lifecycle">
+  <data key="d0">Sustainable project lifecycle</data>
+  <data key="d1">principle</data>
+  <data key="d2">4</data>
+</node>
+<edge source="rec_event_acoste_rpm_conference_activity" target="rec_principle_un_sustainable_development_goals">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_acoste_rpm_conference_activity</data>
+</edge>
+<edge source="rec_event_acoste_rpm_conference_activity" target="rec_principle_sustainability">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_acoste_rpm_conference_activity</data>
+</edge>
+<edge source="rec_event_apm_midlands_plus_pmi_uk_rpm_in_action" target="rec_principle_ethics">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_apm_midlands_plus_pmi_uk_rpm_in_action</data>
+</edge>
+<edge source="rec_event_apm_midlands_plus_pmi_uk_rpm_in_action" target="rec_principle_social_responsibility">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_apm_midlands_plus_pmi_uk_rpm_in_action</data>
+</edge>
+<edge source="rec_event_apm_midlands_plus_pmi_uk_rpm_in_action" target="rec_principle_sustainability">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_apm_midlands_plus_pmi_uk_rpm_in_action</data>
+</edge>
+<edge source="rec_event_apm_rpm_workshop_2024" target="rec_principle_un_sustainable_development_goals">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_apm_rpm_workshop_2024</data>
+</edge>
+<edge source="rec_event_apm_rpm_workshop_2024" target="rec_principle_sustainability">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_apm_rpm_workshop_2024</data>
+</edge>
+<edge source="rec_event_apm_webinar_on_responsible_pm" target="rec_principle_stakeholder_engagement">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_apm_webinar_on_responsible_pm</data>
+</edge>
+<edge source="rec_event_beach_university" target="rec_principle_engagement">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_beach_university</data>
+</edge>
+<edge source="rec_event_beach_university" target="rec_principle_transparency">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_beach_university</data>
+</edge>
+<edge source="rec_event_beach_university" target="rec_principle_sustainability">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_beach_university</data>
+</edge>
+<edge source="rec_event_bilbao_research_and_education_in_project_management_conference" target="rec_principle_engagement">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_bilbao_research_and_education_in_project_management_conference</data>
+</edge>
+<edge source="rec_event_bilbao_research_and_education_in_project_management_conference" target="rec_principle_transparency">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_bilbao_research_and_education_in_project_management_conference</data>
+</edge>
+<edge source="rec_event_bilbao_research_and_education_in_project_management_conference" target="rec_principle_sustainability">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_bilbao_research_and_education_in_project_management_conference</data>
+</edge>
+<edge source="rec_event_ceva_logistics_corporate_signing" target="rec_principle_people_planet_and_prosperity">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_ceva_logistics_corporate_signing</data>
+</edge>
+<edge source="rec_event_ceva_logistics_corporate_signing" target="rec_principle_systems_thinking">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_ceva_logistics_corporate_signing</data>
+</edge>
+<edge source="rec_event_ceva_logistics_corporate_signing" target="rec_principle_competencies">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_ceva_logistics_corporate_signing</data>
+</edge>
+<edge source="rec_event_de_montfort_university_rpm_workshop" target="rec_principle_people_planet_and_prosperity">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_de_montfort_university_rpm_workshop</data>
+</edge>
+<edge source="rec_event_de_montfort_university_rpm_workshop" target="rec_principle_systems_thinking">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_de_montfort_university_rpm_workshop</data>
+</edge>
+<edge source="rec_event_de_montfort_university_rpm_workshop" target="rec_principle_competencies">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_de_montfort_university_rpm_workshop</data>
+</edge>
+<edge source="rec_event_eva_conference_event" target="rec_principle_people_planet_and_prosperity">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_eva_conference_event</data>
+</edge>
+<edge source="rec_event_eva_conference_event" target="rec_principle_systems_thinking">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_eva_conference_event</data>
+</edge>
+<edge source="rec_event_eva_conference_event" target="rec_principle_competencies">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_eva_conference_event</data>
+</edge>
+<edge source="rec_event_heriot_watt_scottish_public_sector_apprenticeship_session" target="rec_principle_un_sustainable_development_goals">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_heriot_watt_scottish_public_sector_apprenticeship_session</data>
+</edge>
+<edge source="rec_event_heriot_watt_scottish_public_sector_apprenticeship_session" target="rec_principle_sustainability">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_heriot_watt_scottish_public_sector_apprenticeship_session</data>
+</edge>
+<edge source="rec_event_international_year_of_responsible_project_management" target="rec_principle_un_sustainable_development_goals">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_international_year_of_responsible_project_management</data>
+</edge>
+<edge source="rec_event_karlstad_university_rpm_workshop" target="rec_principle_people_planet_and_prosperity">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_karlstad_university_rpm_workshop</data>
+</edge>
+<edge source="rec_event_karlstad_university_rpm_workshop" target="rec_principle_systems_thinking">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_karlstad_university_rpm_workshop</data>
+</edge>
+<edge source="rec_event_karlstad_university_rpm_workshop" target="rec_principle_competencies">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_karlstad_university_rpm_workshop</data>
+</edge>
+<edge source="rec_event_malaga_international_congress_on_project_management_and_engineering" target="rec_principle_engagement">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_malaga_international_congress_on_project_management_and_engineering</data>
+</edge>
+<edge source="rec_event_malaga_international_congress_on_project_management_and_engineering" target="rec_principle_transparency">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_malaga_international_congress_on_project_management_and_engineering</data>
+</edge>
+<edge source="rec_event_malaga_international_congress_on_project_management_and_engineering" target="rec_principle_sustainability">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_malaga_international_congress_on_project_management_and_engineering</data>
+</edge>
+<edge source="rec_event_northumbria_rpm_video_assignment" target="rec_principle_un_sustainable_development_goals">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_northumbria_rpm_video_assignment</data>
+</edge>
+<edge source="rec_event_northumbria_rpm_video_assignment" target="rec_principle_sustainability">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_northumbria_rpm_video_assignment</data>
+</edge>
+<edge source="rec_event_peak_emagine_rpm_event" target="rec_principle_un_sustainable_development_goals">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_peak_emagine_rpm_event</data>
+</edge>
+<edge source="rec_event_peak_emagine_rpm_event" target="rec_principle_sustainability">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_peak_emagine_rpm_event</data>
+</edge>
+<edge source="rec_event_pm_bu" target="rec_principle_engagement">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_pm_bu</data>
+</edge>
+<edge source="rec_event_pm_bu" target="rec_principle_transparency">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_pm_bu</data>
+</edge>
+<edge source="rec_event_pm_bu" target="rec_principle_sustainability">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_pm_bu</data>
+</edge>
+<edge source="rec_event_pmi_africa_conference_rpm_session" target="rec_principle_systems_thinking">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_pmi_africa_conference_rpm_session</data>
+</edge>
+<edge source="rec_event_pmi_africa_conference_rpm_session" target="rec_principle_sustainability">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_pmi_africa_conference_rpm_session</data>
+</edge>
+<edge source="rec_event_pmi_denmark_rpm_keynote" target="rec_principle_un_sustainable_development_goals">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_pmi_denmark_rpm_keynote</data>
+</edge>
+<edge source="rec_event_pmi_denmark_rpm_keynote" target="rec_principle_sustainability">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_pmi_denmark_rpm_keynote</data>
+</edge>
+<edge source="rec_event_pmi_global_summit_rpm_session" target="rec_principle_systems_thinking">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_pmi_global_summit_rpm_session</data>
+</edge>
+<edge source="rec_event_pmi_global_summit_rpm_session" target="rec_principle_sustainability">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_pmi_global_summit_rpm_session</data>
+</edge>
+<edge source="rec_event_pmi_london_rpm_event" target="rec_principle_engagement">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_pmi_london_rpm_event</data>
+</edge>
+<edge source="rec_event_pmi_london_rpm_event" target="rec_principle_transparency">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_pmi_london_rpm_event</data>
+</edge>
+<edge source="rec_event_pmi_london_rpm_event" target="rec_principle_sustainability">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_pmi_london_rpm_event</data>
+</edge>
+<edge source="rec_event_pmi_puerto_rico_symposium_keynote" target="rec_principle_systems_thinking">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_pmi_puerto_rico_symposium_keynote</data>
+</edge>
+<edge source="rec_event_pmi_puerto_rico_symposium_keynote" target="rec_principle_sustainability">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_pmi_puerto_rico_symposium_keynote</data>
+</edge>
+<edge source="rec_event_pmi_singapore_rpm_event" target="rec_principle_people_planet_and_prosperity">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_pmi_singapore_rpm_event</data>
+</edge>
+<edge source="rec_event_pmi_singapore_rpm_event" target="rec_principle_systems_thinking">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_pmi_singapore_rpm_event</data>
+</edge>
+<edge source="rec_event_pmi_singapore_rpm_event" target="rec_principle_competencies">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_pmi_singapore_rpm_event</data>
+</edge>
+<edge source="rec_event_qmp_management_training" target="rec_principle_csr">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_qmp_management_training</data>
+</edge>
+<edge source="rec_event_respro_responsible_leadership_project" target="rec_principle_responsible_leadership">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_respro_responsible_leadership_project</data>
+</edge>
+<edge source="rec_event_rpm_conversation_club" target="rec_principle_people_planet_and_prosperity">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_rpm_conversation_club</data>
+</edge>
+<edge source="rec_event_rpm_conversation_club" target="rec_principle_systems_thinking">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_rpm_conversation_club</data>
+</edge>
+<edge source="rec_event_rpm_conversation_club" target="rec_principle_competencies">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_rpm_conversation_club</data>
+</edge>
+<edge source="rec_event_rpm_origin_story_and_2018_bournemouth_workshop" target="rec_principle_un_sustainable_development_goals">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_rpm_origin_story_and_2018_bournemouth_workshop</data>
+</edge>
+<edge source="rec_event_rpm_origin_story_and_2018_bournemouth_workshop" target="rec_principle_social_learning">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_rpm_origin_story_and_2018_bournemouth_workshop</data>
+</edge>
+<edge source="rec_event_rpm_origin_story_and_2018_bournemouth_workshop" target="rec_principle_responsible_management">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_rpm_origin_story_and_2018_bournemouth_workshop</data>
+</edge>
+<edge source="rec_event_rpm_origin_story_and_2018_bournemouth_workshop" target="rec_principle_stakeholder_engagement">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_rpm_origin_story_and_2018_bournemouth_workshop</data>
+</edge>
+<edge source="rec_event_rpm_studio_public_courses" target="rec_principle_sustainability">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_rpm_studio_public_courses</data>
+</edge>
+<edge source="rec_event_rpm_studio_public_courses" target="rec_principle_sustainable_development">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_rpm_studio_public_courses</data>
+</edge>
+<edge source="rec_event_rpm_studio_with_schumacher_institute" target="rec_principle_people_planet_and_prosperity">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_rpm_studio_with_schumacher_institute</data>
+</edge>
+<edge source="rec_event_rpm_studio_with_schumacher_institute" target="rec_principle_systems_thinking">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_rpm_studio_with_schumacher_institute</data>
+</edge>
+<edge source="rec_event_rpm_studio_with_schumacher_institute" target="rec_principle_sustainability">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_rpm_studio_with_schumacher_institute</data>
+</edge>
+<edge source="rec_event_rpm_studio_with_schumacher_institute" target="rec_principle_competencies">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_rpm_studio_with_schumacher_institute</data>
+</edge>
+<edge source="rec_event_rpm_support_and_mentoring" target="rec_principle_systems_thinking">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_rpm_support_and_mentoring</data>
+</edge>
+<edge source="rec_event_rpm_techniques_programme" target="rec_principle_purpose">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_rpm_techniques_programme</data>
+</edge>
+<edge source="rec_event_rpm_techniques_programme" target="rec_principle_awareness">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_rpm_techniques_programme</data>
+</edge>
+<edge source="rec_event_rpm_techniques_programme" target="rec_principle_engagement">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_rpm_techniques_programme</data>
+</edge>
+<edge source="rec_event_rpm_techniques_programme" target="rec_principle_curiosity">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_rpm_techniques_programme</data>
+</edge>
+<edge source="rec_event_rpm_techniques_programme" target="rec_principle_uncertainty">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_rpm_techniques_programme</data>
+</edge>
+<edge source="rec_event_rpm_techniques_programme" target="rec_principle_anticipation">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_rpm_techniques_programme</data>
+</edge>
+<edge source="rec_event_rpm_techniques_programme" target="rec_principle_creativity">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_rpm_techniques_programme</data>
+</edge>
+<edge source="rec_event_rpm_techniques_programme" target="rec_principle_transparency">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_rpm_techniques_programme</data>
+</edge>
+<edge source="rec_event_rpm_techniques_programme" target="rec_principle_stewardship">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_rpm_techniques_programme</data>
+</edge>
+<edge source="rec_event_rpm_techniques_programme" target="rec_principle_balance">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_rpm_techniques_programme</data>
+</edge>
+<edge source="rec_event_rpm_uk_road_show_and_lunch_and_learn" target="rec_principle_engagement">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_rpm_uk_road_show_and_lunch_and_learn</data>
+</edge>
+<edge source="rec_event_rpm_uk_road_show_and_lunch_and_learn" target="rec_principle_stakeholder_engagement">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_rpm_uk_road_show_and_lunch_and_learn</data>
+</edge>
+<edge source="rec_event_schumacher_institute_supported_project" target="rec_principle_systems_thinking">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_schumacher_institute_supported_project</data>
+</edge>
+<edge source="rec_event_schumacher_institute_supported_project" target="rec_principle_sustainability">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_schumacher_institute_supported_project</data>
+</edge>
+<edge source="rec_event_uk_systems_society_colloquium" target="rec_principle_people_planet_and_prosperity">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_uk_systems_society_colloquium</data>
+</edge>
+<edge source="rec_event_uk_systems_society_colloquium" target="rec_principle_systems_thinking">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_uk_systems_society_colloquium</data>
+</edge>
+<edge source="rec_event_uk_systems_society_colloquium" target="rec_principle_competencies">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_uk_systems_society_colloquium</data>
+</edge>
+<edge source="rec_event_university_of_southampton_rpm_workshop" target="rec_principle_people_planet_and_prosperity">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_university_of_southampton_rpm_workshop</data>
+</edge>
+<edge source="rec_event_university_of_southampton_rpm_workshop" target="rec_principle_systems_thinking">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_university_of_southampton_rpm_workshop</data>
+</edge>
+<edge source="rec_event_university_of_southampton_rpm_workshop" target="rec_principle_competencies">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_university_of_southampton_rpm_workshop</data>
+</edge>
+<edge source="rec_event_university_of_vavuniya_rpm_event" target="rec_principle_people_planet_and_prosperity">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_university_of_vavuniya_rpm_event</data>
+</edge>
+<edge source="rec_event_university_of_vavuniya_rpm_event" target="rec_principle_systems_thinking">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_university_of_vavuniya_rpm_event</data>
+</edge>
+<edge source="rec_event_university_of_vavuniya_rpm_event" target="rec_principle_competencies">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_university_of_vavuniya_rpm_event</data>
+</edge>
+<edge source="rec_event_university_of_vavuniya_rpm_keynote_workshop" target="rec_principle_un_sustainable_development_goals">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_university_of_vavuniya_rpm_keynote_workshop</data>
+</edge>
+<edge source="rec_event_university_of_vavuniya_rpm_keynote_workshop" target="rec_principle_sustainability">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_university_of_vavuniya_rpm_keynote_workshop</data>
+</edge>
+<edge source="rec_event_university_of_westminster_manifesto_launch" target="rec_principle_engagement">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_university_of_westminster_manifesto_launch</data>
+</edge>
+<edge source="rec_event_university_of_westminster_manifesto_launch" target="rec_principle_transparency">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_university_of_westminster_manifesto_launch</data>
+</edge>
+<edge source="rec_event_university_of_westminster_manifesto_launch" target="rec_principle_sustainability">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_university_of_westminster_manifesto_launch</data>
+</edge>
+<edge source="rec_event_virtual_internships_in_project_management" target="rec_principle_sustainability">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_event_virtual_internships_in_project_management</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_publication_responsible_project_management_official_site">
+  <data key="d3">connected_activity</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_publication_responsible_pm_purpose_page">
+  <data key="d3">connected_activity</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_event_rpm_origin_story_and_2018_bournemouth_workshop">
+  <data key="d3">hosts_or_features</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_publication_a_guide_to_responsible_project_management">
+  <data key="d3">connected_activity</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_principle_purpose">
+  <data key="d3">defines_core_principle</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_principle_awareness">
+  <data key="d3">defines_core_principle</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_principle_engagement">
+  <data key="d3">defines_core_principle</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_principle_curiosity">
+  <data key="d3">defines_core_principle</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_principle_uncertainty">
+  <data key="d3">defines_core_principle</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_principle_anticipation">
+  <data key="d3">defines_core_principle</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_principle_creativity">
+  <data key="d3">defines_core_principle</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_principle_transparency">
+  <data key="d3">defines_core_principle</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_principle_stewardship">
+  <data key="d3">defines_core_principle</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_principle_balance">
+  <data key="d3">defines_core_principle</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_publication_a_guide_to_responsible_project_management_pdf">
+  <data key="d3">connected_activity</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_publication_manifesto_for_responsible_project_management">
+  <data key="d3">connected_activity</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_event_pm_bu">
+  <data key="d3">hosts_or_features</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_event_bilbao_research_and_education_in_project_management_conference">
+  <data key="d3">hosts_or_features</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_event_beach_university">
+  <data key="d3">hosts_or_features</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_event_pmi_london_rpm_event">
+  <data key="d3">hosts_or_features</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_event_malaga_international_congress_on_project_management_and_engineering">
+  <data key="d3">hosts_or_features</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_event_university_of_westminster_manifesto_launch">
+  <data key="d3">hosts_or_features</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_event_gleeds_corporate_signing">
+  <data key="d3">adopts_or_endorses</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_event_rpm_uk_road_show_and_lunch_and_learn">
+  <data key="d3">connected_activity</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_event_apm_evidence_to_uk_parliament">
+  <data key="d3">policy_influence_claim</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_event_virtual_internships_in_project_management">
+  <data key="d3">connected_activity</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_event_international_year_of_responsible_project_management">
+  <data key="d3">connected_activity</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_event_rpm_bu_2021">
+  <data key="d3">publishes_or_cites</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_publication_bu_student_rpm_case_studies">
+  <data key="d3">publishes_or_cites</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_event_rpm_conversation_club">
+  <data key="d3">adopts_or_endorses</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_event_eva_conference_event">
+  <data key="d3">adopts_or_endorses</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_event_university_of_southampton_rpm_workshop">
+  <data key="d3">adopts_or_endorses</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_event_de_montfort_university_rpm_workshop">
+  <data key="d3">adopts_or_endorses</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_event_karlstad_university_rpm_workshop">
+  <data key="d3">adopts_or_endorses</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_event_university_of_vavuniya_rpm_event">
+  <data key="d3">adopts_or_endorses</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_event_ceva_logistics_corporate_signing">
+  <data key="d3">adopts_or_endorses</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_event_pmi_singapore_rpm_event">
+  <data key="d3">adopts_or_endorses</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_event_uk_systems_society_colloquium">
+  <data key="d3">adopts_or_endorses</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_event_rpm_studio_with_schumacher_institute">
+  <data key="d3">teaches_or_trains</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_event_bcs_spring_school">
+  <data key="d3">teaches_or_trains</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_event_rpm_studio_public_courses">
+  <data key="d3">teaches_or_trains</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_event_pmi_africa_conference_rpm_session">
+  <data key="d3">hosts_or_features</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_event_pmi_global_summit_rpm_session">
+  <data key="d3">hosts_or_features</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_event_pmi_puerto_rico_symposium_keynote">
+  <data key="d3">hosts_or_features</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_event_schumacher_institute_supported_project">
+  <data key="d3">connected_activity</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_event_pmi_denmark_rpm_keynote">
+  <data key="d3">teaches_or_trains</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_event_heriot_watt_scottish_public_sector_apprenticeship_session">
+  <data key="d3">teaches_or_trains</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_event_acoste_rpm_conference_activity">
+  <data key="d3">teaches_or_trains</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_event_apm_rpm_workshop_2024">
+  <data key="d3">teaches_or_trains</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_event_peak_emagine_rpm_event">
+  <data key="d3">teaches_or_trains</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_event_university_of_vavuniya_rpm_keynote_workshop">
+  <data key="d3">teaches_or_trains</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_event_northumbria_rpm_video_assignment">
+  <data key="d3">teaches_or_trains</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_event_apm_midlands_plus_pmi_uk_rpm_in_action">
+  <data key="d3">hosts_or_features</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_event_acoste_signing">
+  <data key="d3">adopts_or_endorses</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_event_rpm_techniques_programme">
+  <data key="d3">teaches_or_trains</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_publication_young_persons_toolkit_for_rpm">
+  <data key="d3">connected_activity</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_event_rpm_support_and_mentoring">
+  <data key="d3">teaches_or_trains</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_publication_ipma_blog_2021_international_year_of_rpm">
+  <data key="d3">connected_activity</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_publication_apm_blog_by_karen_thompson">
+  <data key="d3">connected_activity</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_event_apm_webinar">
+  <data key="d3">hosts_or_features</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_event_apm_webinar_on_responsible_pm">
+  <data key="d3">hosts_or_features</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_publication_apm_doughnut_model_blog">
+  <data key="d3">publishes_or_cites</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_event_meetup_responsible_project_management_group">
+  <data key="d3">connected_activity</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_publication_youtube_apm_responsible_project_management">
+  <data key="d3">hosts_or_features</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_publication_youtube_mike_clayton_interview_with_karen_thompson">
+  <data key="d3">hosts_or_features</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_publication_project_chatter_podcast">
+  <data key="d3">hosts_or_features</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_publication_velociteach_podcast">
+  <data key="d3">hosts_or_features</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_publication_perconpro_manifesto_endorsement">
+  <data key="d3">adopts_or_endorses</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_event_qmp_management_training">
+  <data key="d3">teaches_or_trains</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_publication_trc_companies_article">
+  <data key="d3">publishes_or_cites</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_publication_projectmanagement_com_people_planet_profits_and_projects_blog">
+  <data key="d3">publishes_or_cites</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_publication_responsible_project_management_beyond_the_triple_constraints">
+  <data key="d3">publishes_or_cites</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_publication_responsible_project_management_education">
+  <data key="d3">publishes_or_cites</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_publication_responsible_project_management_education_theoretical_plurality_and_reflective_pedagogies">
+  <data key="d3">publishes_or_cites</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_publication_socially_responsible_project_management">
+  <data key="d3">publishes_or_cites</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_publication_2021_is_international_year_of_responsible_project_management">
+  <data key="d3">publishes_or_cites</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_publication_de_gruyter_handbook_of_responsible_project_management">
+  <data key="d3">publishes_or_cites</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_publication_portsmouth_research_portal_de_gruyter_handbook_record">
+  <data key="d3">connected_activity</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_publication_mind_the_gap_expectations_for_project_practice_in_rpm">
+  <data key="d3">publishes_or_cites</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_publication_responsible_pm_practices_in_nigerian_construction_projects">
+  <data key="d3">publishes_or_cites</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_publication_responsible_project_management_education_scale_paper">
+  <data key="d3">publishes_or_cites</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_publication_paving_the_way_sustainability_circular_economy_and_esg_in_pm">
+  <data key="d3">publishes_or_cites</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_publication_advancing_sustainable_practices_through_rpm_principles">
+  <data key="d3">publishes_or_cites</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_publication_unmiss_hospital_upgrade_project_sage_business_case">
+  <data key="d3">publishes_or_cites</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_event_respro_responsible_leadership_project">
+  <data key="d3">teaches_or_trains</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_movement_responsible_project_management_movement" target="rec_publication_devex_gdf_suez_cameroon_video">
+  <data key="d3">generic_phrase_use</data>
+  <data key="d4">rec_movement_responsible_project_management_movement</data>
+</edge>
+<edge source="rec_publication_responsible_pm_purpose_page" target="rec_principle_purpose">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_responsible_pm_purpose_page</data>
+</edge>
+<edge source="rec_publication_responsible_pm_purpose_page" target="rec_principle_un_sustainable_development_goals">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_responsible_pm_purpose_page</data>
+</edge>
+<edge source="rec_publication_responsible_pm_purpose_page" target="rec_principle_social_learning">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_responsible_pm_purpose_page</data>
+</edge>
+<edge source="rec_publication_a_guide_to_responsible_project_management" target="rec_principle_purpose">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_a_guide_to_responsible_project_management</data>
+</edge>
+<edge source="rec_publication_a_guide_to_responsible_project_management" target="rec_principle_awareness">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_a_guide_to_responsible_project_management</data>
+</edge>
+<edge source="rec_publication_a_guide_to_responsible_project_management" target="rec_principle_engagement">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_a_guide_to_responsible_project_management</data>
+</edge>
+<edge source="rec_publication_a_guide_to_responsible_project_management" target="rec_principle_curiosity">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_a_guide_to_responsible_project_management</data>
+</edge>
+<edge source="rec_publication_a_guide_to_responsible_project_management" target="rec_principle_uncertainty">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_a_guide_to_responsible_project_management</data>
+</edge>
+<edge source="rec_publication_a_guide_to_responsible_project_management" target="rec_principle_anticipation">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_a_guide_to_responsible_project_management</data>
+</edge>
+<edge source="rec_publication_a_guide_to_responsible_project_management" target="rec_principle_creativity">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_a_guide_to_responsible_project_management</data>
+</edge>
+<edge source="rec_publication_a_guide_to_responsible_project_management" target="rec_principle_transparency">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_a_guide_to_responsible_project_management</data>
+</edge>
+<edge source="rec_publication_a_guide_to_responsible_project_management" target="rec_principle_stewardship">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_a_guide_to_responsible_project_management</data>
+</edge>
+<edge source="rec_publication_a_guide_to_responsible_project_management" target="rec_principle_balance">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_a_guide_to_responsible_project_management</data>
+</edge>
+<edge source="rec_publication_a_guide_to_responsible_project_management_pdf" target="rec_principle_purpose">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_a_guide_to_responsible_project_management_pdf</data>
+</edge>
+<edge source="rec_publication_a_guide_to_responsible_project_management_pdf" target="rec_principle_awareness">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_a_guide_to_responsible_project_management_pdf</data>
+</edge>
+<edge source="rec_publication_a_guide_to_responsible_project_management_pdf" target="rec_principle_engagement">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_a_guide_to_responsible_project_management_pdf</data>
+</edge>
+<edge source="rec_publication_a_guide_to_responsible_project_management_pdf" target="rec_principle_curiosity">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_a_guide_to_responsible_project_management_pdf</data>
+</edge>
+<edge source="rec_publication_a_guide_to_responsible_project_management_pdf" target="rec_principle_uncertainty">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_a_guide_to_responsible_project_management_pdf</data>
+</edge>
+<edge source="rec_publication_a_guide_to_responsible_project_management_pdf" target="rec_principle_anticipation">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_a_guide_to_responsible_project_management_pdf</data>
+</edge>
+<edge source="rec_publication_a_guide_to_responsible_project_management_pdf" target="rec_principle_creativity">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_a_guide_to_responsible_project_management_pdf</data>
+</edge>
+<edge source="rec_publication_a_guide_to_responsible_project_management_pdf" target="rec_principle_transparency">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_a_guide_to_responsible_project_management_pdf</data>
+</edge>
+<edge source="rec_publication_a_guide_to_responsible_project_management_pdf" target="rec_principle_stewardship">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_a_guide_to_responsible_project_management_pdf</data>
+</edge>
+<edge source="rec_publication_a_guide_to_responsible_project_management_pdf" target="rec_principle_balance">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_a_guide_to_responsible_project_management_pdf</data>
+</edge>
+<edge source="rec_publication_a_guide_to_responsible_project_management_pdf" target="rec_principle_un_sustainable_development_goals">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_a_guide_to_responsible_project_management_pdf</data>
+</edge>
+<edge source="rec_publication_a_guide_to_responsible_project_management_pdf" target="rec_principle_sustainable_project_lifecycle">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_a_guide_to_responsible_project_management_pdf</data>
+</edge>
+<edge source="rec_publication_manifesto_for_responsible_project_management" target="rec_principle_purpose">
+  <data key="d3">defines_core_principle</data>
+  <data key="d4">rec_publication_manifesto_for_responsible_project_management</data>
+</edge>
+<edge source="rec_publication_manifesto_for_responsible_project_management" target="rec_principle_awareness">
+  <data key="d3">defines_core_principle</data>
+  <data key="d4">rec_publication_manifesto_for_responsible_project_management</data>
+</edge>
+<edge source="rec_publication_manifesto_for_responsible_project_management" target="rec_principle_engagement">
+  <data key="d3">defines_core_principle</data>
+  <data key="d4">rec_publication_manifesto_for_responsible_project_management</data>
+</edge>
+<edge source="rec_publication_manifesto_for_responsible_project_management" target="rec_principle_curiosity">
+  <data key="d3">defines_core_principle</data>
+  <data key="d4">rec_publication_manifesto_for_responsible_project_management</data>
+</edge>
+<edge source="rec_publication_manifesto_for_responsible_project_management" target="rec_principle_uncertainty">
+  <data key="d3">defines_core_principle</data>
+  <data key="d4">rec_publication_manifesto_for_responsible_project_management</data>
+</edge>
+<edge source="rec_publication_manifesto_for_responsible_project_management" target="rec_principle_anticipation">
+  <data key="d3">defines_core_principle</data>
+  <data key="d4">rec_publication_manifesto_for_responsible_project_management</data>
+</edge>
+<edge source="rec_publication_manifesto_for_responsible_project_management" target="rec_principle_creativity">
+  <data key="d3">defines_core_principle</data>
+  <data key="d4">rec_publication_manifesto_for_responsible_project_management</data>
+</edge>
+<edge source="rec_publication_manifesto_for_responsible_project_management" target="rec_principle_transparency">
+  <data key="d3">defines_core_principle</data>
+  <data key="d4">rec_publication_manifesto_for_responsible_project_management</data>
+</edge>
+<edge source="rec_publication_manifesto_for_responsible_project_management" target="rec_principle_stewardship">
+  <data key="d3">defines_core_principle</data>
+  <data key="d4">rec_publication_manifesto_for_responsible_project_management</data>
+</edge>
+<edge source="rec_publication_manifesto_for_responsible_project_management" target="rec_principle_balance">
+  <data key="d3">defines_core_principle</data>
+  <data key="d4">rec_publication_manifesto_for_responsible_project_management</data>
+</edge>
+<edge source="rec_publication_young_persons_toolkit_for_rpm" target="rec_principle_people_and_planet">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_young_persons_toolkit_for_rpm</data>
+</edge>
+<edge source="rec_publication_young_persons_toolkit_for_rpm" target="rec_principle_systems_thinking">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_young_persons_toolkit_for_rpm</data>
+</edge>
+<edge source="rec_publication_apm_blog_by_karen_thompson" target="rec_principle_un_sustainable_development_goals">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_apm_blog_by_karen_thompson</data>
+</edge>
+<edge source="rec_publication_velociteach_podcast" target="rec_principle_un_sustainable_development_goals">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_velociteach_podcast</data>
+</edge>
+<edge source="rec_publication_velociteach_podcast" target="rec_principle_sustainability">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_velociteach_podcast</data>
+</edge>
+<edge source="rec_publication_trc_companies_article" target="rec_principle_purpose">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_trc_companies_article</data>
+</edge>
+<edge source="rec_publication_trc_companies_article" target="rec_principle_awareness">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_trc_companies_article</data>
+</edge>
+<edge source="rec_publication_trc_companies_article" target="rec_principle_engagement">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_trc_companies_article</data>
+</edge>
+<edge source="rec_publication_trc_companies_article" target="rec_principle_curiosity">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_trc_companies_article</data>
+</edge>
+<edge source="rec_publication_trc_companies_article" target="rec_principle_uncertainty">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_trc_companies_article</data>
+</edge>
+<edge source="rec_publication_trc_companies_article" target="rec_principle_anticipation">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_trc_companies_article</data>
+</edge>
+<edge source="rec_publication_trc_companies_article" target="rec_principle_creativity">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_trc_companies_article</data>
+</edge>
+<edge source="rec_publication_trc_companies_article" target="rec_principle_transparency">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_trc_companies_article</data>
+</edge>
+<edge source="rec_publication_trc_companies_article" target="rec_principle_stewardship">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_trc_companies_article</data>
+</edge>
+<edge source="rec_publication_trc_companies_article" target="rec_principle_balance">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_trc_companies_article</data>
+</edge>
+<edge source="rec_publication_socially_responsible_project_management" target="rec_principle_social_responsibility">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_socially_responsible_project_management</data>
+</edge>
+<edge source="rec_publication_socially_responsible_project_management" target="rec_principle_sustainable_development">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_socially_responsible_project_management</data>
+</edge>
+<edge source="rec_publication_socially_responsible_project_management" target="rec_principle_csr">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_socially_responsible_project_management</data>
+</edge>
+<edge source="rec_publication_mind_the_gap_expectations_for_project_practice_in_rpm" target="rec_principle_purpose">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_mind_the_gap_expectations_for_project_practice_in_rpm</data>
+</edge>
+<edge source="rec_publication_mind_the_gap_expectations_for_project_practice_in_rpm" target="rec_principle_awareness">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_mind_the_gap_expectations_for_project_practice_in_rpm</data>
+</edge>
+<edge source="rec_publication_mind_the_gap_expectations_for_project_practice_in_rpm" target="rec_principle_engagement">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_mind_the_gap_expectations_for_project_practice_in_rpm</data>
+</edge>
+<edge source="rec_publication_mind_the_gap_expectations_for_project_practice_in_rpm" target="rec_principle_curiosity">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_mind_the_gap_expectations_for_project_practice_in_rpm</data>
+</edge>
+<edge source="rec_publication_mind_the_gap_expectations_for_project_practice_in_rpm" target="rec_principle_uncertainty">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_mind_the_gap_expectations_for_project_practice_in_rpm</data>
+</edge>
+<edge source="rec_publication_mind_the_gap_expectations_for_project_practice_in_rpm" target="rec_principle_anticipation">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_mind_the_gap_expectations_for_project_practice_in_rpm</data>
+</edge>
+<edge source="rec_publication_mind_the_gap_expectations_for_project_practice_in_rpm" target="rec_principle_creativity">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_mind_the_gap_expectations_for_project_practice_in_rpm</data>
+</edge>
+<edge source="rec_publication_mind_the_gap_expectations_for_project_practice_in_rpm" target="rec_principle_transparency">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_mind_the_gap_expectations_for_project_practice_in_rpm</data>
+</edge>
+<edge source="rec_publication_mind_the_gap_expectations_for_project_practice_in_rpm" target="rec_principle_stewardship">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_mind_the_gap_expectations_for_project_practice_in_rpm</data>
+</edge>
+<edge source="rec_publication_mind_the_gap_expectations_for_project_practice_in_rpm" target="rec_principle_balance">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_mind_the_gap_expectations_for_project_practice_in_rpm</data>
+</edge>
+<edge source="rec_publication_mind_the_gap_expectations_for_project_practice_in_rpm" target="rec_principle_competencies">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_mind_the_gap_expectations_for_project_practice_in_rpm</data>
+</edge>
+<edge source="rec_publication_responsible_pm_practices_in_nigerian_construction_projects" target="rec_principle_purpose">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_responsible_pm_practices_in_nigerian_construction_projects</data>
+</edge>
+<edge source="rec_publication_responsible_pm_practices_in_nigerian_construction_projects" target="rec_principle_awareness">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_responsible_pm_practices_in_nigerian_construction_projects</data>
+</edge>
+<edge source="rec_publication_responsible_pm_practices_in_nigerian_construction_projects" target="rec_principle_curiosity">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_responsible_pm_practices_in_nigerian_construction_projects</data>
+</edge>
+<edge source="rec_publication_responsible_pm_practices_in_nigerian_construction_projects" target="rec_principle_uncertainty">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_responsible_pm_practices_in_nigerian_construction_projects</data>
+</edge>
+<edge source="rec_publication_responsible_pm_practices_in_nigerian_construction_projects" target="rec_principle_anticipation">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_responsible_pm_practices_in_nigerian_construction_projects</data>
+</edge>
+<edge source="rec_publication_responsible_pm_practices_in_nigerian_construction_projects" target="rec_principle_creativity">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_responsible_pm_practices_in_nigerian_construction_projects</data>
+</edge>
+<edge source="rec_publication_responsible_pm_practices_in_nigerian_construction_projects" target="rec_principle_stewardship">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_responsible_pm_practices_in_nigerian_construction_projects</data>
+</edge>
+<edge source="rec_publication_responsible_pm_practices_in_nigerian_construction_projects" target="rec_principle_balance">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_responsible_pm_practices_in_nigerian_construction_projects</data>
+</edge>
+<edge source="rec_publication_responsible_pm_practices_in_nigerian_construction_projects" target="rec_principle_stakeholder_engagement">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_responsible_pm_practices_in_nigerian_construction_projects</data>
+</edge>
+<edge source="rec_publication_responsible_pm_practices_in_nigerian_construction_projects" target="rec_principle_csr">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_responsible_pm_practices_in_nigerian_construction_projects</data>
+</edge>
+<edge source="rec_publication_responsible_project_management_education_scale_paper" target="rec_principle_responsible_pm_education_scale">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_responsible_project_management_education_scale_paper</data>
+</edge>
+<edge source="rec_publication_paving_the_way_sustainability_circular_economy_and_esg_in_pm" target="rec_principle_sustainability">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_paving_the_way_sustainability_circular_economy_and_esg_in_pm</data>
+</edge>
+<edge source="rec_publication_paving_the_way_sustainability_circular_economy_and_esg_in_pm" target="rec_principle_esg">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_paving_the_way_sustainability_circular_economy_and_esg_in_pm</data>
+</edge>
+<edge source="rec_publication_paving_the_way_sustainability_circular_economy_and_esg_in_pm" target="rec_principle_circular_economy">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_paving_the_way_sustainability_circular_economy_and_esg_in_pm</data>
+</edge>
+<edge source="rec_publication_advancing_sustainable_practices_through_rpm_principles" target="rec_principle_sustainability">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_advancing_sustainable_practices_through_rpm_principles</data>
+</edge>
+<edge source="rec_publication_advancing_sustainable_practices_through_rpm_principles" target="rec_principle_responsible_project_value_chain">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_advancing_sustainable_practices_through_rpm_principles</data>
+</edge>
+<edge source="rec_publication_unmiss_hospital_upgrade_project_sage_business_case" target="rec_principle_sustainability">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_unmiss_hospital_upgrade_project_sage_business_case</data>
+</edge>
+<edge source="rec_publication_unmiss_hospital_upgrade_project_sage_business_case" target="rec_principle_sustainability_strategy">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_unmiss_hospital_upgrade_project_sage_business_case</data>
+</edge>
+<edge source="rec_publication_devex_gdf_suez_cameroon_video" target="rec_principle_sustainability">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_devex_gdf_suez_cameroon_video</data>
+</edge>
+<edge source="rec_publication_devex_gdf_suez_cameroon_video" target="rec_principle_beneficiary_involvement">
+  <data key="d3">references_principle_or_concept</data>
+  <data key="d4">rec_publication_devex_gdf_suez_cameroon_video</data>
+</edge>
+<edge source="rec_organisation_acoste" target="rec_event_acoste_signing">
+  <data key="d3">adopts_or_endorses</data>
+  <data key="d4">rec_organisation_acoste</data>
+</edge>
+<edge source="rec_organisation_acoste" target="rec_movement_responsible_project_management_movement">
+  <data key="d3">endorses_or_adopts_movement</data>
+  <data key="d4">rec_organisation_acoste</data>
+</edge>
+<edge source="rec_organisation_association_for_project_management_apm" target="rec_event_apm_evidence_to_uk_parliament">
+  <data key="d3">policy_influence_claim</data>
+  <data key="d4">rec_organisation_association_for_project_management_apm</data>
+</edge>
+<edge source="rec_organisation_association_for_project_management_apm" target="rec_event_international_year_of_responsible_project_management">
+  <data key="d3">connected_activity</data>
+  <data key="d4">rec_organisation_association_for_project_management_apm</data>
+</edge>
+<edge source="rec_organisation_association_for_project_management_apm" target="rec_event_apm_midlands_plus_pmi_uk_rpm_in_action">
+  <data key="d3">hosts_or_features</data>
+  <data key="d4">rec_organisation_association_for_project_management_apm</data>
+</edge>
+<edge source="rec_organisation_association_for_project_management_apm" target="rec_publication_apm_blog_by_karen_thompson">
+  <data key="d3">connected_activity</data>
+  <data key="d4">rec_organisation_association_for_project_management_apm</data>
+</edge>
+<edge source="rec_organisation_association_for_project_management_apm" target="rec_event_apm_webinar">
+  <data key="d3">hosts_or_features</data>
+  <data key="d4">rec_organisation_association_for_project_management_apm</data>
+</edge>
+<edge source="rec_organisation_association_for_project_management_apm" target="rec_event_apm_webinar_on_responsible_pm">
+  <data key="d3">hosts_or_features</data>
+  <data key="d4">rec_organisation_association_for_project_management_apm</data>
+</edge>
+<edge source="rec_organisation_association_for_project_management_apm" target="rec_publication_apm_doughnut_model_blog">
+  <data key="d3">publishes_or_cites</data>
+  <data key="d4">rec_organisation_association_for_project_management_apm</data>
+</edge>
+<edge source="rec_organisation_association_for_project_management_apm" target="rec_publication_youtube_apm_responsible_project_management">
+  <data key="d3">hosts_or_features</data>
+  <data key="d4">rec_organisation_association_for_project_management_apm</data>
+</edge>
+<edge source="rec_organisation_bcs_the_chartered_institute_for_it" target="rec_event_bcs_spring_school">
+  <data key="d3">teaches_or_trains</data>
+  <data key="d4">rec_organisation_bcs_the_chartered_institute_for_it</data>
+</edge>
+<edge source="rec_organisation_bournemouth_university" target="rec_event_rpm_origin_story_and_2018_bournemouth_workshop">
+  <data key="d3">hosts_or_features</data>
+  <data key="d4">rec_organisation_bournemouth_university</data>
+</edge>
+<edge source="rec_organisation_bournemouth_university" target="rec_event_rpm_bu_2021">
+  <data key="d3">publishes_or_cites</data>
+  <data key="d4">rec_organisation_bournemouth_university</data>
+</edge>
+<edge source="rec_organisation_bournemouth_university" target="rec_publication_bu_student_rpm_case_studies">
+  <data key="d3">publishes_or_cites</data>
+  <data key="d4">rec_organisation_bournemouth_university</data>
+</edge>
+<edge source="rec_organisation_bournemouth_university" target="rec_event_meetup_responsible_project_management_group">
+  <data key="d3">connected_activity</data>
+  <data key="d4">rec_organisation_bournemouth_university</data>
+</edge>
+<edge source="rec_organisation_bournemouth_university" target="rec_publication_projectmanagement_com_people_planet_profits_and_projects_blog">
+  <data key="d3">publishes_or_cites</data>
+  <data key="d4">rec_organisation_bournemouth_university</data>
+</edge>
+<edge source="rec_organisation_club_of_rome" target="rec_publication_young_persons_toolkit_for_rpm">
+  <data key="d3">connected_activity</data>
+  <data key="d4">rec_organisation_club_of_rome</data>
+</edge>
+<edge source="rec_organisation_de_gruyter" target="rec_publication_de_gruyter_handbook_of_responsible_project_management">
+  <data key="d3">publishes_or_cites</data>
+  <data key="d4">rec_organisation_de_gruyter</data>
+</edge>
+<edge source="rec_organisation_de_gruyter" target="rec_publication_portsmouth_research_portal_de_gruyter_handbook_record">
+  <data key="d3">connected_activity</data>
+  <data key="d4">rec_organisation_de_gruyter</data>
+</edge>
+<edge source="rec_organisation_devex" target="rec_publication_devex_gdf_suez_cameroon_video">
+  <data key="d3">generic_phrase_use</data>
+  <data key="d4">rec_organisation_devex</data>
+</edge>
+<edge source="rec_organisation_gdf_suez" target="rec_publication_devex_gdf_suez_cameroon_video">
+  <data key="d3">generic_phrase_use</data>
+  <data key="d4">rec_organisation_gdf_suez</data>
+</edge>
+<edge source="rec_organisation_gleeds" target="rec_event_gleeds_corporate_signing">
+  <data key="d3">adopts_or_endorses</data>
+  <data key="d4">rec_organisation_gleeds</data>
+</edge>
+<edge source="rec_organisation_gleeds" target="rec_movement_responsible_project_management_movement">
+  <data key="d3">endorses_or_adopts_movement</data>
+  <data key="d4">rec_organisation_gleeds</data>
+</edge>
+<edge source="rec_organisation_international_journal_of_project_management" target="rec_publication_responsible_project_management_education_theoretical_plurality_and_reflective_pedagogies">
+  <data key="d3">publishes_or_cites</data>
+  <data key="d4">rec_organisation_international_journal_of_project_management</data>
+</edge>
+<edge source="rec_organisation_international_project_management_association_ipma" target="rec_publication_ipma_blog_2021_international_year_of_rpm">
+  <data key="d3">connected_activity</data>
+  <data key="d4">rec_organisation_international_project_management_association_ipma</data>
+</edge>
+<edge source="rec_organisation_international_project_management_association_ipma" target="rec_publication_responsible_project_management_education_scale_paper">
+  <data key="d3">publishes_or_cites</data>
+  <data key="d4">rec_organisation_international_project_management_association_ipma</data>
+</edge>
+<edge source="rec_organisation_international_project_management_association_ipma" target="rec_publication_paving_the_way_sustainability_circular_economy_and_esg_in_pm">
+  <data key="d3">publishes_or_cites</data>
+  <data key="d4">rec_organisation_international_project_management_association_ipma</data>
+</edge>
+<edge source="rec_organisation_international_project_management_association_ipma" target="rec_publication_advancing_sustainable_practices_through_rpm_principles">
+  <data key="d3">publishes_or_cites</data>
+  <data key="d4">rec_organisation_international_project_management_association_ipma</data>
+</edge>
+<edge source="rec_organisation_international_project_management_association_ipma" target="rec_event_respro_responsible_leadership_project">
+  <data key="d3">teaches_or_trains</data>
+  <data key="d4">rec_organisation_international_project_management_association_ipma</data>
+</edge>
+<edge source="rec_organisation_ipma_serbia" target="rec_publication_advancing_sustainable_practices_through_rpm_principles">
+  <data key="d3">publishes_or_cites</data>
+  <data key="d4">rec_organisation_ipma_serbia</data>
+</edge>
+<edge source="rec_organisation_journal_of_modern_project_management" target="rec_publication_responsible_project_management_beyond_the_triple_constraints">
+  <data key="d3">publishes_or_cites</data>
+  <data key="d4">rec_organisation_journal_of_modern_project_management</data>
+</edge>
+<edge source="rec_organisation_liverpool_john_moores_university_ljmu" target="rec_publication_mind_the_gap_expectations_for_project_practice_in_rpm">
+  <data key="d3">publishes_or_cites</data>
+  <data key="d4">rec_organisation_liverpool_john_moores_university_ljmu</data>
+</edge>
+<edge source="rec_organisation_mdpi_education_sciences" target="rec_publication_responsible_project_management_education">
+  <data key="d3">publishes_or_cites</data>
+  <data key="d4">rec_organisation_mdpi_education_sciences</data>
+</edge>
+<edge source="rec_organisation_perconpro" target="rec_publication_perconpro_manifesto_endorsement">
+  <data key="d3">adopts_or_endorses</data>
+  <data key="d4">rec_organisation_perconpro</data>
+</edge>
+<edge source="rec_organisation_perconpro" target="rec_movement_responsible_project_management_movement">
+  <data key="d3">endorses_or_adopts_movement</data>
+  <data key="d4">rec_organisation_perconpro</data>
+</edge>
+<edge source="rec_organisation_pmi_uk_chapter" target="rec_event_rpm_bu_2021">
+  <data key="d3">publishes_or_cites</data>
+  <data key="d4">rec_organisation_pmi_uk_chapter</data>
+</edge>
+<edge source="rec_organisation_pmi_uk_chapter" target="rec_event_apm_midlands_plus_pmi_uk_rpm_in_action">
+  <data key="d3">hosts_or_features</data>
+  <data key="d4">rec_organisation_pmi_uk_chapter</data>
+</edge>
+<edge source="rec_organisation_project_chatter" target="rec_publication_project_chatter_podcast">
+  <data key="d3">hosts_or_features</data>
+  <data key="d4">rec_organisation_project_chatter</data>
+</edge>
+<edge source="rec_organisation_project_management_institute_pmi" target="rec_event_rpm_bu_2021">
+  <data key="d3">publishes_or_cites</data>
+  <data key="d4">rec_organisation_project_management_institute_pmi</data>
+</edge>
+<edge source="rec_organisation_project_management_institute_pmi" target="rec_event_apm_midlands_plus_pmi_uk_rpm_in_action">
+  <data key="d3">hosts_or_features</data>
+  <data key="d4">rec_organisation_project_management_institute_pmi</data>
+</edge>
+<edge source="rec_organisation_project_management_institute_pmi" target="rec_publication_projectmanagement_com_people_planet_profits_and_projects_blog">
+  <data key="d3">publishes_or_cites</data>
+  <data key="d4">rec_organisation_project_management_institute_pmi</data>
+</edge>
+<edge source="rec_organisation_projectmanagement_com" target="rec_publication_projectmanagement_com_people_planet_profits_and_projects_blog">
+  <data key="d3">publishes_or_cites</data>
+  <data key="d4">rec_organisation_projectmanagement_com</data>
+</edge>
+<edge source="rec_organisation_qmp_management" target="rec_event_qmp_management_training">
+  <data key="d3">teaches_or_trains</data>
+  <data key="d4">rec_organisation_qmp_management</data>
+</edge>
+<edge source="rec_organisation_respro" target="rec_event_respro_responsible_leadership_project">
+  <data key="d3">teaches_or_trains</data>
+  <data key="d4">rec_organisation_respro</data>
+</edge>
+<edge source="rec_organisation_sage" target="rec_publication_unmiss_hospital_upgrade_project_sage_business_case">
+  <data key="d3">publishes_or_cites</data>
+  <data key="d4">rec_organisation_sage</data>
+</edge>
+<edge source="rec_organisation_schumacher_institute" target="rec_event_rpm_studio_with_schumacher_institute">
+  <data key="d3">teaches_or_trains</data>
+  <data key="d4">rec_organisation_schumacher_institute</data>
+</edge>
+<edge source="rec_organisation_schumacher_institute" target="rec_event_schumacher_institute_supported_project">
+  <data key="d3">connected_activity</data>
+  <data key="d4">rec_organisation_schumacher_institute</data>
+</edge>
+<edge source="rec_organisation_sochitel" target="rec_event_virtual_internships_in_project_management">
+  <data key="d3">connected_activity</data>
+  <data key="d4">rec_organisation_sochitel</data>
+</edge>
+<edge source="rec_organisation_the_50_percent" target="rec_publication_young_persons_toolkit_for_rpm">
+  <data key="d3">connected_activity</data>
+  <data key="d4">rec_organisation_the_50_percent</data>
+</edge>
+<edge source="rec_organisation_trc_companies" target="rec_publication_trc_companies_article">
+  <data key="d3">publishes_or_cites</data>
+  <data key="d4">rec_organisation_trc_companies</data>
+</edge>
+<edge source="rec_organisation_turku_university_of_applied_sciences" target="rec_event_respro_responsible_leadership_project">
+  <data key="d3">teaches_or_trains</data>
+  <data key="d4">rec_organisation_turku_university_of_applied_sciences</data>
+</edge>
+<edge source="rec_organisation_uk_major_projects_authority" target="rec_event_virtual_internships_in_project_management">
+  <data key="d3">connected_activity</data>
+  <data key="d4">rec_organisation_uk_major_projects_authority</data>
+</edge>
+<edge source="rec_organisation_uk_parliament_house_of_commons_pacac" target="rec_event_apm_evidence_to_uk_parliament">
+  <data key="d3">policy_influence_claim</data>
+  <data key="d4">rec_organisation_uk_parliament_house_of_commons_pacac</data>
+</edge>
+<edge source="rec_organisation_un_prme" target="rec_event_rpm_origin_story_and_2018_bournemouth_workshop">
+  <data key="d3">hosts_or_features</data>
+  <data key="d4">rec_organisation_un_prme</data>
+</edge>
+<edge source="rec_organisation_un_prme" target="rec_publication_apm_blog_by_karen_thompson">
+  <data key="d3">connected_activity</data>
+  <data key="d4">rec_organisation_un_prme</data>
+</edge>
+<edge source="rec_organisation_un_prme" target="rec_publication_responsible_project_management_education">
+  <data key="d3">publishes_or_cites</data>
+  <data key="d4">rec_organisation_un_prme</data>
+</edge>
+<edge source="rec_organisation_university_of_portsmouth" target="rec_publication_a_guide_to_responsible_project_management">
+  <data key="d3">connected_activity</data>
+  <data key="d4">rec_organisation_university_of_portsmouth</data>
+</edge>
+<edge source="rec_organisation_university_of_portsmouth" target="rec_publication_portsmouth_research_portal_de_gruyter_handbook_record">
+  <data key="d3">connected_activity</data>
+  <data key="d4">rec_organisation_university_of_portsmouth</data>
+</edge>
+<edge source="rec_organisation_velociteach" target="rec_publication_velociteach_podcast">
+  <data key="d3">hosts_or_features</data>
+  <data key="d4">rec_organisation_velociteach</data>
+</edge>
+<edge source="rec_organisation_youtube" target="rec_publication_youtube_apm_responsible_project_management">
+  <data key="d3">hosts_or_features</data>
+  <data key="d4">rec_organisation_youtube</data>
+</edge>
+<edge source="rec_organisation_youtube" target="rec_publication_youtube_mike_clayton_interview_with_karen_thompson">
+  <data key="d3">hosts_or_features</data>
+  <data key="d4">rec_organisation_youtube</data>
+</edge>
+<edge source="rec_organisation_youtube" target="rec_publication_project_chatter_podcast">
+  <data key="d3">hosts_or_features</data>
+  <data key="d4">rec_organisation_youtube</data>
+</edge>
+<edge source="rec_organisation_youtube" target="rec_publication_devex_gdf_suez_cameroon_video">
+  <data key="d3">generic_phrase_use</data>
+  <data key="d4">rec_organisation_youtube</data>
+</edge>
+<edge source="rec_person_beverly_l_pasian" target="rec_publication_de_gruyter_handbook_of_responsible_project_management">
+  <data key="d3">publishes_or_cites</data>
+  <data key="d4">rec_person_beverly_l_pasian</data>
+</edge>
+<edge source="rec_person_buklaha" target="rec_publication_socially_responsible_project_management">
+  <data key="d3">publishes_or_cites</data>
+  <data key="d4">rec_person_buklaha</data>
+</edge>
+<edge source="rec_person_cicmil" target="rec_publication_responsible_project_management_education_theoretical_plurality_and_reflective_pedagogies">
+  <data key="d3">publishes_or_cites</data>
+  <data key="d4">rec_person_cicmil</data>
+</edge>
+<edge source="rec_person_etukakpan" target="rec_publication_responsible_pm_practices_in_nigerian_construction_projects">
+  <data key="d3">publishes_or_cites</data>
+  <data key="d4">rec_person_etukakpan</data>
+</edge>
+<edge source="rec_person_gaggiotti" target="rec_publication_responsible_project_management_education_theoretical_plurality_and_reflective_pedagogies">
+  <data key="d3">publishes_or_cites</data>
+  <data key="d4">rec_person_gaggiotti</data>
+</edge>
+<edge source="rec_person_hasan" target="rec_publication_responsible_project_management_beyond_the_triple_constraints">
+  <data key="d3">publishes_or_cites</data>
+  <data key="d4">rec_person_hasan</data>
+</edge>
+<edge source="rec_person_juchniewicz" target="rec_publication_socially_responsible_project_management">
+  <data key="d3">publishes_or_cites</data>
+  <data key="d4">rec_person_juchniewicz</data>
+</edge>
+<edge source="rec_person_karen_thompson" target="rec_publication_apm_blog_by_karen_thompson">
+  <data key="d3">connected_activity</data>
+  <data key="d4">rec_person_karen_thompson</data>
+</edge>
+<edge source="rec_person_karen_thompson" target="rec_movement_responsible_project_management_movement">
+  <data key="d3">co_founder_or_key_figure</data>
+  <data key="d4">rec_person_karen_thompson</data>
+</edge>
+<edge source="rec_person_karen_thompson" target="rec_event_apm_webinar">
+  <data key="d3">hosts_or_features</data>
+  <data key="d4">rec_person_karen_thompson</data>
+</edge>
+<edge source="rec_person_karen_thompson" target="rec_publication_youtube_apm_responsible_project_management">
+  <data key="d3">hosts_or_features</data>
+  <data key="d4">rec_person_karen_thompson</data>
+</edge>
+<edge source="rec_person_karen_thompson" target="rec_publication_youtube_mike_clayton_interview_with_karen_thompson">
+  <data key="d3">hosts_or_features</data>
+  <data key="d4">rec_person_karen_thompson</data>
+</edge>
+<edge source="rec_person_karen_thompson" target="rec_publication_velociteach_podcast">
+  <data key="d3">hosts_or_features</data>
+  <data key="d4">rec_person_karen_thompson</data>
+</edge>
+<edge source="rec_person_karen_thompson" target="rec_publication_2021_is_international_year_of_responsible_project_management">
+  <data key="d3">publishes_or_cites</data>
+  <data key="d4">rec_person_karen_thompson</data>
+</edge>
+<edge source="rec_person_karen_thompson" target="rec_publication_unmiss_hospital_upgrade_project_sage_business_case">
+  <data key="d3">publishes_or_cites</data>
+  <data key="d4">rec_person_karen_thompson</data>
+</edge>
+<edge source="rec_person_mike_clayton" target="rec_publication_youtube_mike_clayton_interview_with_karen_thompson">
+  <data key="d3">hosts_or_features</data>
+  <data key="d4">rec_person_mike_clayton</data>
+</edge>
+<edge source="rec_person_nigel_williams" target="rec_event_apm_webinar">
+  <data key="d3">hosts_or_features</data>
+  <data key="d4">rec_person_nigel_williams</data>
+</edge>
+<edge source="rec_person_nigel_williams" target="rec_movement_responsible_project_management_movement">
+  <data key="d3">co_founder_or_key_figure</data>
+  <data key="d4">rec_person_nigel_williams</data>
+</edge>
+<edge source="rec_person_nigel_williams" target="rec_publication_youtube_apm_responsible_project_management">
+  <data key="d3">hosts_or_features</data>
+  <data key="d4">rec_person_nigel_williams</data>
+</edge>
+<edge source="rec_person_nigel_williams" target="rec_publication_velociteach_podcast">
+  <data key="d3">hosts_or_features</data>
+  <data key="d4">rec_person_nigel_williams</data>
+</edge>
+<edge source="rec_person_nigel_williams" target="rec_publication_2021_is_international_year_of_responsible_project_management">
+  <data key="d3">publishes_or_cites</data>
+  <data key="d4">rec_person_nigel_williams</data>
+</edge>
+<edge source="rec_person_nigel_williams" target="rec_publication_de_gruyter_handbook_of_responsible_project_management">
+  <data key="d3">publishes_or_cites</data>
+  <data key="d4">rec_person_nigel_williams</data>
+</edge>
+<edge source="rec_person_samuel_perera" target="rec_publication_apm_doughnut_model_blog">
+  <data key="d3">publishes_or_cites</data>
+  <data key="d4">rec_person_samuel_perera</data>
+</edge>
+<edge source="rec_person_sato" target="rec_publication_responsible_project_management_beyond_the_triple_constraints">
+  <data key="d3">publishes_or_cites</data>
+  <data key="d4">rec_person_sato</data>
+</edge>
+<edge source="rec_person_schipper" target="rec_publication_responsible_project_management_education">
+  <data key="d3">publishes_or_cites</data>
+  <data key="d4">rec_person_schipper</data>
+</edge>
+<edge source="rec_person_silvius" target="rec_publication_responsible_project_management_education">
+  <data key="d3">publishes_or_cites</data>
+  <data key="d4">rec_person_silvius</data>
+</edge>
+<edge source="rec_person_tinoco" target="rec_publication_responsible_project_management_beyond_the_triple_constraints">
+  <data key="d3">publishes_or_cites</data>
+  <data key="d4">rec_person_tinoco</data>
+</edge>
+<edge source="rec_person_trocki" target="rec_publication_socially_responsible_project_management">
+  <data key="d3">publishes_or_cites</data>
+  <data key="d4">rec_person_trocki</data>
+</edge>
+</graph></graphml>
