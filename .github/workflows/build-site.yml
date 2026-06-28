@@ -1,4 +1,4 @@
-name: Build and deploy GitHub Pages site
+﻿name: Build and deploy GitHub Pages site
 
 on:
   workflow_dispatch:
@@ -34,19 +34,22 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Install dependencies
+      - name: Install package and test dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install -r requirements.txt
+          python -m pip install -e ".[test]"
+
+      - name: Build verified data
+        run: rpm-observatory build-data
 
       - name: Validate data
-        run: python -m rpm_observatory.cli validate
+        run: rpm-observatory validate
 
-      - name: Build data, exports and site
-        run: |
-          python -m rpm_observatory.cli build-data
-          python -m rpm_observatory.cli export-network
-          python -m rpm_observatory.cli build-site
+      - name: Build site and network exports
+        run: rpm-observatory build-site
+
+      - name: Run tests
+        run: pytest
 
       - name: Configure Pages
         uses: actions/configure-pages@v5
@@ -56,6 +59,13 @@ jobs:
         with:
           path: public
 
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
