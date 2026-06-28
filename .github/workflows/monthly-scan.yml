@@ -1,0 +1,61 @@
+name: Monthly RPM Observatory scan
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '37 5 3 * *'
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: monthly-scan
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run monthly scan
+        env:
+          SEARCH_API_PROVIDER: ${{ secrets.SEARCH_API_PROVIDER }}
+          SEARCH_API_KEY: ${{ secrets.SEARCH_API_KEY }}
+          SEARCH_API_ENDPOINT: ${{ secrets.SEARCH_API_ENDPOINT }}
+        run: |
+          python -m rpm_observatory.cli scan --month "$(date -u +'%Y-%m')"
+          python -m rpm_observatory.cli validate-candidates
+
+      - name: Create candidate pull request
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [[ -n "$(git status --porcelain data/candidates data/scan_runs)" ]]; then
+            BRANCH="auto/monthly-scan-$(date -u +'%Y-%m')"
+            git config user.name "github-actions[bot]"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git checkout -b "$BRANCH"
+            git add data/candidates data/scan_runs
+            git commit -m "Add monthly RPM scan candidates $(date -u +'%Y-%m')"
+            git push origin "$BRANCH"
+            gh pr create \
+              --title "Monthly RPM scan candidates $(date -u +'%Y-%m')" \
+              --body "Automated monthly scan output. Review candidates before promoting any records to verified data." \
+              --label "monthly-scan" \
+              --label "needs-review"
+          else
+            echo "No candidate changes detected."
+          fi

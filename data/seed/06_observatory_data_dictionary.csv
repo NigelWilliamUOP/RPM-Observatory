@@ -1,0 +1,41 @@
+table,field,type,required,description,source_or_standard_alignment
+organisations,organisation_id,text,yes,Stable ID; use ROR/Companies House/charity number where available,Government Data Quality Framework: metadata and interoperability
+organisations,name,text,yes,Official organisation name,Data quality: consistency
+organisations,organisation_type,controlled vocabulary,yes,"University, professional body, company, public body, charity, community group, standards body, funder",Network analysis and filtering
+organisations,country,text,yes,Primary country,Geographic spread
+organisations,sector,controlled vocabulary,recommended,"Construction, logistics, HE, digital, public infrastructure, sustainability, other",Adoption analysis
+people,person_id,text,yes,Stable person ID; ORCID where appropriate,Research metadata practice
+people,name,text,yes,Public name where consent/public role exists,Privacy-by-design
+people,role,text,recommended,"Founder, ambassador, academic, practitioner, sponsor, student, evaluator",Impact pathway analysis
+projects,project_id,text,yes,Stable project/pilot ID,Core impact unit
+projects,project_name,text,yes,Name of project or demonstrator,Evidence linking
+projects,lead_organisation_id,foreign key,yes,Lead organisation,Relational integrity
+projects,stage,controlled vocabulary,yes,"Idea, options, business case, procurement, delivery, transition, use, disposal, closed",GovS 002 lifecycle alignment
+activities,activity_id,text,yes,Event/course/workshop/publication/activity ID,Reach tracking
+activities,activity_type,controlled vocabulary,yes,"Workshop, webinar, course, conference, mentoring, publication, pilot, policy engagement, standard engagement",Impact pathway analysis
+activities,date,date,yes,Activity date,Timeline/diffusion
+publications,publication_id,text,yes,DOI/ISBN/internal ID,Scholarly traceability
+publications,title,text,yes,Publication title,Bibliographic evidence
+principles,principle_id,text,yes,RPM principle ID,Principle analytics
+principles,principle_name,controlled vocabulary,yes,"Purpose, Awareness, Engagement, Curiosity, Uncertainty, Anticipation, Creativity, Transparency, Stewardship, Balance",RPM instrument matrix
+instruments,instrument_id,text,yes,"Canvas, governance checklist, matrix, evidence log, maturity scale",Tool adoption
+instrument_uses,instrument_use_id,text,yes,Specific use of instrument by project/team,Maturity scoring
+instrument_uses,instrument_id,foreign key,yes,Instrument used,Tool adoption
+instrument_uses,project_id,foreign key,recommended,Project/pilot where instrument used,Project-level impact
+instrument_uses,organisation_id,foreign key,yes,Organisation using instrument,Adoption depth
+instrument_uses,date_used,date,yes,Date of use,Timeline
+instrument_uses,maturity_level,0-6 integer,yes,Maturity level achieved,Maturity scale
+evidence_items,evidence_id,text,yes,Links to evidence log,REF-style corroboration
+evidence_items,evidence_type,controlled vocabulary,yes,"Metric, decision, testimony, policy, contract, artefact, publication",Evidence strength
+evidence_items,confidence_score,0-100 integer,yes,"Composite confidence score from independence, specificity and contribution",Evidence quality
+outcomes,outcome_id,text,yes,Outcome record,Impact claims
+outcomes,impact_type,controlled vocabulary,yes,"Economic, societal, environmental, policy, professional practice, educational, health, cultural, technological",REF-style impact categories
+outcomes,metric,text,recommended,Metric name,Evaluation and monitoring
+outcomes,baseline_value,number/text,recommended,Baseline,Green Book/Magenta Book alignment
+outcomes,observed_value,number/text,recommended,Observed outcome,Evaluation
+relationships,source_id,text,yes,Source node,Gephi/network continuity
+relationships,target_id,text,yes,Target node,Gephi/network continuity
+relationships,relationship_type,controlled vocabulary,yes,"authored, hosted, attended, adopted, used, cited, trained, funded, partnered, influenced, evidenced, mapped_to_principle",Network pathways
+relationships,weight,number,yes,Relationship strength 1-5,Network analytics
+relationships,date_start,date,recommended,Start date,Diffusion over time
+relationships,evidence_id,foreign key,recommended,Evidence backing relationship,Traceability

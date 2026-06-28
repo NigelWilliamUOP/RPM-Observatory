@@ -1,0 +1,72 @@
+sources:
+  - source_id: src_responsiblepm_home
+    name: Responsible Project Management official site
+    source_type: movement_official
+    url: https://www.responsiblepm.com/
+    scan_method: page
+    trust_level: high
+    expected_entities: [movement, event, publication, principle, person, organisation]
+    notes: Baseline movement source; treat as primary for internal movement claims.
+
+  - source_id: src_responsiblepm_manifesto
+    name: Manifesto for Responsible Project Management
+    source_type: movement_official
+    url: https://www.responsiblepm.com/the-manifesto
+    scan_method: page
+    trust_level: high
+    expected_entities: [principle, organisation, person]
+    notes: Source for principles, translations and signatory claims.
+
+  - source_id: src_uop_guide_record
+    name: University of Portsmouth record for A Guide to Responsible Project Management
+    source_type: academic_institution
+    url: https://researchportal.port.ac.uk/en/publications/a-guide-to-responsible-project-management
+    scan_method: page
+    trust_level: high
+    expected_entities: [publication, person, principle]
+    notes: Academic institutional record for the Guide.
+
+  - source_id: src_apm_search
+    name: Association for Project Management
+    source_type: professional_body
+    url: https://www.apm.org.uk/
+    scan_method: site_search
+    trust_level: high
+    expected_entities: [event, organisation, publication, person]
+    notes: Professional-body route to impact.
+
+  - source_id: src_ipma_search
+    name: International Project Management Association
+    source_type: professional_body
+    url: https://ipma.world/
+    scan_method: site_search
+    trust_level: high
+    expected_entities: [event, organisation, publication, person]
+    notes: International professional-body route.
+
+  - source_id: src_bcs_search
+    name: BCS, The Chartered Institute for IT
+    source_type: professional_body
+    url: https://www.bcs.org/
+    scan_method: site_search
+    trust_level: high
+    expected_entities: [event, organisation, publication]
+    notes: Known education/event route.
+
+  - source_id: src_crossref
+    name: Crossref metadata search
+    source_type: academic_metadata
+    url: https://api.crossref.org/works
+    scan_method: api
+    trust_level: medium
+    expected_entities: [publication, person, organisation]
+    notes: Use for publication discovery; verify against publisher or institutional repository where possible.
+
+  - source_id: src_github_search
+    name: GitHub Search API
+    source_type: software_repository
+    url: https://api.github.com/search/repositories
+    scan_method: api
+    trust_level: medium
+    expected_entities: [publication, project_case, source]
+    notes: Use only for public repository mentions of RPM terms.

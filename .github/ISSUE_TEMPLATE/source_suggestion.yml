@@ -1,0 +1,51 @@
+name: Suggest a new RPM source
+description: Suggest a source for the RPM Observatory to review.
+title: "Source suggestion: "
+labels: [source-suggestion, needs-review]
+body:
+  - type: input
+    id: source_url
+    attributes:
+      label: Source URL
+      description: Public URL for the source.
+    validations:
+      required: true
+  - type: dropdown
+    id: source_type
+    attributes:
+      label: Source type
+      options:
+        - academic
+        - professional_body
+        - industry_body
+        - government
+        - organisation
+        - event
+        - publication
+        - other
+    validations:
+      required: true
+  - type: textarea
+    id: relevance
+    attributes:
+      label: Why is this relevant to RPM?
+      description: Explain the RPM person, organisation, event, publication, principle or impact pathway evidenced by the source.
+    validations:
+      required: true
+  - type: dropdown
+    id: claim_type
+    attributes:
+      label: Suggested claim type
+      options:
+        - reach
+        - adoption
+        - practice_change
+        - outcome_impact
+        - policy_or_standards
+        - education
+        - research
+        - community
+        - commercial
+        - unknown
+    validations:
+      required: true

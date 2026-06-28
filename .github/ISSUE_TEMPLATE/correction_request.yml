@@ -1,0 +1,24 @@
+name: Request a correction
+description: Request a correction to a published Observatory record.
+title: "Correction request: "
+labels: [correction, needs-review]
+body:
+  - type: input
+    id: record_id
+    attributes:
+      label: Record ID or page URL
+    validations:
+      required: true
+  - type: textarea
+    id: issue
+    attributes:
+      label: What needs correcting?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence for the correction
+      description: Provide a public source URL where possible.
+    validations:
+      required: true

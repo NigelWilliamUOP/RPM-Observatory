@@ -1,0 +1,13 @@
+source_node_type,relationship_type,target_node_type,meaning,minimum_evidence,default_weight
+person,authored,publication,Person authored or edited publication,"Publication metadata, DOI, repository record",3
+organisation,hosted,activity,Organisation hosted event/course/workshop,"Event page, agenda, recording",2
+person,spoke_at,activity,Person delivered talk/workshop/session,"Programme, recording, testimonial",2
+organisation,adopted,instrument,Organisation adopted instrument into routine,"Procedure, template, policy, partner testimony",4
+project,used,instrument,Project used an RPM instrument,Completed artefact or project record,3
+instrument,maps_to,principle,Instrument operationalises RPM principle,Instrument design,2
+project,evidenced_by,evidence_item,Project impact claim has evidence,Evidence log item,4
+publication,cited_by,policy_or_guidance,Publication cited in professional/government guidance,Public guidance or policy document,5
+activity,trained,person_or_group,Activity trained audience,Attendance/completion record,2
+organisation,partnered_with,organisation,Collaboration or partnership,"MoU, event page, joint output",3
+instrument_use,changed,project_artefact,Instrument led to artefact/decision change,"Before/after artefact, decision log",5
+project,produced,outcome,Project generated observed outcome,"Outcome data, evaluation, independent source",5

@@ -1,0 +1,69 @@
+entity_keywords:
+  event:
+    - webinar
+    - conference
+    - workshop
+    - summit
+    - symposium
+    - course
+    - programme
+  publication:
+    - journal
+    - article
+    - book
+    - handbook
+    - chapter
+    - paper
+    - proceedings
+    - doi
+  organisation:
+    - university
+    - association
+    - institute
+    - company
+    - council
+    - agency
+  practice_change:
+    - adopted
+    - embedded
+    - implemented
+    - changed
+    - used in governance
+    - used in procurement
+    - framework adopted
+
+pathway_keywords:
+  reach:
+    - signatory
+    - members
+    - attendance
+    - delegates
+    - translated
+  adoption:
+    - adopted
+    - used by
+    - embedded
+    - applied
+  practice_change:
+    - changed decision
+    - revised template
+    - governance
+    - procurement clause
+    - benefits plan
+  outcome_impact:
+    - savings
+    - reduced
+    - increased
+    - improved
+    - policy change
+  education:
+    - course
+    - curriculum
+    - students
+    - teaching
+  policy_or_standards:
+    - standard
+    - policy
+    - legislation
+    - guidance
+    - government

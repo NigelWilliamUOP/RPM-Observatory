@@ -1,0 +1,24 @@
+queries:
+  exact:
+    - '"Responsible Project Management"'
+    - '"responsible project management"'
+    - '"Responsible Project Management" "Manifesto"'
+    - '"Responsible Project Management" "responsiblepm.com"'
+    - '"A Guide to Responsible Project Management"'
+    - '"De Gruyter Handbook of Responsible Project Management"'
+  people:
+    - '"Responsible Project Management" "Karen Thompson"'
+    - '"Responsible Project Management" "Nigel Williams"'
+    - '"Responsible Project Management" "Shirley Thompson"'
+  pathways:
+    - '"responsible project management" webinar'
+    - '"responsible project management" course'
+    - '"responsible project management" conference'
+    - '"responsible project management" case study'
+    - '"responsible project management" curriculum'
+    - '"responsible project management" policy'
+    - '"responsible project management" standards'
+  principles:
+    - '"Purpose" "Awareness" "Stewardship" "Responsible Project Management"'
+    - '"Transparency" "Stewardship" "Balance" "Responsible Project Management"'
+    - '"Uncertainty" "Anticipation" "Creativity" "Responsible Project Management"'
