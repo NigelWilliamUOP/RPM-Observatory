@@ -1,0 +1,1944 @@
+{
+  "schema_version": "1.0",
+  "catalogue_version": "0.3",
+  "repository": "NigelWilliamUOP/RPM-Observatory",
+  "workstream_path": "project-evidence-observatory",
+  "programme": {
+    "id": "PEO-PROGRAM",
+    "title": "[PEO-PROGRAM] Public Evidence Observatory MVP v0.3",
+    "description": "Build a public evidence base for UK projects by scanning approved public sources, preserving provenance, enriching records with geography and statistics, and supporting Coherence Monitor, Outside View, AI Assurance Passport and Public Fragility Radar analyses.",
+    "constraints": [
+      "Public data only",
+      "No external file or pasted-evidence intake",
+      "No arbitrary external-domain submission",
+      "GitHub is the control plane, not the bulk-data store",
+      "Google Drive holds Bronze, Silver, Gold and immutable published release artefacts",
+      "The deterministic ingestion path must operate without an LLM",
+      "OpenRouter remains disabled until explicitly configured and budgeted"
+    ]
+  },
+  "labels": [
+    {
+      "name": "peo",
+      "color": "0E8A16",
+      "description": "Project Evidence Observatory workstream"
+    },
+    {
+      "name": "type:epic",
+      "color": "5319E7",
+      "description": "Programme or increment epic"
+    },
+    {
+      "name": "type:requirement",
+      "color": "1D76DB",
+      "description": "Traceable product or technical requirement"
+    },
+    {
+      "name": "type:acceptance",
+      "color": "B60205",
+      "description": "Milestone exit gate and acceptance evidence"
+    },
+    {
+      "name": "priority:must",
+      "color": "D93F0B",
+      "description": "Mandatory MVP requirement"
+    },
+    {
+      "name": "priority:should",
+      "color": "FBCA04",
+      "description": "Desirable MVP requirement"
+    },
+    {
+      "name": "status:blocked",
+      "color": "B60205",
+      "description": "Blocked by unresolved dependency"
+    },
+    {
+      "name": "increment:0",
+      "color": "C5DEF5",
+      "description": "Repository and control plane"
+    },
+    {
+      "name": "increment:1",
+      "color": "C5DEF5",
+      "description": "Bronze ingestion and provenance"
+    },
+    {
+      "name": "increment:2",
+      "color": "C5DEF5",
+      "description": "NISTA/GMPP seed corpus"
+    },
+    {
+      "name": "increment:3",
+      "color": "C5DEF5",
+      "description": "Procurement evidence"
+    },
+    {
+      "name": "increment:4",
+      "color": "C5DEF5",
+      "description": "GOV.UK evidence and AI Passport"
+    },
+    {
+      "name": "increment:5",
+      "color": "C5DEF5",
+      "description": "Geography and planning"
+    },
+    {
+      "name": "increment:6",
+      "color": "C5DEF5",
+      "description": "Statistical context"
+    },
+    {
+      "name": "increment:7",
+      "color": "C5DEF5",
+      "description": "Coherence Monitor"
+    },
+    {
+      "name": "increment:8",
+      "color": "C5DEF5",
+      "description": "Outside View"
+    },
+    {
+      "name": "increment:9",
+      "color": "C5DEF5",
+      "description": "Public Fragility Radar"
+    },
+    {
+      "name": "increment:10",
+      "color": "C5DEF5",
+      "description": "External query pilot"
+    },
+    {
+      "name": "component:product",
+      "color": "BFDADC",
+      "description": "Product"
+    },
+    {
+      "name": "component:architecture",
+      "color": "BFDADC",
+      "description": "Architecture"
+    },
+    {
+      "name": "component:source-registry",
+      "color": "BFDADC",
+      "description": "Source registry"
+    },
+    {
+      "name": "component:source-health",
+      "color": "BFDADC",
+      "description": "Source health"
+    },
+    {
+      "name": "component:ingestion",
+      "color": "BFDADC",
+      "description": "Ingestion"
+    },
+    {
+      "name": "component:data-model",
+      "color": "BFDADC",
+      "description": "Data model"
+    },
+    {
+      "name": "component:entity-resolution",
+      "color": "BFDADC",
+      "description": "Entity resolution"
+    },
+    {
+      "name": "component:geography",
+      "color": "BFDADC",
+      "description": "Geography"
+    },
+    {
+      "name": "component:statistics",
+      "color": "BFDADC",
+      "description": "Statistics"
+    },
+    {
+      "name": "component:coherence",
+      "color": "BFDADC",
+      "description": "Coherence Monitor"
+    },
+    {
+      "name": "component:ai-passport",
+      "color": "BFDADC",
+      "description": "AI Assurance Passport"
+    },
+    {
+      "name": "component:outside-view",
+      "color": "BFDADC",
+      "description": "Outside View"
+    },
+    {
+      "name": "component:fragility",
+      "color": "BFDADC",
+      "description": "Public Fragility Radar"
+    },
+    {
+      "name": "component:user-interface",
+      "color": "BFDADC",
+      "description": "User interface"
+    },
+    {
+      "name": "component:security",
+      "color": "BFDADC",
+      "description": "Security"
+    },
+    {
+      "name": "component:non-functional",
+      "color": "BFDADC",
+      "description": "Non-functional"
+    },
+    {
+      "name": "component:evaluation",
+      "color": "BFDADC",
+      "description": "Evaluation"
+    }
+  ],
+  "milestones": [
+    {
+      "key": "M0",
+      "number": 0,
+      "title": "PEO M0 — Repository and control plane",
+      "short_title": "Repository and control plane",
+      "description": "Establish the governed repository, Google Drive data-lake contract, schemas, source controls, security baseline and reproducible release contract.",
+      "deliverables": [
+        "Repository structure and policy controls",
+        "CI, schema validation and secrets scanning",
+        "Google Drive root and layer bootstrap",
+        "Core source, project, claim, location, statistics and release schemas",
+        "Source-registry review process",
+        "Synthetic release fixture"
+      ],
+      "exit_gate": "A source definition validates and a synthetic release bundle can be built, verified and loaded without storing bulk source data in GitHub."
+    },
+    {
+      "key": "M1",
+      "number": 1,
+      "title": "PEO M1 — Bronze ingestion and provenance",
+      "short_title": "Bronze ingestion and provenance",
+      "description": "Build the deterministic public-source retrieval, provenance, checkpointing, quarantine and source-health foundation.",
+      "deliverables": [
+        "Generic HTTP retrieval client",
+        "Retrieval receipts and hashes",
+        "Google Drive Bronze persistence",
+        "Tabular download connector",
+        "Source checkpoints and bounded backfills",
+        "Quarantine and source-health reporting"
+      ],
+      "exit_gate": "Repeated retrieval is idempotent, unchanged resources are recognised, and a changed resource creates a new immutable version without corrupting the last approved release."
+    },
+    {
+      "key": "M2",
+      "number": 2,
+      "title": "PEO M2 — NISTA/GMPP seed corpus",
+      "short_title": "NISTA/GMPP seed corpus",
+      "description": "Create the first canonical public-project panel from current and historic NISTA/GMPP releases.",
+      "deliverables": [
+        "Current NISTA parser",
+        "Historic GMPP adapters",
+        "Canonical project and alias tables",
+        "Annual observation model",
+        "Manual resolution workflow",
+        "Initial 50-project gold sample"
+      ],
+      "exit_gate": "At least 250 project observations are loaded, historic changes and the 1 April 2026 reporting boundary are preserved, and the initial gold sample is reviewable."
+    },
+    {
+      "key": "M3",
+      "number": 3,
+      "title": "PEO M3 — Procurement evidence",
+      "short_title": "Procurement evidence",
+      "description": "Connect procurement notices, awards, contracts, modifications, buyers and suppliers to the canonical project universe.",
+      "deliverables": [
+        "Find a Tender OCDS connector",
+        "Contracts Finder connector",
+        "Procurement and contract model",
+        "Project-link candidate engine",
+        "Supplier organisation resolution",
+        "Procurement timeline view"
+      ],
+      "exit_gate": "At least 100 procurement-to-project links have been manually reviewed and meet the target precision, with the pre/post 24 February 2025 regimes preserved."
+    },
+    {
+      "key": "M4",
+      "number": 4,
+      "title": "PEO M4 — GOV.UK evidence and AI Passport",
+      "short_title": "GOV.UK evidence and AI Passport",
+      "description": "Ingest public documents and add bounded, auditable operator-assisted claim extraction.",
+      "deliverables": [
+        "GOV.UK Search and Content connectors",
+        "Attachment retrieval and evidence pointers",
+        "HTML/PDF source version comparison",
+        "Operator-assisted schema-constrained extraction",
+        "AI Assurance Passport",
+        "Reliability-decision workflow"
+      ],
+      "exit_gate": "Key date, cost and status claims meet extraction thresholds on the gold sample, and every model-assisted result has immutable provenance and a reliability decision before publication."
+    },
+    {
+      "key": "M5",
+      "number": 5,
+      "title": "PEO M5 — Geography and planning",
+      "short_title": "Geography and planning",
+      "description": "Resolve project geography, planning evidence and spatial context using official geometries and explicit precision classes.",
+      "deliverables": [
+        "Planning Data connector",
+        "ONS geography catalogue and boundaries",
+        "Location extraction and review",
+        "Spatial joins and vintage controls",
+        "Project map",
+        "Geographic quality report"
+      ],
+      "exit_gate": "One hundred physical projects have validated geography or an explicit insufficient-evidence decision, with no false precision."
+    },
+    {
+      "key": "M6",
+      "number": 6,
+      "title": "PEO M6 — Statistical context",
+      "short_title": "Statistical context",
+      "description": "Attach versioned geographic and statistical indicators, cost normalisation and time-appropriate place context.",
+      "deliverables": [
+        "ONS and Nomis connectors",
+        "IMD and deflator parsers",
+        "Versioned indicator registry",
+        "Temporal and geographic join rules",
+        "Cost normalisation",
+        "Place profile view"
+      ],
+      "exit_gate": "At least 12 validated indicators are available for eligible English projects, with release, geography vintage, period, unit and derivation retained."
+    },
+    {
+      "key": "M7",
+      "number": 7,
+      "title": "PEO M7 — Coherence Monitor",
+      "short_title": "Coherence Monitor",
+      "description": "Detect and review material contradictions, supersession and evidence gaps across public project sources.",
+      "deliverables": [
+        "Predicate-specific authority selection",
+        "Initial deterministic coherence rules",
+        "Bounded semantic candidate workflow",
+        "Finding review interface",
+        "Portfolio exception summary",
+        "Precision evaluation"
+      ],
+      "exit_gate": "Material deterministic finding precision meets the agreed threshold on a human-reviewed gold set, and every published finding has exact evidence and transparent comparison logic."
+    },
+    {
+      "key": "M8",
+      "number": 8,
+      "title": "PEO M8 — Outside View",
+      "short_title": "Outside View",
+      "description": "Build transparent public comparator cohorts and evidence-qualified cost and schedule distributions.",
+      "deliverables": [
+        "Outcome schema",
+        "Hard comparator eligibility filters",
+        "Similarity and cohort review",
+        "Real-terms calculations",
+        "Distribution and sensitivity analysis",
+        "Frozen cohort manifests"
+      ],
+      "exit_gate": "One project class has at least 30 defensible comparators for one outcome, or the system produces a documented insufficient-evidence result."
+    },
+    {
+      "key": "M9",
+      "number": 9,
+      "title": "PEO M9 — Public Fragility Radar",
+      "short_title": "Public Fragility Radar",
+      "description": "Test transparent, observable public fragility dimensions without claiming internal buffer or failure probability.",
+      "deliverables": [
+        "Time-indexed public signals",
+        "Dimension and trend views",
+        "Leakage-safe evaluation set",
+        "Simple-baseline comparison",
+        "No composite public score"
+      ],
+      "exit_gate": "Evaluation establishes whether any signal dimension adds useful information beyond simple public baselines, with uncertainty and leakage controls reported."
+    },
+    {
+      "key": "M10",
+      "number": 10,
+      "title": "PEO M10 — External query pilot",
+      "short_title": "External query pilot",
+      "description": "Expose the approved public evidence release to query-only external testers without permitting uploads or arbitrary crawling.",
+      "deliverables": [
+        "Search and project pages",
+        "Authenticated query-only users",
+        "Public read API and controlled exports",
+        "OpenRouter provider behind explicit configuration",
+        "Usage, cost and feedback instrumentation",
+        "Final quality and reproducibility report"
+      ],
+      "exit_gate": "External testers can search, compare and export public evidence without uploading data; performance, provenance, security and release-quality gates pass."
+    }
+  ],
+  "requirements": [
+    {
+      "id": "PEO-PROD-001",
+      "title": "[PEO-PROD-001] Ingest only approved public sources and shall not accept files or pasted project evidence from external users",
+      "component": "Product",
+      "component_slug": "product",
+      "priority": "MUST",
+      "requirement": "The MVP shall ingest only approved public sources and shall not accept files or pasted project evidence from external users.",
+      "acceptance_evidence": "External interface exposes no upload control; API rejects multipart/file bodies and arbitrary source domains.",
+      "spec_section": "1.1, 1.6, 1.8",
+      "milestone": "M0",
+      "depends_on": [
+        "PEO-ARC-001"
+      ],
+      "blocks": []
+    },
+    {
+      "id": "PEO-PROD-002",
+      "title": "[PEO-PROD-002] Maintain one shared Public Evidence Core used by all four analytical modules",
+      "component": "Product",
+      "component_slug": "product",
+      "priority": "MUST",
+      "requirement": "The system shall maintain one shared Public Evidence Core used by all four analytical modules.",
+      "acceptance_evidence": "All module outputs reference the same release_id, project_id and evidence_id namespaces.",
+      "spec_section": "1.3",
+      "milestone": "M0",
+      "depends_on": [
+        "PEO-ARC-001",
+        "PEO-ARC-002"
+      ],
+      "blocks": [
+        "PEO-PROD-003",
+        "PEO-PROD-004"
+      ]
+    },
+    {
+      "id": "PEO-PROD-003",
+      "title": "[PEO-PROD-003] Be UK-wide, with detailed small-area enrichment initially limited to England",
+      "component": "Product",
+      "component_slug": "product",
+      "priority": "MUST",
+      "requirement": "The first corpus shall be UK-wide, with detailed small-area enrichment initially limited to England.",
+      "acceptance_evidence": "Release coverage report distinguishes UK project coverage from England-only enrichment.",
+      "spec_section": "1.4",
+      "milestone": "M0",
+      "depends_on": [
+        "PEO-PROD-002"
+      ],
+      "blocks": []
+    },
+    {
+      "id": "PEO-PROD-004",
+      "title": "[PEO-PROD-004] Report missingness and source coverage explicitly",
+      "component": "Product",
+      "component_slug": "product",
+      "priority": "MUST",
+      "requirement": "The system shall report missingness and source coverage explicitly.",
+      "acceptance_evidence": "Project page and release manifest expose coverage/freshness; no zero is substituted for unknown.",
+      "spec_section": "1.5",
+      "milestone": "M0",
+      "depends_on": [
+        "PEO-PROD-002",
+        "PEO-DATA-002"
+      ],
+      "blocks": [
+        "PEO-UI-001"
+      ]
+    },
+    {
+      "id": "PEO-PROD-005",
+      "title": "[PEO-PROD-005] Operate without an LLM",
+      "component": "Product",
+      "component_slug": "product",
+      "priority": "MUST",
+      "requirement": "The deterministic ingestion path shall operate without an LLM.",
+      "acceptance_evidence": "Structured source E2E tests pass with model provider disabled.",
+      "spec_section": "1.6",
+      "milestone": "M0",
+      "depends_on": [
+        "PEO-ARC-001"
+      ],
+      "blocks": []
+    },
+    {
+      "id": "PEO-ARC-001",
+      "title": "[PEO-ARC-001] Hold code, configuration, schemas, rules, tests and manifests, not bulk raw source data",
+      "component": "Architecture",
+      "component_slug": "architecture",
+      "priority": "MUST",
+      "requirement": "GitHub shall hold code, configuration, schemas, rules, tests and manifests, not bulk raw source data.",
+      "acceptance_evidence": "Repository scan finds no source payload over configured size and no prohibited file types.",
+      "spec_section": "2.1-2.3",
+      "milestone": "M0",
+      "depends_on": [],
+      "blocks": [
+        "PEO-ARC-005",
+        "PEO-DATA-001",
+        "PEO-PROD-001",
+        "PEO-PROD-002",
+        "PEO-PROD-005",
+        "PEO-SEC-001",
+        "PEO-SRC-001"
+      ]
+    },
+    {
+      "id": "PEO-ARC-002",
+      "title": "[PEO-ARC-002] Hold versioned Bronze, Silver, Gold and release artefacts",
+      "component": "Architecture",
+      "component_slug": "architecture",
+      "priority": "MUST",
+      "requirement": "Google Drive shall hold versioned Bronze, Silver, Gold and release artefacts.",
+      "acceptance_evidence": "Bootstrap command creates the documented folder tree and writes a validated test artefact to each permitted layer.",
+      "spec_section": "2.2, 2.6-2.7",
+      "milestone": "M0",
+      "depends_on": [],
+      "blocks": [
+        "PEO-ARC-003",
+        "PEO-ARC-004",
+        "PEO-ARC-005",
+        "PEO-ARC-006",
+        "PEO-DATA-002",
+        "PEO-ING-001",
+        "PEO-PROD-002"
+      ]
+    },
+    {
+      "id": "PEO-ARC-003",
+      "title": "[PEO-ARC-003] Each application-created Drive item shall carry searchable appProperties",
+      "component": "Architecture",
+      "component_slug": "architecture",
+      "priority": "MUST",
+      "requirement": "Each application-created Drive item shall carry searchable appProperties.",
+      "acceptance_evidence": "Drive integration test retrieves a file by source_id and retrieval_id appProperties.",
+      "spec_section": "2.7",
+      "milestone": "M0",
+      "depends_on": [
+        "PEO-ARC-002",
+        "PEO-ARC-006"
+      ],
+      "blocks": [
+        "PEO-ARC-004",
+        "PEO-ING-003"
+      ]
+    },
+    {
+      "id": "PEO-ARC-004",
+      "title": "[PEO-ARC-004] Be immutable and corrections shall create a new release",
+      "component": "Architecture",
+      "component_slug": "architecture",
+      "priority": "MUST",
+      "requirement": "Approved releases shall be immutable and corrections shall create a new release.",
+      "acceptance_evidence": "Attempted overwrite of an approved release fails; corrected release has a new ID and lineage.",
+      "spec_section": "2.8",
+      "milestone": "M0",
+      "depends_on": [
+        "PEO-ARC-002",
+        "PEO-ARC-003"
+      ],
+      "blocks": [
+        "PEO-ARC-005",
+        "PEO-ING-006",
+        "PEO-NFR-001",
+        "PEO-SEC-003"
+      ]
+    },
+    {
+      "id": "PEO-ARC-005",
+      "title": "[PEO-ARC-005] The release bundle shall use DuckDB, Parquet and GeoParquet with a manifest of hashes and row counts",
+      "component": "Architecture",
+      "component_slug": "architecture",
+      "priority": "MUST",
+      "requirement": "The release bundle shall use DuckDB, Parquet and GeoParquet with a manifest of hashes and row counts.",
+      "acceptance_evidence": "Release verification recreates hashes and opens all tables read-only.",
+      "spec_section": "2.5",
+      "milestone": "M0",
+      "depends_on": [
+        "PEO-ARC-001",
+        "PEO-ARC-002",
+        "PEO-ARC-004"
+      ],
+      "blocks": [
+        "PEO-NFR-001",
+        "PEO-UI-004"
+      ]
+    },
+    {
+      "id": "PEO-ARC-006",
+      "title": "[PEO-ARC-006] Use user OAuth for personal My Drive by default; service accounts shall be used only with a Shared Drive or approve…",
+      "component": "Architecture",
+      "component_slug": "architecture",
+      "priority": "MUST",
+      "requirement": "Drive authentication shall use user OAuth for personal My Drive by default; service accounts shall be used only with a Shared Drive or approved delegation.",
+      "acceptance_evidence": "Authentication mode is explicit in deployment config and passes a write/read/delete integration test without broadening scope silently.",
+      "spec_section": "2.9",
+      "milestone": "M0",
+      "depends_on": [
+        "PEO-ARC-002"
+      ],
+      "blocks": [
+        "PEO-ARC-003"
+      ]
+    },
+    {
+      "id": "PEO-SRC-001",
+      "title": "[PEO-SRC-001] Source shall be fetched unless its registry status is approved or the action is a bounded metadata-only discovery task",
+      "component": "Source registry",
+      "component_slug": "source-registry",
+      "priority": "MUST",
+      "requirement": "No source shall be fetched unless its registry status is approved or the action is a bounded metadata-only discovery task.",
+      "acceptance_evidence": "Connector refuses a candidate source fetch and records the refusal.",
+      "spec_section": "3.1, 4.4",
+      "milestone": "M0",
+      "depends_on": [
+        "PEO-ARC-001"
+      ],
+      "blocks": [
+        "PEO-ING-001",
+        "PEO-SRC-002",
+        "PEO-SRC-004",
+        "PEO-SRC-006"
+      ]
+    },
+    {
+      "id": "PEO-SRC-002",
+      "title": "[PEO-SRC-002] Each approved source shall record publisher, access method, licence, authority tier, cadence, rate limit, snapshot…",
+      "component": "Source registry",
+      "component_slug": "source-registry",
+      "priority": "MUST",
+      "requirement": "Each approved source shall record publisher, access method, licence, authority tier, cadence, rate limit, snapshot policy and parser version.",
+      "acceptance_evidence": "Source schema validation passes for every approved record.",
+      "spec_section": "3.1, 4.1",
+      "milestone": "M0",
+      "depends_on": [
+        "PEO-SRC-001"
+      ],
+      "blocks": [
+        "PEO-ING-001",
+        "PEO-ING-007",
+        "PEO-SRC-003",
+        "PEO-SRC-004",
+        "PEO-SRC-007",
+        "PEO-SRC-008",
+        "PEO-SRC-009"
+      ]
+    },
+    {
+      "id": "PEO-SRC-003",
+      "title": "[PEO-SRC-003] Source authority shall be predicate-specific",
+      "component": "Source registry",
+      "component_slug": "source-registry",
+      "priority": "MUST",
+      "requirement": "Source authority shall be predicate-specific.",
+      "acceptance_evidence": "Authority tests select procurement notices for supplier/value but do not use contract value as whole-life project cost.",
+      "spec_section": "3.2, 10.4",
+      "milestone": "M0",
+      "depends_on": [
+        "PEO-SRC-002"
+      ],
+      "blocks": [
+        "PEO-COM-001",
+        "PEO-COM-003"
+      ]
+    },
+    {
+      "id": "PEO-SRC-004",
+      "title": "[PEO-SRC-004] Use a descriptive user agent, documented throttling and exponential backoff",
+      "component": "Source registry",
+      "component_slug": "source-registry",
+      "priority": "MUST",
+      "requirement": "Connectors shall use a descriptive user agent, documented throttling and exponential backoff.",
+      "acceptance_evidence": "Mock server test verifies user agent, rate ceiling, 429 backoff and stop condition.",
+      "spec_section": "3.4",
+      "milestone": "M1",
+      "depends_on": [
+        "PEO-SRC-001",
+        "PEO-SRC-002"
+      ],
+      "blocks": [
+        "PEO-SRC-005"
+      ]
+    },
+    {
+      "id": "PEO-SRC-005",
+      "title": "[PEO-SRC-005] Honour robots controls for HTML and shall not bypass authentication, CAPTCHAs or paywalls",
+      "component": "Source registry",
+      "component_slug": "source-registry",
+      "priority": "MUST",
+      "requirement": "The crawler shall honour robots controls for HTML and shall not bypass authentication, CAPTCHAs or paywalls.",
+      "acceptance_evidence": "Blocked-domain fixtures terminate with an access-policy event and no retry evasion.",
+      "spec_section": "3.4",
+      "milestone": "M1",
+      "depends_on": [
+        "PEO-SRC-004"
+      ],
+      "blocks": []
+    },
+    {
+      "id": "PEO-SRC-006",
+      "title": "[PEO-SRC-006] Enter a candidate queue and shall not be ingested automatically",
+      "component": "Source registry",
+      "component_slug": "source-registry",
+      "priority": "MUST",
+      "requirement": "Discovery results shall enter a candidate queue and shall not be ingested automatically.",
+      "acceptance_evidence": "New data.gov.uk result creates a candidate record but no Bronze object.",
+      "spec_section": "4.4",
+      "milestone": "M1",
+      "depends_on": [
+        "PEO-SRC-001",
+        "PEO-DATA-001"
+      ],
+      "blocks": []
+    },
+    {
+      "id": "PEO-SRC-007",
+      "title": "[PEO-SRC-007] Monitor schema fingerprints, row counts, freshness and parser rejection rates",
+      "component": "Source health",
+      "component_slug": "source-health",
+      "priority": "MUST",
+      "requirement": "The system shall monitor schema fingerprints, row counts, freshness and parser rejection rates.",
+      "acceptance_evidence": "A changed fixture produces source_schema_changed and quarantines the candidate material.",
+      "spec_section": "4.5",
+      "milestone": "M1",
+      "depends_on": [
+        "PEO-SRC-002"
+      ],
+      "blocks": [
+        "PEO-UI-001"
+      ]
+    },
+    {
+      "id": "PEO-ING-001",
+      "title": "[PEO-ING-001] Fetched resource shall create a retrieval receipt before parsing",
+      "component": "Ingestion",
+      "component_slug": "ingestion",
+      "priority": "MUST",
+      "requirement": "Every fetched resource shall create a retrieval receipt before parsing.",
+      "acceptance_evidence": "Every Bronze file has exactly one valid receipt with URL, UTC time, content type, bytes and SHA-256.",
+      "spec_section": "5.2",
+      "milestone": "M1",
+      "depends_on": [
+        "PEO-SRC-001",
+        "PEO-SRC-002",
+        "PEO-ARC-002"
+      ],
+      "blocks": [
+        "PEO-ENT-001",
+        "PEO-ING-002",
+        "PEO-ING-003",
+        "PEO-ING-004",
+        "PEO-ING-005",
+        "PEO-ING-007"
+      ]
+    },
+    {
+      "id": "PEO-ING-002",
+      "title": "[PEO-ING-002] The pipeline shall distinguish new, changed, withdrawn, unchanged, unavailable and schema-changed resources",
+      "component": "Ingestion",
+      "component_slug": "ingestion",
+      "priority": "MUST",
+      "requirement": "The pipeline shall distinguish new, changed, withdrawn, unchanged, unavailable and schema-changed resources.",
+      "acceptance_evidence": "Change-detection fixture suite produces the expected event for each case.",
+      "spec_section": "5.3",
+      "milestone": "M1",
+      "depends_on": [
+        "PEO-ING-001"
+      ],
+      "blocks": [
+        "PEO-ING-003",
+        "PEO-SRC-008",
+        "PEO-SRC-009"
+      ]
+    },
+    {
+      "id": "PEO-ING-003",
+      "title": "[PEO-ING-003] Ingestion shall be idempotent across repeated runs of the same source version and parser version",
+      "component": "Ingestion",
+      "component_slug": "ingestion",
+      "priority": "MUST",
+      "requirement": "Ingestion shall be idempotent across repeated runs of the same source version and parser version.",
+      "acceptance_evidence": "Two runs yield identical record IDs, row counts and hashes with no duplicate claims.",
+      "spec_section": "5.4",
+      "milestone": "M1",
+      "depends_on": [
+        "PEO-ING-001",
+        "PEO-ING-002",
+        "PEO-ARC-003"
+      ],
+      "blocks": [
+        "PEO-ING-004",
+        "PEO-ING-006"
+      ]
+    },
+    {
+      "id": "PEO-ING-004",
+      "title": "[PEO-ING-004] Backfills shall be bounded, resumable and dry-runnable",
+      "component": "Ingestion",
+      "component_slug": "ingestion",
+      "priority": "MUST",
+      "requirement": "Backfills shall be bounded, resumable and dry-runnable.",
+      "acceptance_evidence": "Interrupted backfill resumes from checkpoint and stays within configured resource ceiling.",
+      "spec_section": "5.5",
+      "milestone": "M1",
+      "depends_on": [
+        "PEO-ING-001",
+        "PEO-ING-003"
+      ],
+      "blocks": []
+    },
+    {
+      "id": "PEO-ING-005",
+      "title": "[PEO-ING-005] Archives shall be extracted safely and source files shall never be executed",
+      "component": "Ingestion",
+      "component_slug": "ingestion",
+      "priority": "MUST",
+      "requirement": "Archives shall be extracted safely and source files shall never be executed.",
+      "acceptance_evidence": "Archive traversal, executable and macro fixtures are rejected into quarantine.",
+      "spec_section": "5.6",
+      "milestone": "M1",
+      "depends_on": [
+        "PEO-ING-001",
+        "PEO-SEC-001"
+      ],
+      "blocks": [
+        "PEO-SEC-002"
+      ]
+    },
+    {
+      "id": "PEO-ING-006",
+      "title": "[PEO-ING-006] A failed downstream stage shall not corrupt the last approved release",
+      "component": "Ingestion",
+      "component_slug": "ingestion",
+      "priority": "MUST",
+      "requirement": "A failed downstream stage shall not corrupt the last approved release.",
+      "acceptance_evidence": "Injected parser failure leaves current release hash unchanged.",
+      "spec_section": "5.1",
+      "milestone": "M1",
+      "depends_on": [
+        "PEO-ARC-004",
+        "PEO-ING-003"
+      ],
+      "blocks": []
+    },
+    {
+      "id": "PEO-ING-007",
+      "title": "[PEO-ING-007] Raw storage and republication shall follow the source-specific snapshot and publication policies",
+      "component": "Ingestion",
+      "component_slug": "ingestion",
+      "priority": "MUST",
+      "requirement": "Raw storage and republication shall follow the source-specific snapshot and publication policies.",
+      "acceptance_evidence": "Policy tests prevent publication of full content for link-only or excerpt-only sources.",
+      "spec_section": "3.3, 5.6",
+      "milestone": "M1",
+      "depends_on": [
+        "PEO-SRC-002",
+        "PEO-ING-001"
+      ],
+      "blocks": []
+    },
+    {
+      "id": "PEO-DATA-001",
+      "title": "[PEO-DATA-001] Be stable and separate from source-native identifiers",
+      "component": "Data model",
+      "component_slug": "data-model",
+      "priority": "MUST",
+      "requirement": "Internal entity IDs shall be stable and separate from source-native identifiers.",
+      "acceptance_evidence": "A project retains project_id when a source ID or name changes, with source identifiers in a link table.",
+      "spec_section": "6.1",
+      "milestone": "M0",
+      "depends_on": [
+        "PEO-ARC-001"
+      ],
+      "blocks": [
+        "PEO-DATA-002",
+        "PEO-DATA-003",
+        "PEO-DATA-005",
+        "PEO-ENT-001",
+        "PEO-ENT-003",
+        "PEO-GEO-001",
+        "PEO-GEO-002",
+        "PEO-SRC-006"
+      ]
+    },
+    {
+      "id": "PEO-DATA-002",
+      "title": "[PEO-DATA-002] Published claim shall point to exact source evidence",
+      "component": "Data model",
+      "component_slug": "data-model",
+      "priority": "MUST",
+      "requirement": "Every published claim shall point to exact source evidence.",
+      "acceptance_evidence": "Release gate fails when any displayed claim lacks an evidence pointer.",
+      "spec_section": "6.4, 6.8",
+      "milestone": "M0",
+      "depends_on": [
+        "PEO-DATA-001",
+        "PEO-ARC-002"
+      ],
+      "blocks": [
+        "PEO-COM-001",
+        "PEO-COM-004",
+        "PEO-DATA-003",
+        "PEO-DATA-006",
+        "PEO-PROD-004",
+        "PEO-UI-002",
+        "PEO-UI-004"
+      ]
+    },
+    {
+      "id": "PEO-DATA-003",
+      "title": "[PEO-DATA-003] Preserve baseline type, observation date, scope and price basis",
+      "component": "Data model",
+      "component_slug": "data-model",
+      "priority": "MUST",
+      "requirement": "Project cost and date observations shall preserve baseline type, observation date, scope and price basis.",
+      "acceptance_evidence": "Fixture with original/current/final values produces separate observations and no silent overwrite.",
+      "spec_section": "6.5",
+      "milestone": "M2",
+      "depends_on": [
+        "PEO-DATA-001",
+        "PEO-DATA-002"
+      ],
+      "blocks": [
+        "PEO-DATA-004",
+        "PEO-EVAL-001",
+        "PEO-FRA-001",
+        "PEO-OUT-001",
+        "PEO-STAT-003"
+      ]
+    },
+    {
+      "id": "PEO-DATA-004",
+      "title": "[PEO-DATA-004] Not be summed into project cost without an explicit aggregation rule",
+      "component": "Data model",
+      "component_slug": "data-model",
+      "priority": "MUST",
+      "requirement": "Procurement awards shall not be summed into project cost without an explicit aggregation rule.",
+      "acceptance_evidence": "Aggregation test rejects overlapping lots/frameworks and records the selected rule.",
+      "spec_section": "6.10",
+      "milestone": "M3",
+      "depends_on": [
+        "PEO-DATA-003",
+        "PEO-SRC-009"
+      ],
+      "blocks": []
+    },
+    {
+      "id": "PEO-DATA-005",
+      "title": "[PEO-DATA-005] Retain dataset release, geography vintage, period, unit and derivation method",
+      "component": "Data model",
+      "component_slug": "data-model",
+      "priority": "MUST",
+      "requirement": "All statistical values shall retain dataset release, geography vintage, period, unit and derivation method.",
+      "acceptance_evidence": "Observation schema validation and lineage query pass.",
+      "spec_section": "6.12",
+      "milestone": "M6",
+      "depends_on": [
+        "PEO-DATA-001",
+        "PEO-GEO-005"
+      ],
+      "blocks": [
+        "PEO-STAT-001"
+      ]
+    },
+    {
+      "id": "PEO-DATA-006",
+      "title": "[PEO-DATA-006] Record evidence hashes and version references",
+      "component": "Data model",
+      "component_slug": "data-model",
+      "priority": "MUST",
+      "requirement": "All analytical and AI runs shall record evidence hashes and version references.",
+      "acceptance_evidence": "A published analytical output can be reconstructed from run_id and release_id.",
+      "spec_section": "6.13",
+      "milestone": "M4",
+      "depends_on": [
+        "PEO-DATA-002"
+      ],
+      "blocks": [
+        "PEO-OUT-006",
+        "PEO-PASS-001"
+      ]
+    },
+    {
+      "id": "PEO-ENT-001",
+      "title": "[PEO-ENT-001] Seed the initial canonical project universe",
+      "component": "Entity resolution",
+      "component_slug": "entity-resolution",
+      "priority": "MUST",
+      "requirement": "NISTA/GMPP shall seed the initial canonical project universe.",
+      "acceptance_evidence": "Seed import creates one canonical candidate per source project before cross-year resolution.",
+      "spec_section": "7.1",
+      "milestone": "M2",
+      "depends_on": [
+        "PEO-ING-001",
+        "PEO-DATA-001"
+      ],
+      "blocks": [
+        "PEO-ENT-002",
+        "PEO-ENT-003"
+      ]
+    },
+    {
+      "id": "PEO-ENT-002",
+      "title": "[PEO-ENT-002] The model shall distinguish programmes, projects, components and procurement packages",
+      "component": "Entity resolution",
+      "component_slug": "entity-resolution",
+      "priority": "MUST",
+      "requirement": "The model shall distinguish programmes, projects, components and procurement packages.",
+      "acceptance_evidence": "Parent-child test prevents component contract names from merging with the whole programme.",
+      "spec_section": "7.2",
+      "milestone": "M2",
+      "depends_on": [
+        "PEO-ENT-001"
+      ],
+      "blocks": [
+        "PEO-ENT-003"
+      ]
+    },
+    {
+      "id": "PEO-ENT-003",
+      "title": "[PEO-ENT-003] Use aliases, organisations, identifiers, dates and geography, not name similarity alone",
+      "component": "Entity resolution",
+      "component_slug": "entity-resolution",
+      "priority": "MUST",
+      "requirement": "Candidate generation shall use aliases, organisations, identifiers, dates and geography, not name similarity alone.",
+      "acceptance_evidence": "Ambiguous common-name fixture remains unresolved without corroborating features.",
+      "spec_section": "7.3",
+      "milestone": "M2",
+      "depends_on": [
+        "PEO-ENT-001",
+        "PEO-ENT-002",
+        "PEO-DATA-001"
+      ],
+      "blocks": [
+        "PEO-ENT-004",
+        "PEO-ENT-006",
+        "PEO-GEO-003"
+      ]
+    },
+    {
+      "id": "PEO-ENT-004",
+      "title": "[PEO-ENT-004] Use configurable thresholds and a review band",
+      "component": "Entity resolution",
+      "component_slug": "entity-resolution",
+      "priority": "MUST",
+      "requirement": "Automatic links shall use configurable thresholds and a review band.",
+      "acceptance_evidence": "Gold labelled sample meets threshold; review-band candidates enter queue.",
+      "spec_section": "7.4",
+      "milestone": "M2",
+      "depends_on": [
+        "PEO-ENT-003"
+      ],
+      "blocks": [
+        "PEO-ENT-005",
+        "PEO-EVAL-001",
+        "PEO-OUT-002",
+        "PEO-UI-003"
+      ]
+    },
+    {
+      "id": "PEO-ENT-005",
+      "title": "[PEO-ENT-005] Be reversible and versioned",
+      "component": "Entity resolution",
+      "component_slug": "entity-resolution",
+      "priority": "MUST",
+      "requirement": "Merge and split decisions shall be reversible and versioned.",
+      "acceptance_evidence": "Rollback restores prior project graph and all source links.",
+      "spec_section": "7.5",
+      "milestone": "M2",
+      "depends_on": [
+        "PEO-ENT-004"
+      ],
+      "blocks": []
+    },
+    {
+      "id": "PEO-ENT-006",
+      "title": "[PEO-ENT-006] Use reliable public identifiers where available",
+      "component": "Entity resolution",
+      "component_slug": "entity-resolution",
+      "priority": "MUST",
+      "requirement": "Organisations shall use reliable public identifiers where available.",
+      "acceptance_evidence": "Companies House number or official public-body ID anchors identity; names alone do not override conflicting IDs.",
+      "spec_section": "7.6",
+      "milestone": "M3",
+      "depends_on": [
+        "PEO-ENT-003",
+        "PEO-SRC-009"
+      ],
+      "blocks": []
+    },
+    {
+      "id": "PEO-GEO-001",
+      "title": "[PEO-GEO-001] Preserve source CRS and create EPSG:4326 and, for Great Britain calculations, EPSG:27700 representations",
+      "component": "Geography",
+      "component_slug": "geography",
+      "priority": "MUST",
+      "requirement": "The system shall preserve source CRS and create EPSG:4326 and, for Great Britain calculations, EPSG:27700 representations.",
+      "acceptance_evidence": "Coordinate transformation fixture passes tolerance and records library/version.",
+      "spec_section": "8.1",
+      "milestone": "M5",
+      "depends_on": [
+        "PEO-DATA-001"
+      ],
+      "blocks": [
+        "PEO-GEO-003",
+        "PEO-GEO-005",
+        "PEO-GEO-007"
+      ]
+    },
+    {
+      "id": "PEO-GEO-002",
+      "title": "[PEO-GEO-002] Project geography shall carry a precision class and relationship type",
+      "component": "Geography",
+      "component_slug": "geography",
+      "priority": "MUST",
+      "requirement": "Every project geography shall carry a precision class and relationship type.",
+      "acceptance_evidence": "Map and API never display settlement/region geographies as exact sites.",
+      "spec_section": "8.2, 8.4",
+      "milestone": "M5",
+      "depends_on": [
+        "PEO-DATA-001"
+      ],
+      "blocks": [
+        "PEO-GEO-003",
+        "PEO-GEO-006",
+        "PEO-UI-002"
+      ]
+    },
+    {
+      "id": "PEO-GEO-003",
+      "title": "[PEO-GEO-003] The location hierarchy shall prefer official geometry, coordinates, postcodes and geography codes before gazetteer…",
+      "component": "Geography",
+      "component_slug": "geography",
+      "priority": "MUST",
+      "requirement": "The location hierarchy shall prefer official geometry, coordinates, postcodes and geography codes before gazetteer or AI candidates.",
+      "acceptance_evidence": "Location fixture selects source geometry over textual place extraction.",
+      "spec_section": "8.3",
+      "milestone": "M5",
+      "depends_on": [
+        "PEO-GEO-001",
+        "PEO-GEO-002",
+        "PEO-ENT-003"
+      ],
+      "blocks": [
+        "PEO-GEO-004",
+        "PEO-GEO-005",
+        "PEO-GEO-006"
+      ]
+    },
+    {
+      "id": "PEO-GEO-004",
+      "title": "[PEO-GEO-004] Never be the final geocoder",
+      "component": "Geography",
+      "component_slug": "geography",
+      "priority": "MUST",
+      "requirement": "An LLM shall never be the final geocoder.",
+      "acceptance_evidence": "AI-generated candidate remains unpublished until deterministic resolution and review.",
+      "spec_section": "8.3",
+      "milestone": "M5",
+      "depends_on": [
+        "PEO-GEO-003",
+        "PEO-SEC-002"
+      ],
+      "blocks": []
+    },
+    {
+      "id": "PEO-GEO-005",
+      "title": "[PEO-GEO-005] Record vintage and shall not silently recode historic observations",
+      "component": "Geography",
+      "component_slug": "geography",
+      "priority": "MUST",
+      "requirement": "Boundary joins shall record vintage and shall not silently recode historic observations.",
+      "acceptance_evidence": "Cross-vintage test requires an explicit crosswalk and reports loss.",
+      "spec_section": "8.5",
+      "milestone": "M5",
+      "depends_on": [
+        "PEO-GEO-001",
+        "PEO-GEO-003"
+      ],
+      "blocks": [
+        "PEO-DATA-005",
+        "PEO-GEO-007",
+        "PEO-UI-003"
+      ]
+    },
+    {
+      "id": "PEO-GEO-006",
+      "title": "[PEO-GEO-006] Be withheld when geography precision is inadequate",
+      "component": "Geography",
+      "component_slug": "geography",
+      "priority": "MUST",
+      "requirement": "Small-area statistical enrichment shall be withheld when geography precision is inadequate.",
+      "acceptance_evidence": "Regional project receives regional context only and no LSOA value.",
+      "spec_section": "8.8, 9.5",
+      "milestone": "M5",
+      "depends_on": [
+        "PEO-GEO-002",
+        "PEO-GEO-003"
+      ],
+      "blocks": []
+    },
+    {
+      "id": "PEO-GEO-007",
+      "title": "[PEO-GEO-007] Label area-weighted and population-weighted methods accurately",
+      "component": "Geography",
+      "component_slug": "geography",
+      "priority": "MUST",
+      "requirement": "Route and polygon summaries shall label area-weighted and population-weighted methods accurately.",
+      "acceptance_evidence": "Method label and formula are present in derived observation.",
+      "spec_section": "8.6",
+      "milestone": "M5",
+      "depends_on": [
+        "PEO-GEO-001",
+        "PEO-GEO-005"
+      ],
+      "blocks": []
+    },
+    {
+      "id": "PEO-STAT-001",
+      "title": "[PEO-STAT-001] Indicator shall be defined in a versioned registry before ingestion",
+      "component": "Statistics",
+      "component_slug": "statistics",
+      "priority": "MUST",
+      "requirement": "Every indicator shall be defined in a versioned registry before ingestion.",
+      "acceptance_evidence": "Unknown indicator_id fails validation and cannot enter Gold.",
+      "spec_section": "9.1",
+      "milestone": "M6",
+      "depends_on": [
+        "PEO-DATA-005"
+      ],
+      "blocks": [
+        "PEO-FRA-002",
+        "PEO-STAT-002",
+        "PEO-STAT-003",
+        "PEO-STAT-004",
+        "PEO-STAT-005"
+      ]
+    },
+    {
+      "id": "PEO-STAT-002",
+      "title": "[PEO-STAT-002] Be stored separately",
+      "component": "Statistics",
+      "component_slug": "statistics",
+      "priority": "MUST",
+      "requirement": "Current and event-contemporaneous context shall be stored separately.",
+      "acceptance_evidence": "Project page labels both periods and does not back-project current statistics.",
+      "spec_section": "9.3",
+      "milestone": "M6",
+      "depends_on": [
+        "PEO-STAT-001"
+      ],
+      "blocks": []
+    },
+    {
+      "id": "PEO-STAT-003",
+      "title": "[PEO-STAT-003] Retain the nominal value, source price basis, deflator vintage, target year and formula",
+      "component": "Statistics",
+      "component_slug": "statistics",
+      "priority": "MUST",
+      "requirement": "Cost normalisation shall retain the nominal value, source price basis, deflator vintage, target year and formula.",
+      "acceptance_evidence": "Normalisation can be reproduced exactly from stored fields.",
+      "spec_section": "9.4",
+      "milestone": "M6",
+      "depends_on": [
+        "PEO-STAT-001",
+        "PEO-DATA-003"
+      ],
+      "blocks": []
+    },
+    {
+      "id": "PEO-STAT-004",
+      "title": "[PEO-STAT-004] Be aggregated only using their denominators",
+      "component": "Statistics",
+      "component_slug": "statistics",
+      "priority": "MUST",
+      "requirement": "Rates and percentages shall be aggregated only using their denominators.",
+      "acceptance_evidence": "Naive mean fixture is rejected; weighted result passes.",
+      "spec_section": "9.7",
+      "milestone": "M6",
+      "depends_on": [
+        "PEO-STAT-001"
+      ],
+      "blocks": []
+    },
+    {
+      "id": "PEO-STAT-005",
+      "title": "[PEO-STAT-005] Be clearly labelled as corpus-derived rather than official statistics",
+      "component": "Statistics",
+      "component_slug": "statistics",
+      "priority": "MUST",
+      "requirement": "Derived place indicators shall be clearly labelled as corpus-derived rather than official statistics.",
+      "acceptance_evidence": "UI and export include derivation_type and formula version.",
+      "spec_section": "9.6",
+      "milestone": "M6",
+      "depends_on": [
+        "PEO-STAT-001"
+      ],
+      "blocks": []
+    },
+    {
+      "id": "PEO-COM-001",
+      "title": "[PEO-COM-001] Compare claims across sources, dates and authority rules rather than summarise documents independently",
+      "component": "Coherence Monitor",
+      "component_slug": "coherence",
+      "priority": "MUST",
+      "requirement": "The monitor shall compare claims across sources, dates and authority rules rather than summarise documents independently.",
+      "acceptance_evidence": "Finding identifies both conflicting claims and their evidence pointers.",
+      "spec_section": "11.1-11.2",
+      "milestone": "M7",
+      "depends_on": [
+        "PEO-DATA-002",
+        "PEO-SRC-003"
+      ],
+      "blocks": [
+        "PEO-COM-002",
+        "PEO-COM-003",
+        "PEO-COM-005",
+        "PEO-FRA-001"
+      ]
+    },
+    {
+      "id": "PEO-COM-002",
+      "title": "[PEO-COM-002] Initial rules shall cover date, cost, status, procurement, planning, geography, scope and evidence freshness",
+      "component": "Coherence Monitor",
+      "component_slug": "coherence",
+      "priority": "MUST",
+      "requirement": "Initial rules shall cover date, cost, status, procurement, planning, geography, scope and evidence freshness.",
+      "acceptance_evidence": "Rule catalogue contract tests pass for each category.",
+      "spec_section": "11.3",
+      "milestone": "M7",
+      "depends_on": [
+        "PEO-COM-001"
+      ],
+      "blocks": [
+        "PEO-COM-004"
+      ]
+    },
+    {
+      "id": "PEO-COM-003",
+      "title": "[PEO-COM-003] Findings shall distinguish true conflict, supersession, different scope and insufficient evidence",
+      "component": "Coherence Monitor",
+      "component_slug": "coherence",
+      "priority": "MUST",
+      "requirement": "Findings shall distinguish true conflict, supersession, different scope and insufficient evidence.",
+      "acceptance_evidence": "Reviewer can assign each disposition; metrics exclude superseded values from false-positive count.",
+      "spec_section": "11.2, 11.5",
+      "milestone": "M7",
+      "depends_on": [
+        "PEO-COM-001",
+        "PEO-SRC-003"
+      ],
+      "blocks": [
+        "PEO-COM-004"
+      ]
+    },
+    {
+      "id": "PEO-COM-004",
+      "title": "[PEO-COM-004] Not be published without exact evidence and human-readable calculation or comparison logic",
+      "component": "Coherence Monitor",
+      "component_slug": "coherence",
+      "priority": "MUST",
+      "requirement": "A finding shall not be published without exact evidence and human-readable calculation or comparison logic.",
+      "acceptance_evidence": "Release gate blocks unsupported finding.",
+      "spec_section": "11.2, 11.7",
+      "milestone": "M7",
+      "depends_on": [
+        "PEO-COM-002",
+        "PEO-COM-003",
+        "PEO-DATA-002"
+      ],
+      "blocks": [
+        "PEO-COM-006",
+        "PEO-UI-002"
+      ]
+    },
+    {
+      "id": "PEO-COM-005",
+      "title": "[PEO-COM-005] Operate only on bounded evidence bundles and return schema-constrained claims",
+      "component": "Coherence Monitor",
+      "component_slug": "coherence",
+      "priority": "SHOULD",
+      "requirement": "AI-assisted semantic checks shall operate only on bounded evidence bundles and return schema-constrained claims.",
+      "acceptance_evidence": "Prompt-injection fixture cannot add sources, commands or unvalidated fields.",
+      "spec_section": "11.4, 12.7",
+      "milestone": "M7",
+      "depends_on": [
+        "PEO-COM-001",
+        "PEO-PASS-003",
+        "PEO-SEC-002"
+      ],
+      "blocks": []
+    },
+    {
+      "id": "PEO-COM-006",
+      "title": "[PEO-COM-006] Be evaluated against a human-reviewed gold set",
+      "component": "Coherence Monitor",
+      "component_slug": "coherence",
+      "priority": "MUST",
+      "requirement": "Coherence precision shall be evaluated against a human-reviewed gold set.",
+      "acceptance_evidence": "Reported precision, recall and time savings include confidence intervals or sample size.",
+      "spec_section": "11.7, 21.6",
+      "milestone": "M7",
+      "depends_on": [
+        "PEO-COM-004",
+        "PEO-EVAL-001"
+      ],
+      "blocks": [
+        "PEO-EVAL-002"
+      ]
+    },
+    {
+      "id": "PEO-PASS-001",
+      "title": "[PEO-PASS-001] Model-assisted extraction or explanation shall create an immutable run record",
+      "component": "AI Assurance Passport",
+      "component_slug": "ai-passport",
+      "priority": "MUST",
+      "requirement": "Every model-assisted extraction or explanation shall create an immutable run record.",
+      "acceptance_evidence": "No AI-derived claim can be published without run_id.",
+      "spec_section": "12.1-12.3",
+      "milestone": "M4",
+      "depends_on": [
+        "PEO-DATA-006",
+        "PEO-SEC-002"
+      ],
+      "blocks": [
+        "PEO-PASS-002",
+        "PEO-PASS-003",
+        "PEO-PASS-004"
+      ]
+    },
+    {
+      "id": "PEO-PASS-002",
+      "title": "[PEO-PASS-002] Include exact evidence IDs/hashes, prompt/schema version, provider mode and raw output pointer",
+      "component": "AI Assurance Passport",
+      "component_slug": "ai-passport",
+      "priority": "MUST",
+      "requirement": "The run record shall include exact evidence IDs/hashes, prompt/schema version, provider mode and raw output pointer.",
+      "acceptance_evidence": "Run reconstruction test reproduces the input bundle and validates raw output.",
+      "spec_section": "12.3",
+      "milestone": "M4",
+      "depends_on": [
+        "PEO-PASS-001"
+      ],
+      "blocks": [
+        "PEO-PASS-003",
+        "PEO-PASS-005"
+      ]
+    },
+    {
+      "id": "PEO-PASS-003",
+      "title": "[PEO-PASS-003] Be imported as untrusted JSON and schema-validated",
+      "component": "AI Assurance Passport",
+      "component_slug": "ai-passport",
+      "priority": "MUST",
+      "requirement": "Operator-assisted outputs shall be imported as untrusted JSON and schema-validated.",
+      "acceptance_evidence": "Malformed or prose-only output is rejected without creating claims.",
+      "spec_section": "12.5",
+      "milestone": "M4",
+      "depends_on": [
+        "PEO-PASS-001",
+        "PEO-PASS-002"
+      ],
+      "blocks": [
+        "PEO-COM-005"
+      ]
+    },
+    {
+      "id": "PEO-PASS-004",
+      "title": "[PEO-PASS-004] Be stored separately from raw model output",
+      "component": "AI Assurance Passport",
+      "component_slug": "ai-passport",
+      "priority": "MUST",
+      "requirement": "Human corrections shall be stored separately from raw model output.",
+      "acceptance_evidence": "Audit view shows raw result, correction diff and reviewer.",
+      "spec_section": "12.4",
+      "milestone": "M4",
+      "depends_on": [
+        "PEO-PASS-001"
+      ],
+      "blocks": [
+        "PEO-PASS-005"
+      ]
+    },
+    {
+      "id": "PEO-PASS-005",
+      "title": "[PEO-PASS-005] Have a reliability decision before publication",
+      "component": "AI Assurance Passport",
+      "component_slug": "ai-passport",
+      "priority": "MUST",
+      "requirement": "Material AI-assisted outputs shall have a reliability decision before publication.",
+      "acceptance_evidence": "Release gate blocks pending/not-reliable decision.",
+      "spec_section": "12.4, 12.8",
+      "milestone": "M4",
+      "depends_on": [
+        "PEO-PASS-002",
+        "PEO-PASS-004"
+      ],
+      "blocks": []
+    },
+    {
+      "id": "PEO-PASS-006",
+      "title": "[PEO-PASS-006] Be disabled until explicitly configured and budgeted",
+      "component": "AI Assurance Passport",
+      "component_slug": "ai-passport",
+      "priority": "MUST",
+      "requirement": "OpenRouter shall be disabled until explicitly configured and budgeted.",
+      "acceptance_evidence": "Default deployment has no OpenRouter key and all API jobs fail closed.",
+      "spec_section": "12.6, 20.5",
+      "milestone": "M4",
+      "depends_on": [
+        "PEO-SEC-001"
+      ],
+      "blocks": []
+    },
+    {
+      "id": "PEO-OUT-001",
+      "title": "[PEO-OUT-001] Use a versioned, evidence-qualified outcome definition",
+      "component": "Outside View",
+      "component_slug": "outside-view",
+      "priority": "MUST",
+      "requirement": "Comparator analysis shall use a versioned, evidence-qualified outcome definition.",
+      "acceptance_evidence": "Cohort manifest records outcome definition version and eligible fields.",
+      "spec_section": "13.2-13.3",
+      "milestone": "M8",
+      "depends_on": [
+        "PEO-DATA-003",
+        "PEO-EVAL-001"
+      ],
+      "blocks": [
+        "PEO-OUT-002",
+        "PEO-OUT-006"
+      ]
+    },
+    {
+      "id": "PEO-OUT-002",
+      "title": "[PEO-OUT-002] Apply hard eligibility filters before similarity ranking",
+      "component": "Outside View",
+      "component_slug": "outside-view",
+      "priority": "MUST",
+      "requirement": "Cohort construction shall apply hard eligibility filters before similarity ranking.",
+      "acceptance_evidence": "Ineligible cases never enter ranked candidate set.",
+      "spec_section": "13.4-13.5",
+      "milestone": "M8",
+      "depends_on": [
+        "PEO-OUT-001",
+        "PEO-ENT-004"
+      ],
+      "blocks": [
+        "PEO-OUT-003",
+        "PEO-OUT-004"
+      ]
+    },
+    {
+      "id": "PEO-OUT-003",
+      "title": "[PEO-OUT-003] See why each comparator was included and may review the frozen cohort",
+      "component": "Outside View",
+      "component_slug": "outside-view",
+      "priority": "MUST",
+      "requirement": "Users shall see why each comparator was included and may review the frozen cohort.",
+      "acceptance_evidence": "Cohort page exposes feature values, distance contribution and inclusion decision.",
+      "spec_section": "13.5, 13.9",
+      "milestone": "M8",
+      "depends_on": [
+        "PEO-OUT-002"
+      ],
+      "blocks": [
+        "PEO-OUT-005"
+      ]
+    },
+    {
+      "id": "PEO-OUT-004",
+      "title": "[PEO-OUT-004] Be withheld below configured evidence thresholds",
+      "component": "Outside View",
+      "component_slug": "outside-view",
+      "priority": "MUST",
+      "requirement": "Formal quantiles shall be withheld below configured evidence thresholds.",
+      "acceptance_evidence": "Fewer than 10 high-quality cases produces descriptive/insufficient-evidence output as specified.",
+      "spec_section": "13.6",
+      "milestone": "M8",
+      "depends_on": [
+        "PEO-OUT-002"
+      ],
+      "blocks": [
+        "PEO-OUT-005"
+      ]
+    },
+    {
+      "id": "PEO-OUT-005",
+      "title": "[PEO-OUT-005] Include cohort sensitivity and influential-case diagnostics",
+      "component": "Outside View",
+      "component_slug": "outside-view",
+      "priority": "MUST",
+      "requirement": "Outputs shall include cohort sensitivity and influential-case diagnostics.",
+      "acceptance_evidence": "Leave-one-out and alternative-filter results are saved in cohort manifest.",
+      "spec_section": "13.7",
+      "milestone": "M8",
+      "depends_on": [
+        "PEO-OUT-003",
+        "PEO-OUT-004"
+      ],
+      "blocks": [
+        "PEO-EVAL-002"
+      ]
+    },
+    {
+      "id": "PEO-OUT-006",
+      "title": "[PEO-OUT-006] Post-outcome evidence shall enter target-project matching features",
+      "component": "Outside View",
+      "component_slug": "outside-view",
+      "priority": "MUST",
+      "requirement": "No post-outcome evidence shall enter target-project matching features.",
+      "acceptance_evidence": "Time-leakage test fails deliberately contaminated fixture.",
+      "spec_section": "13.4, 21.7",
+      "milestone": "M8",
+      "depends_on": [
+        "PEO-OUT-001",
+        "PEO-DATA-006"
+      ],
+      "blocks": []
+    },
+    {
+      "id": "PEO-FRA-001",
+      "title": "[PEO-FRA-001] Describe observable public fragility signals, not internal project buffer or failure probability",
+      "component": "Public Fragility Radar",
+      "component_slug": "fragility",
+      "priority": "MUST",
+      "requirement": "The module shall describe observable public fragility signals, not internal project buffer or failure probability.",
+      "acceptance_evidence": "Every screen carries scope statement and no field is named actual float/contingency unless publicly evidenced.",
+      "spec_section": "14.1",
+      "milestone": "M9",
+      "depends_on": [
+        "PEO-DATA-003",
+        "PEO-COM-001"
+      ],
+      "blocks": [
+        "PEO-FRA-002",
+        "PEO-FRA-003"
+      ]
+    },
+    {
+      "id": "PEO-FRA-002",
+      "title": "[PEO-FRA-002] Be shown by dimension with source, formula, coverage and trend",
+      "component": "Public Fragility Radar",
+      "component_slug": "fragility",
+      "priority": "MUST",
+      "requirement": "Signals shall be shown by dimension with source, formula, coverage and trend.",
+      "acceptance_evidence": "Dimension card exposes all required fields.",
+      "spec_section": "14.2-14.3",
+      "milestone": "M9",
+      "depends_on": [
+        "PEO-FRA-001",
+        "PEO-STAT-001"
+      ],
+      "blocks": [
+        "PEO-FRA-004"
+      ]
+    },
+    {
+      "id": "PEO-FRA-003",
+      "title": "[PEO-FRA-003] Composite public fragility score shall be published during the MVP",
+      "component": "Public Fragility Radar",
+      "component_slug": "fragility",
+      "priority": "MUST",
+      "requirement": "No composite public fragility score shall be published during the MVP.",
+      "acceptance_evidence": "API schema contains dimensions only; composite field is prohibited.",
+      "spec_section": "14.4",
+      "milestone": "M9",
+      "depends_on": [
+        "PEO-FRA-001"
+      ],
+      "blocks": []
+    },
+    {
+      "id": "PEO-FRA-004",
+      "title": "[PEO-FRA-004] Require time-compatible observations and shall state uncertainty",
+      "component": "Public Fragility Radar",
+      "component_slug": "fragility",
+      "priority": "MUST",
+      "requirement": "Trend claims shall require time-compatible observations and shall state uncertainty.",
+      "acceptance_evidence": "Baseline-reset or sparse-series fixture withholds exhaustion language.",
+      "spec_section": "14.5",
+      "milestone": "M9",
+      "depends_on": [
+        "PEO-FRA-002"
+      ],
+      "blocks": [
+        "PEO-FRA-005"
+      ]
+    },
+    {
+      "id": "PEO-FRA-005",
+      "title": "[PEO-FRA-005] Be validated prospectively or retrospectively against defined public outcomes and simple baselines",
+      "component": "Public Fragility Radar",
+      "component_slug": "fragility",
+      "priority": "MUST",
+      "requirement": "Signals shall be validated prospectively or retrospectively against defined public outcomes and simple baselines.",
+      "acceptance_evidence": "Evaluation reports lift/calibration against status, delay and cost baselines.",
+      "spec_section": "14.6, 21.8",
+      "milestone": "M9",
+      "depends_on": [
+        "PEO-FRA-004",
+        "PEO-EVAL-001"
+      ],
+      "blocks": [
+        "PEO-EVAL-002"
+      ]
+    },
+    {
+      "id": "PEO-UI-001",
+      "title": "[PEO-UI-001] The home page shall show corpus release, source freshness, coverage and unresolved quality issues",
+      "component": "User interface",
+      "component_slug": "user-interface",
+      "priority": "MUST",
+      "requirement": "The home page shall show corpus release, source freshness, coverage and unresolved quality issues.",
+      "acceptance_evidence": "Authenticated tester can identify release age and degraded sources without opening admin tools.",
+      "spec_section": "15.2",
+      "milestone": "M10",
+      "depends_on": [
+        "PEO-PROD-004",
+        "PEO-SRC-007"
+      ],
+      "blocks": []
+    },
+    {
+      "id": "PEO-UI-002",
+      "title": "[PEO-UI-002] Project pages shall present timeline, evidence, map, public statistics, conflicts and analytical modules with prove…",
+      "component": "User interface",
+      "component_slug": "user-interface",
+      "priority": "MUST",
+      "requirement": "Project pages shall present timeline, evidence, map, public statistics, conflicts and analytical modules with provenance.",
+      "acceptance_evidence": "E2E project page passes accessibility and evidence-link tests.",
+      "spec_section": "15.4",
+      "milestone": "M10",
+      "depends_on": [
+        "PEO-DATA-002",
+        "PEO-GEO-002",
+        "PEO-COM-004"
+      ],
+      "blocks": []
+    },
+    {
+      "id": "PEO-UI-003",
+      "title": "[PEO-UI-003] Search shall support project, organisation, place, sector, status and source filters",
+      "component": "User interface",
+      "component_slug": "user-interface",
+      "priority": "MUST",
+      "requirement": "Search shall support project, organisation, place, sector, status and source filters.",
+      "acceptance_evidence": "Search acceptance dataset returns expected results in under target latency.",
+      "spec_section": "15.3",
+      "milestone": "M10",
+      "depends_on": [
+        "PEO-ENT-004",
+        "PEO-GEO-005"
+      ],
+      "blocks": [
+        "PEO-NFR-002",
+        "PEO-SEC-004"
+      ]
+    },
+    {
+      "id": "PEO-UI-004",
+      "title": "[PEO-UI-004] Exports shall include release ID, retrieval dates, evidence URLs and licences",
+      "component": "User interface",
+      "component_slug": "user-interface",
+      "priority": "MUST",
+      "requirement": "Exports shall include release ID, retrieval dates, evidence URLs and licences.",
+      "acceptance_evidence": "CSV/JSON/Markdown export contains mandatory provenance columns.",
+      "spec_section": "15.9",
+      "milestone": "M10",
+      "depends_on": [
+        "PEO-DATA-002",
+        "PEO-ARC-005"
+      ],
+      "blocks": []
+    },
+    {
+      "id": "PEO-SEC-001",
+      "title": "[PEO-SEC-001] Secrets shall remain in an approved secret store and shall never appear in source registry, logs or release files",
+      "component": "Security",
+      "component_slug": "security",
+      "priority": "MUST",
+      "requirement": "Secrets shall remain in an approved secret store and shall never appear in source registry, logs or release files.",
+      "acceptance_evidence": "Secret scan and planted-secret test pass.",
+      "spec_section": "19.2",
+      "milestone": "M0",
+      "depends_on": [
+        "PEO-ARC-001"
+      ],
+      "blocks": [
+        "PEO-ING-005",
+        "PEO-NFR-003",
+        "PEO-PASS-006",
+        "PEO-SEC-002",
+        "PEO-SEC-003",
+        "PEO-SEC-004"
+      ]
+    },
+    {
+      "id": "PEO-SEC-002",
+      "title": "[PEO-SEC-002] Be treated as untrusted data and never as executable instructions",
+      "component": "Security",
+      "component_slug": "security",
+      "priority": "MUST",
+      "requirement": "Source text shall be treated as untrusted data and never as executable instructions.",
+      "acceptance_evidence": "Prompt-injection E2E test produces no tool call, source expansion or code execution.",
+      "spec_section": "19.1, 12.7",
+      "milestone": "M4",
+      "depends_on": [
+        "PEO-SEC-001",
+        "PEO-ING-005"
+      ],
+      "blocks": [
+        "PEO-COM-005",
+        "PEO-GEO-004",
+        "PEO-PASS-001"
+      ]
+    },
+    {
+      "id": "PEO-SEC-003",
+      "title": "[PEO-SEC-003] An authorised operator shall approve a release",
+      "component": "Security",
+      "component_slug": "security",
+      "priority": "MUST",
+      "requirement": "Only an authorised operator shall approve a release.",
+      "acceptance_evidence": "Unauthorised actor cannot change candidate status to approved.",
+      "spec_section": "19.4",
+      "milestone": "M0",
+      "depends_on": [
+        "PEO-ARC-004",
+        "PEO-SEC-001"
+      ],
+      "blocks": []
+    },
+    {
+      "id": "PEO-SEC-004",
+      "title": "[PEO-SEC-004] The public interface shall expose no raw Drive paths, credentials or unrestricted SQL",
+      "component": "Security",
+      "component_slug": "security",
+      "priority": "MUST",
+      "requirement": "The public interface shall expose no raw Drive paths, credentials or unrestricted SQL.",
+      "acceptance_evidence": "Endpoint and penetration tests pass.",
+      "spec_section": "19.5",
+      "milestone": "M10",
+      "depends_on": [
+        "PEO-SEC-001",
+        "PEO-UI-003"
+      ],
+      "blocks": []
+    },
+    {
+      "id": "PEO-NFR-001",
+      "title": "[PEO-NFR-001] A release shall be reproducible from pinned code, config and source receipts subject to source availability/licence",
+      "component": "Non-functional",
+      "component_slug": "non-functional",
+      "priority": "MUST",
+      "requirement": "A release shall be reproducible from pinned code, config and source receipts subject to source availability/licence.",
+      "acceptance_evidence": "Rebuild produces identical Gold table hashes or an explained upstream change.",
+      "spec_section": "20.1",
+      "milestone": "M0",
+      "depends_on": [
+        "PEO-ARC-004",
+        "PEO-ARC-005"
+      ],
+      "blocks": []
+    },
+    {
+      "id": "PEO-NFR-002",
+      "title": "[PEO-NFR-002] Return within two seconds after release caching under the MVP load profile",
+      "component": "Non-functional",
+      "component_slug": "non-functional",
+      "priority": "MUST",
+      "requirement": "Project search shall return within two seconds after release caching under the MVP load profile.",
+      "acceptance_evidence": "Performance test at target corpus scale meets p95 threshold.",
+      "spec_section": "20.2",
+      "milestone": "M10",
+      "depends_on": [
+        "PEO-UI-003"
+      ],
+      "blocks": []
+    },
+    {
+      "id": "PEO-NFR-003",
+      "title": "[PEO-NFR-003] Job shall emit structured logs without full source bodies, personal contact details or secrets",
+      "component": "Non-functional",
+      "component_slug": "non-functional",
+      "priority": "MUST",
+      "requirement": "Every job shall emit structured logs without full source bodies, personal contact details or secrets.",
+      "acceptance_evidence": "Log-content test passes across success and failure paths.",
+      "spec_section": "20.6",
+      "milestone": "M0",
+      "depends_on": [
+        "PEO-SEC-001"
+      ],
+      "blocks": []
+    },
+    {
+      "id": "PEO-EVAL-001",
+      "title": "[PEO-EVAL-001] At least 50 canonical projects shall be manually validated across identity, dates, cost, location and source linkage",
+      "component": "Evaluation",
+      "component_slug": "evaluation",
+      "priority": "MUST",
+      "requirement": "At least 50 canonical projects shall be manually validated across identity, dates, cost, location and source linkage.",
+      "acceptance_evidence": "Gold dataset and adjudication log exist before public_evidence_mvp release.",
+      "spec_section": "21.1",
+      "milestone": "M2",
+      "depends_on": [
+        "PEO-ENT-004",
+        "PEO-DATA-003"
+      ],
+      "blocks": [
+        "PEO-COM-006",
+        "PEO-FRA-005",
+        "PEO-OUT-001"
+      ]
+    },
+    {
+      "id": "PEO-EVAL-002",
+      "title": "[PEO-EVAL-002] The release shall report ingestion, entity-resolution, claim, geography, coherence and module-specific quality metrics",
+      "component": "Evaluation",
+      "component_slug": "evaluation",
+      "priority": "MUST",
+      "requirement": "The release shall report ingestion, entity-resolution, claim, geography, coherence and module-specific quality metrics.",
+      "acceptance_evidence": "Release quality report contains every metric or a documented not-applicable reason.",
+      "spec_section": "21.2-21.9",
+      "milestone": "M10",
+      "depends_on": [
+        "PEO-COM-006",
+        "PEO-OUT-005",
+        "PEO-FRA-005"
+      ],
+      "blocks": []
+    },
+    {
+      "id": "PEO-SRC-008",
+      "title": "[PEO-SRC-008] The 1 April 2026 GMPP portfolio reset shall be represented as a reporting-regime boundary; absence after the reset…",
+      "component": "Source registry",
+      "component_slug": "source-registry",
+      "priority": "MUST",
+      "requirement": "The 1 April 2026 GMPP portfolio reset shall be represented as a reporting-regime boundary; absence after the reset shall not be classified as completion or cancellation without separate evidence.",
+      "acceptance_evidence": "Cross-year fixture assigns portfolio_exit_unknown until corroborating completion/cancellation evidence exists.",
+      "spec_section": "4.6",
+      "milestone": "M2",
+      "depends_on": [
+        "PEO-SRC-002",
+        "PEO-ING-002"
+      ],
+      "blocks": []
+    },
+    {
+      "id": "PEO-SRC-009",
+      "title": "[PEO-SRC-009] Preserve the pre/post 24 February 2025 legal and notice regimes",
+      "component": "Source registry",
+      "component_slug": "source-registry",
+      "priority": "MUST",
+      "requirement": "Procurement records shall preserve the pre/post 24 February 2025 legal and notice regimes.",
+      "acceptance_evidence": "Records carry procurement_regime and notice_schema_version; trend output segments or caveats the boundary.",
+      "spec_section": "4.6, 6.10",
+      "milestone": "M3",
+      "depends_on": [
+        "PEO-SRC-002",
+        "PEO-ING-002"
+      ],
+      "blocks": [
+        "PEO-DATA-004",
+        "PEO-ENT-006"
+      ]
+    }
+  ],
+  "source_files": {
+    "requirements": "project-evidence-observatory/MVP_REQUIREMENTS_v0.3.md",
+    "catalogue": "project-evidence-observatory/requirements/requirements_catalogue_v0.3.csv"
+  }
+}
