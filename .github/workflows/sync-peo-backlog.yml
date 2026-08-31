@@ -1,0 +1,50 @@
+name: Sync PEO GitHub backlog
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+      - feature/peo-public-evidence-backlog-v0.3
+    paths:
+      - project-evidence-observatory/delivery/github_backlog.json
+      - project-evidence-observatory/requirements/requirements_catalogue_v0.3.csv
+      - scripts/sync_peo_github_backlog.py
+      - .github/workflows/sync-peo-backlog.yml
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: peo-backlog-sync
+  cancel-in-progress: false
+
+jobs:
+  validate-and-sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Validate backlog input
+        run: |
+          python - <<'PY'
+          import csv, json
+          from pathlib import Path
+
+          catalogue = list(csv.DictReader(Path('project-evidence-observatory/requirements/requirements_catalogue_v0.3.csv').open(encoding='utf-8-sig')))
+          backlog = json.loads(Path('project-evidence-observatory/delivery/github_backlog.json').read_text(encoding='utf-8'))
+          assert len(catalogue) == 87, len(catalogue)
+          assert len(backlog['requirements']) == 87, len(backlog['requirements'])
+          assert {r['requirement_id'] for r in catalogue} == {r['id'] for r in backlog['requirements']}
+          assert len(backlog['milestones']) == 11
+          print('Catalogue and backlog are aligned.')
+          PY
+
+      - name: Create or update milestones, epics, requirements and gates
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PEO_GITHUB_MUTATION_DELAY: '0.40'
+        run: python scripts/sync_peo_github_backlog.py

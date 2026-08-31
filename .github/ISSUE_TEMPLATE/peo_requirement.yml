@@ -1,0 +1,42 @@
+name: PEO requirement
+description: Add or amend a traceable Project Evidence Observatory requirement
+title: "[PEO-NEW] "
+labels:
+  - peo
+  - type:requirement
+body:
+  - type: input
+    id: requirement_id
+    attributes:
+      label: Requirement ID
+      description: Use the PEO-COMPONENT-NNN convention.
+    validations:
+      required: true
+  - type: textarea
+    id: requirement
+    attributes:
+      label: Requirement
+      description: State one testable requirement using shall.
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance evidence
+      description: State the observable evidence that closes the requirement.
+    validations:
+      required: true
+  - type: input
+    id: dependencies
+    attributes:
+      label: Dependencies
+      description: List requirement IDs or GitHub issues.
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      options:
+        - MUST
+        - SHOULD
+    validations:
+      required: true
