@@ -1,0 +1,213 @@
+name: Bootstrap PEO backlog v0.3
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - feature/peo-public-evidence-backlog-v0.3
+    paths:
+      - .github/workflows/bootstrap-peo-backlog-v0.3.yml
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: peo-backlog-bootstrap-v0.3
+  cancel-in-progress: false
+
+jobs:
+  materialise-and-sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out delivery branch
+        uses: actions/checkout@v4
+        with:
+          ref: feature/peo-public-evidence-backlog-v0.3
+
+      - name: Materialise and validate the approved catalogue
+        shell: python
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPOSITORY: ${{ github.repository }}
+        run: |
+          import base64
+          import csv
+          import hashlib
+          import json
+          import os
+          import re
+          import urllib.request
+          import zlib
+          from collections import Counter, defaultdict
+          from pathlib import Path
+
+          repository = os.environ["GH_REPOSITORY"]
+          token = os.environ["GH_TOKEN"]
+          request = urllib.request.Request(
+              f"https://api.github.com/repos/{repository}/issues/1/comments?per_page=100",
+              headers={
+                  "Accept": "application/vnd.github+json",
+                  "Authorization": f"Bearer {token}",
+                  "X-GitHub-Api-Version": "2022-11-28",
+                  "User-Agent": "PEO-backlog-bootstrap-v0.3",
+              },
+          )
+          with urllib.request.urlopen(request, timeout=60) as response:
+              comments = json.load(response)
+
+          pattern = re.compile(r"PEO-BACKLOG-PART:(\d+)/(\d+)\s+([A-Za-z0-9+/=]+)")
+          parts = {}
+          expected_total = None
+          for comment in comments:
+              if (comment.get("user") or {}).get("login") != "NigelWilliamUOP":
+                  continue
+              match = pattern.search(comment.get("body") or "")
+              if not match:
+                  continue
+              index, total, payload = match.groups()
+              expected_total = int(total)
+              parts[int(index)] = payload
+
+          assert expected_total == 3, expected_total
+          assert sorted(parts) == [1, 2, 3], sorted(parts)
+          encoded = "".join(parts[index] for index in range(1, expected_total + 1))
+          raw = zlib.decompress(base64.b64decode(encoded))
+          actual_hash = hashlib.sha256(raw).hexdigest()
+          assert actual_hash == "061d69069c20118a83e77532be7a09fff6c00f973479a6755b0bd63265bad59a", actual_hash
+
+          backlog_path = Path("project-evidence-observatory/delivery/github_backlog.json")
+          backlog_path.parent.mkdir(parents=True, exist_ok=True)
+          backlog_path.write_bytes(raw)
+          backlog = json.loads(raw)
+          assert backlog["repository"] == repository
+          assert len(backlog["milestones"]) == 11
+          assert len(backlog["requirements"]) == 87
+          ids = [row["id"] for row in backlog["requirements"]]
+          assert len(ids) == len(set(ids))
+
+          root = Path("project-evidence-observatory")
+          requirements_dir = root / "requirements"
+          delivery_dir = root / "delivery"
+          requirements_dir.mkdir(parents=True, exist_ok=True)
+          delivery_dir.mkdir(parents=True, exist_ok=True)
+
+          fields = ["requirement_id", "component", "priority", "requirement", "acceptance_evidence", "spec_section"]
+          with (requirements_dir / "requirements_catalogue_v0.3.csv").open("w", encoding="utf-8", newline="") as handle:
+              writer = csv.DictWriter(handle, fieldnames=fields)
+              writer.writeheader()
+              for row in backlog["requirements"]:
+                  writer.writerow({
+                      "requirement_id": row["id"],
+                      "component": row["component"],
+                      "priority": row["priority"],
+                      "requirement": row["requirement"],
+                      "acceptance_evidence": row["acceptance_evidence"],
+                      "spec_section": row.get("spec_section", ""),
+                  })
+
+          by_milestone = defaultdict(list)
+          for row in backlog["requirements"]:
+              by_milestone[row["milestone"]].append(row)
+
+          requirements_md = [
+              "# Public Evidence Observatory MVP requirements v0.3",
+              "",
+              "This readable snapshot is generated from the approved 87-row catalogue. GitHub issues are the execution layer; this file and the CSV preserve traceability.",
+              "",
+              "## Fixed boundary",
+              "",
+              *[f"- {item}" for item in backlog["programme"]["constraints"]],
+              "",
+              "## Delivery increments",
+              "",
+          ]
+          for milestone in backlog["milestones"]:
+              requirements_md.extend([
+                  f"### {milestone['key']}: {milestone['short_title']}",
+                  "",
+                  milestone["description"],
+                  "",
+                  f"**Exit gate:** {milestone['exit_gate']}",
+                  "",
+              ])
+              for row in by_milestone[milestone["key"]]:
+                  dependencies = ", ".join(row.get("depends_on", [])) or "None recorded"
+                  requirements_md.extend([
+                      f"#### {row['id']} [{row['priority']}]",
+                      "",
+                      row["requirement"],
+                      "",
+                      f"- Component: {row['component']}",
+                      f"- Specification section: {row.get('spec_section') or 'Not specified'}",
+                      f"- Dependencies: {dependencies}",
+                      f"- Acceptance evidence: {row['acceptance_evidence']}",
+                      "",
+                  ])
+          (root / "MVP_REQUIREMENTS_v0.3.md").write_text("\n".join(requirements_md), encoding="utf-8")
+
+          counts = Counter(row["component"] for row in backlog["requirements"])
+          summary = [
+              "# GitHub delivery backlog: Public Evidence Observatory v0.3",
+              "",
+              f"- Traceable requirements: **{len(backlog['requirements'])}**",
+              f"- Delivery increments: **{len(backlog['milestones'])}**",
+              f"- Managed GitHub issues: **{1 + 2 * len(backlog['milestones']) + len(backlog['requirements'])}**",
+              "",
+              "## Increment sequence",
+              "",
+          ]
+          for milestone in backlog["milestones"]:
+              summary.append(f"- **{milestone['key']} — {milestone['short_title']}**: {len(by_milestone[milestone['key']])} requirements. Gate: {milestone['exit_gate']}")
+          summary.extend(["", "## Component coverage", ""])
+          summary.extend(f"- {name}: {count}" for name, count in counts.items())
+          summary.extend([
+              "",
+              "## Synchronisation",
+              "",
+              "`scripts/sync_peo_github_backlog.py` creates or updates labels, milestones, the programme epic, increment epics, acceptance gates and requirement issues. Stable HTML markers make reruns idempotent.",
+              "",
+          ])
+          (delivery_dir / "GITHUB_BACKLOG.md").write_text("\n".join(summary), encoding="utf-8")
+
+          graph = ["flowchart LR"]
+          for milestone in backlog["milestones"]:
+              graph.append(f"  {milestone['key']}[\"{milestone['key']}: {milestone['short_title']}\"]")
+          for left, right in zip(backlog["milestones"], backlog["milestones"][1:]):
+              graph.append(f"  {left['key']} --> {right['key']}")
+          (delivery_dir / "milestone_dependency_graph.mmd").write_text("\n".join(graph) + "\n", encoding="utf-8")
+
+          readme = """# Project Evidence Observatory workstream
+
+This directory contains the public-data MVP delivery specification and its GitHub traceability catalogue.
+
+- `MVP_REQUIREMENTS_v0.3.md`: readable requirements snapshot.
+- `requirements/requirements_catalogue_v0.3.csv`: 87-row source catalogue.
+- `delivery/github_backlog.json`: machine-readable milestones, dependencies and issue metadata.
+- `delivery/GITHUB_BACKLOG.md`: delivery summary.
+- `delivery/milestone_dependency_graph.mmd`: increment graph.
+- `scripts/sync_peo_github_backlog.py`: idempotent GitHub synchroniser.
+
+No bulk public-source payloads, credentials or private project evidence belong in GitHub.
+"""
+          (root / "README.md").write_text(readme, encoding="utf-8")
+          print("Materialised and validated 87 requirements across 11 increments.")
+
+      - name: Commit readable catalogue
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add project-evidence-observatory
+          if git diff --cached --quiet; then
+            echo "No catalogue changes to commit."
+          else
+            git commit -m "Add Public Evidence Observatory v0.3 delivery catalogue"
+            git push origin HEAD:feature/peo-public-evidence-backlog-v0.3
+          fi
+
+      - name: Create or update GitHub milestones and issues
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PEO_GITHUB_MUTATION_DELAY: "0.40"
+        run: python scripts/sync_peo_github_backlog.py
