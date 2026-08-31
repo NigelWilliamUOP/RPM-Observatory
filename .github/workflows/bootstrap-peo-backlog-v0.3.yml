@@ -7,6 +7,7 @@ on:
       - feature/peo-public-evidence-backlog-v0.3
     paths:
       - .github/workflows/bootstrap-peo-backlog-v0.3.yml
+      - project-evidence-observatory/delivery/.bootstrap/catalogue.zlib.part-*.b64
 
 permissions:
   contents: write
@@ -29,7 +30,6 @@ jobs:
       - name: Materialise and validate the approved catalogue
         shell: python
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_REPOSITORY: ${{ github.repository }}
         run: |
           import base64
@@ -37,41 +37,15 @@ jobs:
           import hashlib
           import json
           import os
-          import re
-          import urllib.request
           import zlib
           from collections import Counter, defaultdict
           from pathlib import Path
 
           repository = os.environ["GH_REPOSITORY"]
-          token = os.environ["GH_TOKEN"]
-          request = urllib.request.Request(
-              f"https://api.github.com/repos/{repository}/issues/1/comments?per_page=100",
-              headers={
-                  "Accept": "application/vnd.github+json",
-                  "Authorization": f"Bearer {token}",
-                  "X-GitHub-Api-Version": "2022-11-28",
-                  "User-Agent": "PEO-backlog-bootstrap-v0.3",
-              },
-          )
-          with urllib.request.urlopen(request, timeout=60) as response:
-              comments = json.load(response)
-
-          pattern = re.compile(r"PEO-BACKLOG-PART:(\d+)/(\d+)\s+([A-Za-z0-9+/=]+)")
-          parts = {}
-          expected_total = None
-          for comment in comments:
-              if (comment.get("user") or {}).get("login") != "NigelWilliamUOP":
-                  continue
-              match = pattern.search(comment.get("body") or "")
-              if match:
-                  index, total, payload = match.groups()
-                  expected_total = int(total)
-                  parts[int(index)] = payload
-
-          assert expected_total == 3, expected_total
-          assert sorted(parts) == [1, 2, 3], sorted(parts)
-          encoded = "".join(parts[index] for index in range(1, expected_total + 1))
+          bootstrap_dir = Path("project-evidence-observatory/delivery/.bootstrap")
+          parts = sorted(bootstrap_dir.glob("catalogue.zlib.part-*.b64"))
+          assert len(parts) == 3, [str(path) for path in parts]
+          encoded = "".join(path.read_text(encoding="ascii").strip() for path in parts)
           raw = zlib.decompress(base64.b64decode(encoded))
           actual_hash = hashlib.sha256(raw).hexdigest()
           assert actual_hash == "061d69069c20118a83e77532be7a09fff6c00f973479a6755b0bd63265bad59a", actual_hash
