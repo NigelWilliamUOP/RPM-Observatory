@@ -64,11 +64,10 @@ jobs:
               if (comment.get("user") or {}).get("login") != "NigelWilliamUOP":
                   continue
               match = pattern.search(comment.get("body") or "")
-              if not match:
-                  continue
-              index, total, payload = match.groups()
-              expected_total = int(total)
-              parts[int(index)] = payload
+              if match:
+                  index, total, payload = match.groups()
+                  expected_total = int(total)
+                  parts[int(index)] = payload
 
           assert expected_total == 3, expected_total
           assert sorted(parts) == [1, 2, 3], sorted(parts)
@@ -77,9 +76,14 @@ jobs:
           actual_hash = hashlib.sha256(raw).hexdigest()
           assert actual_hash == "061d69069c20118a83e77532be7a09fff6c00f973479a6755b0bd63265bad59a", actual_hash
 
-          backlog_path = Path("project-evidence-observatory/delivery/github_backlog.json")
-          backlog_path.parent.mkdir(parents=True, exist_ok=True)
+          root = Path("project-evidence-observatory")
+          delivery_dir = root / "delivery"
+          requirements_dir = root / "requirements"
+          delivery_dir.mkdir(parents=True, exist_ok=True)
+          requirements_dir.mkdir(parents=True, exist_ok=True)
+          backlog_path = delivery_dir / "github_backlog.json"
           backlog_path.write_bytes(raw)
+
           backlog = json.loads(raw)
           assert backlog["repository"] == repository
           assert len(backlog["milestones"]) == 11
@@ -87,14 +91,9 @@ jobs:
           ids = [row["id"] for row in backlog["requirements"]]
           assert len(ids) == len(set(ids))
 
-          root = Path("project-evidence-observatory")
-          requirements_dir = root / "requirements"
-          delivery_dir = root / "delivery"
-          requirements_dir.mkdir(parents=True, exist_ok=True)
-          delivery_dir.mkdir(parents=True, exist_ok=True)
-
           fields = ["requirement_id", "component", "priority", "requirement", "acceptance_evidence", "spec_section"]
-          with (requirements_dir / "requirements_catalogue_v0.3.csv").open("w", encoding="utf-8", newline="") as handle:
+          catalogue_path = requirements_dir / "requirements_catalogue_v0.3.csv"
+          with catalogue_path.open("w", encoding="utf-8", newline="") as handle:
               writer = csv.DictWriter(handle, fieldnames=fields)
               writer.writeheader()
               for row in backlog["requirements"]:
@@ -111,20 +110,18 @@ jobs:
           for row in backlog["requirements"]:
               by_milestone[row["milestone"]].append(row)
 
-          requirements_md = [
+          lines = [
               "# Public Evidence Observatory MVP requirements v0.3",
               "",
               "This readable snapshot is generated from the approved 87-row catalogue. GitHub issues are the execution layer; this file and the CSV preserve traceability.",
               "",
               "## Fixed boundary",
               "",
-              *[f"- {item}" for item in backlog["programme"]["constraints"]],
-              "",
-              "## Delivery increments",
-              "",
           ]
+          lines.extend(f"- {item}" for item in backlog["programme"]["constraints"])
+          lines.extend(["", "## Delivery increments", ""])
           for milestone in backlog["milestones"]:
-              requirements_md.extend([
+              lines.extend([
                   f"### {milestone['key']}: {milestone['short_title']}",
                   "",
                   milestone["description"],
@@ -134,7 +131,7 @@ jobs:
               ])
               for row in by_milestone[milestone["key"]]:
                   dependencies = ", ".join(row.get("depends_on", [])) or "None recorded"
-                  requirements_md.extend([
+                  lines.extend([
                       f"#### {row['id']} [{row['priority']}]",
                       "",
                       row["requirement"],
@@ -145,7 +142,7 @@ jobs:
                       f"- Acceptance evidence: {row['acceptance_evidence']}",
                       "",
                   ])
-          (root / "MVP_REQUIREMENTS_v0.3.md").write_text("\n".join(requirements_md), encoding="utf-8")
+          (root / "MVP_REQUIREMENTS_v0.3.md").write_text("\n".join(lines), encoding="utf-8")
 
           counts = Counter(row["component"] for row in backlog["requirements"])
           summary = [
@@ -159,7 +156,8 @@ jobs:
               "",
           ]
           for milestone in backlog["milestones"]:
-              summary.append(f"- **{milestone['key']} — {milestone['short_title']}**: {len(by_milestone[milestone['key']])} requirements. Gate: {milestone['exit_gate']}")
+              count = len(by_milestone[milestone["key"]])
+              summary.append(f"- **{milestone['key']} — {milestone['short_title']}**: {count} requirements. Gate: {milestone['exit_gate']}")
           summary.extend(["", "## Component coverage", ""])
           summary.extend(f"- {name}: {count}" for name, count in counts.items())
           summary.extend([
@@ -178,20 +176,22 @@ jobs:
               graph.append(f"  {left['key']} --> {right['key']}")
           (delivery_dir / "milestone_dependency_graph.mmd").write_text("\n".join(graph) + "\n", encoding="utf-8")
 
-          readme = """# Project Evidence Observatory workstream
-
-This directory contains the public-data MVP delivery specification and its GitHub traceability catalogue.
-
-- `MVP_REQUIREMENTS_v0.3.md`: readable requirements snapshot.
-- `requirements/requirements_catalogue_v0.3.csv`: 87-row source catalogue.
-- `delivery/github_backlog.json`: machine-readable milestones, dependencies and issue metadata.
-- `delivery/GITHUB_BACKLOG.md`: delivery summary.
-- `delivery/milestone_dependency_graph.mmd`: increment graph.
-- `scripts/sync_peo_github_backlog.py`: idempotent GitHub synchroniser.
-
-No bulk public-source payloads, credentials or private project evidence belong in GitHub.
-"""
-          (root / "README.md").write_text(readme, encoding="utf-8")
+          readme_lines = [
+              "# Project Evidence Observatory workstream",
+              "",
+              "This directory contains the public-data MVP delivery specification and its GitHub traceability catalogue.",
+              "",
+              "- `MVP_REQUIREMENTS_v0.3.md`: readable requirements snapshot.",
+              "- `requirements/requirements_catalogue_v0.3.csv`: 87-row source catalogue.",
+              "- `delivery/github_backlog.json`: machine-readable milestones, dependencies and issue metadata.",
+              "- `delivery/GITHUB_BACKLOG.md`: delivery summary.",
+              "- `delivery/milestone_dependency_graph.mmd`: increment graph.",
+              "- `scripts/sync_peo_github_backlog.py`: idempotent GitHub synchroniser.",
+              "",
+              "No bulk public-source payloads, credentials or private project evidence belong in GitHub.",
+              "",
+          ]
+          (root / "README.md").write_text("\n".join(readme_lines), encoding="utf-8")
           print("Materialised and validated 87 requirements across 11 increments.")
 
       - name: Commit readable catalogue
